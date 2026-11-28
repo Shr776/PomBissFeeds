@@ -31,6 +31,7 @@
 30 11665 H 7199 = E7 D0 FC B3 23 85 1B C3 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = MRC-004 MAIN =  =  = 2026-11-28 18:55
 215 11591 H 7199 = E7 D0 FC B3 23 85 1B C3 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 21B ( 21.5E ) = 4:2:0 = MRC-008-LONGINES-BUC =  =  = 2026-11-28 19:32
 130 11656 H 7199 = E7 D0 FC B3 23 85 1B C3 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE =  =  = 2026-11-28 20:46
+130 11062 V 7199 = E7 D0 FC B3 23 85 1B C3 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = GVA_Fi07 =  =  = 2026-11-28 21:25
 130 11617 H 7199 = E7 D0 FC B3 23 85 1B C3 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  =  = 2026-11-28 21:33
 160 12647 V 7200 = F5 12 44 4B 55 27 F1 6D = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) =  = F509 PROD2 NARBONNE main = PRO D2 - Narbonne vs Grenoble =  = 2026-11-28 00:46
 130 10845 H 14241 = CC B5 22 A3 33 28 11 6C = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Nations Championship World TX2 =  =  = 2026-11-28 15:08
