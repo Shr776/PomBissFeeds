@@ -1,14 +1,13 @@
-420 10990 V 9873 = DE 28 F3 F9 18 BA 11 E3 = BOXING all satellites feeds (10E .....) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-11-28 17:45
-160 10974 V 9600 = AB BA 26 8B DC AE 11 9B = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:2 = POL-78 ENC 2 =  =  = 2026-11-28 21:12
-160 12593 H 7200 = NO KEY = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4.2.0 = NLFLEV_HOL328-3 =  =  = 2026-11-28 22:38
-160 12593 H 7200 = E5 A5 F9 81 D2 C7 41 DA = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4.2.0 = NLFLEV_HOL328-3 =  =  = 2026-11-28 22:50
-420 11489 V 7200 = DA BB FE 93 DE AB E1 6A = BOXING all satellites feeds (10E .....) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-11-28 22:55
-1005 4147 H 7199 = 28 11 FE 37 AD CC 26 9F = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Queensberry Promotions / DAZN Boxing Saturday Fight Night Championship 2026 — Düsseldorf = Agit Kabayel vs Nelson Hysa = 2026-11-28 22:57
 1005 3966 V 7199 = DE 32 B1 C1 D2 43 AF C4 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD =  = CONMEBOL – Copa = Palmeiras vs Estudiantes de La Plata = 2026-11-28 21:34
 130 12679 H 7200 = DE 32 B1 C1 D2 43 AF C4 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = HotBird 13F/13G ( 13E ) = 4:2:2 =  =  =  = 2026-11-28 22:01
 130 12689 H 7199 = 11 CD 79 57 53 EC A5 E4 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = HotBird 13F/13G ( 13E ) = 4:2:2 =  =  =  = 2026-11-28 22:19
+400 4008 H 15000 = 23 65 AD 35 F1 CF E3 A3 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Express AM7 ( 40E ) = 4:2:2 = PAL X EST MAIN =  =  = 2026-11-28 23:38
+420 10990 V 9873 = DE 28 F3 F9 18 BA 11 E3 = BOXING all satellites feeds (10E .....) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-11-28 17:45
+160 10974 V 9600 = AB BA 26 8B DC AE 11 9B = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:2 = POL-78 ENC 2 =  =  = 2026-11-28 21:12
+160 12593 H 7200 = NO KEY = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4.2.0 = NLFLEV_HOL328-3 =  =  = 2026-11-28 22:38
+420 11489 V 7200 = DA BB FE 93 DE AB E1 6A = BOXING all satellites feeds (10E .....) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-11-28 22:55
+1005 4147 H 7199 = 28 11 FE 37 AD CC 26 9F = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Queensberry Promotions / DAZN Boxing Saturday Fight Night Championship 2026 — Düsseldorf = Agit Kabayel vs Nelson Hysa = 2026-11-28 22:57
 130 11187 V 9875 = 2C C3 E7 D6 31 DA 09 14 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = GVA_Fi03 =  =  = 2026-11-28 22:08
-160 12527 H 4936 = 65 B5 6C 86 66 C7 40 6D = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-11-28 16:16
 130 11607 H 7198 = 0F BD 43 0F 71 81 5C 4E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-11-28 22:03
 100 3904 H 3749 = E4 F0 17 EB A6 17 9A 57 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-11-28 21:38
 1005 3840 H 30000 = A5 90 13 48 49 E0 31 5A = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Real Madrid vs Deportivo Alavés =  = 2026-11-28 21:50
