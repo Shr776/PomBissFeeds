@@ -1,3 +1,7 @@
+130 11058 H 7199 = 72 4C 9D 5B B4 35 23 0C = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie 2026/2027 - Feyenoord vs Ajax =  = 2026-11-29 15:43
+130 11067 H 7199 = 72 4C 9D 5B B4 35 24 0D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 2 EU =  =  = 2026-11-29 16:03
+130 11058 H 7199 = 72 4C 9D 5B B4 35
+25 0E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-11-29 22:06
 1005 3993 V 7500 = CC CF E5 80 24 63 E1 68 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-11-29 21:30
 1005 3984 V 7500 = C1 2B BB A7 CE 3A 23 2B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-11-29 21:32
 1005 3975 V 7500 = 58 AB 47 4A 74 53 B4 7B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-11-29 21:35
@@ -32,10 +36,6 @@
 130 10847 V 7199 = 0E 06 18 2C AE 2B 4D 26 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-11-29 21:02
 130 10827 H 7199 = 1F 19 C1 F9 5E A1 E7 E6 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 = TANDBERG =  =  = 2026-11-29 22:02
 100 10746 V 9700 = CB 13 23 01 AB CA 21 96 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = Eutelsat 10B ( 10E ) = 4:2:2 = OTE 2 =  =  = 2026-11-29 22:29
-130 11058 H 7199 = 72 4C 9D 5B B4 35 23 0C = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie 2026/2027 - Feyenoord vs Ajax =  = 2026-11-29 15:43
-130 11067 H 7199 = 72 4C 9D 5B B4 35 24 0D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 2 EU =  =  = 2026-11-29 16:03
-130 11058 H 7199 = 72 4C 9D 5B B4 35
-25 0E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-11-29 22:06
 130 11088 V 7200 = 49 28 04 75 F8 2F 8A B1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FIN-006 Feed B = Mitsubishi Electric FIS Nordic Combined World Cup - Ruka (FIN) =  = 2026-11-29 11:05
 130 11075 V 9875 = A4 14 A7 5F 35 73 63 0B = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FIN-006 Feed A = Mitsubishi Electric FIS Nordic Combined World Cup - Ruka (FIN) =  = 2026-11-29 13:04
 130 11074 V 9874 = C7 34 CB C6 B2 84 00 36 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FIN-006 Feed A =  =  = 2026-11-29 14:54
