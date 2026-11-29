@@ -1,3 +1,5 @@
+130 12527 H 9875 = 30 DB 9B A6 99 07 A0 40 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = HotBird 13F/13G ( 13E ) = 4:2:0 = IPF = Moto GP =  = 2026-11-29 11:32
+130 11088 V 7200 = 49 28 04 75 F8 2F 8A B1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FIN-006 Feed B = Mitsubishi Electric FIS Nordic Combined World Cup - Ruka (FIN) =  = 2026-11-29 11:05
 160 10996 V 7498 = 77 93 52 5C 99 08 86 27 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-11-29 10:31
 1005 3840 H 30000 = D2 EA 60 1C 1C 07 DD 00 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Deportivo La Coruña vs Barcelona =  = 2026-11-29 05:19
 100 10721 H 7500 = D9 3A 2C 3F 11 7F B4 44 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-11-29 01:55
