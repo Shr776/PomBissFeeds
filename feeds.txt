@@ -30,7 +30,6 @@
 100 10746 V 9700 = CB 13 23 01 AB CA 21 96 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = Eutelsat 10B ( 10E ) = 4:2:2 = OTE 2 =  =  = 2026-11-29 22:29
 130 11058 H 7199 = 72 4C 9D 5B B4 35 23 0C = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie 2026/2027 - Feyenoord vs Ajax =  = 2026-11-29 15:43
 130 11067 H 7199 = 72 4C 9D 5B B4 35 24 0D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 2 EU =  =  = 2026-11-29 16:03
-130 11058 H 7199 = 72 4C 9D 5B B4 35 23 0C = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-11-29 21:40
 130 11058 H 7199 = 72 4C 9D 5B B4 35
 25 0E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-11-29 22:06
 130 11088 V 7200 = 49 28 04 75 F8 2F 8A B1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FIN-006 Feed B = Mitsubishi Electric FIS Nordic Combined World Cup - Ruka (FIN) =  = 2026-11-29 11:05
@@ -70,13 +69,15 @@
 420 11624 V 7500 = 92 86 B8 D0 D7 61 46 7E = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 141 A =  =  = 2026-11-29 13:52
 130 11187 V 9874 = C1 1B A9 85 4C 79 36 FB = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = SLQ-008 Main =  =  = 2026-11-29 13:40
 19 12119 H 30000 = 53 41 2B BF 1C 32 15 63 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = BulgariaSat 1 ( 1.9E ) = 4:2:0 | 4:2:2 = Enc4A PLE SVC1 PRI 2475 =  =  = 2026-11-29 03:05
+192 11427 H 7500 = AC AE 20 7A 35 AA EC CB = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Minehead Darts enc 1 =  =  = 2026-11-29 23:49
+420 11122 V 7200 = DB 39 25 39 07 CA 4D 1E = SnookerBilliard LIVE Feed@ 7east 100.5°E = Türksat 3A/4A/5B/6A ( 42E ) = HD = ITA 99 B =  =  = 2026-11-29 23:21
+216 11596 H 5000 = FE ED 29 14 11 20 26 57 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 = MRC-008-LONGINES-BUC =  =  = 2026-11-29 23:14
 130 11628 H 7199 = 04 8F C7 5A A8 9A BE 00 = Beach soccer 10°E  7 East = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi19_GNVE =  =  = 2026-11-29 21:58
 130 11618 H 4936 = C9 31 68 62 74 BB 07 36 = MTVA Hungary Feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = MTVA =  =  = 2026-11-29 21:47
 160 12593 H 7200 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4.2.0 = Live Broadcasting Line 1 =  =  = 2026-11-29 21:43
 215 11579 H 5000 = FE ED 29 14 11 20 26 57 = FUTSAL Mini-football FEEDS (all competions FIFA UEFA National...) = Eutelsat 21B ( 21.5E ) = 4:2:0 = M00-MRC007-Buc =  =  = 2026-11-29 20:55
 360 11596 H 3600 = C3 15 DF B7 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 36D ( 36E ) = 4.2.0 = SNG1_IQB =  =  = 2026-11-29 20:48
 160 11601 H 3600 = C4 15 DF B8 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = ISH-SNG01-E1 =  =  = 2026-11-29 20:49
-192 11427 H 7500 = AC AE 20 7A 35 AA EC CB = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Minehead Darts enc 1 =  =  = 2026-11-29 18:33
 130 11091 H 7199 = FD 56 AA FD BD 28 11 F6 = All Golf Feeds: World GolfAmericas Cupetc - 7°E 10°E 100.5°E ...etc = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  = GOLF LET Spain Day 3 =  = 2026-11-29 15:59
 130 11091 H 7199 = FD 56 AA FD BD 28 11 F6 = All Golf Feeds: World GolfAmericas Cupetc - 7°E 10°E 100.5°E ...etc = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  = GOLF LET Spain Day 3 =  = 2026-11-29 16:46
 160 10985 V 9600 = AB BA 26 8B DC AE 11 9B = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-141 ENC1 =  =  = 2026-11-29 16:12
