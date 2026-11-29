@@ -1,3 +1,7 @@
+1005 3993 V 7500 = CC CF E5 80 24 63 E1 68 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-11-29 21:30
+1005 3984 V 7500 = C1 2B BB A7 CE 3A 23 2B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-11-29 21:32
+1005 3975 V 7500 = 58 AB 47 4A 74 53 B4 7B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-11-29 21:35
+1005 3966 V 7500 = D3 26 37 30 24 3A 4D AB = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-11-29 21:39
 100 11041 V 9600 = BC 14 20 F0 26 28 11 5F = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = AREZZO_PISA_CAM1 =  =  = 2026-11-29 20:34
 -80 12692 V 7201 = BC 14 20 F0 26 28 11 5F = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 8 West B ( 8W ) = HD =  =  =  = 2026-11-29 23:07
 100 10721 H 7500 = D9 3A 2C 3F 11 7F B4 44 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-11-29 01:55
@@ -37,10 +41,6 @@
 130 11074 V 9874 = C7 34 CB C6 B2 84 00 36 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FIN-006 Feed A =  =  = 2026-11-29 14:54
 130 11622 V 9874 = E3 B4 F8 8F 3B 1A 7E D3 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi09_GNVE =  =  = 2026-11-29 21:34
 130 11610 V 9874 = C3 AE BA 2B E0 38 AB C3 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi10_GNVE =  =  = 2026-11-29 21:51
-1005 3993 V 7500 = CC CF E5 80 24 63 E1 68 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-11-29 21:30
-1005 3984 V 7500 = C1 2B BB A7 CE 3A 23 2B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-11-29 21:32
-1005 3975 V 7500 = 58 AB 47 4A 74 53 B4 7B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-11-29 21:35
-1005 3966 V 7500 = D3 26 37 30 24 3A 4D AB = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-11-29 21:39
 100 3885 V  = EB 54 4F 8E D0 B1 DA 5B = BOXING all satellites feeds (10E .....) = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-11-29 21:27
 750 11499 V 7501 = 13 D3 11 F7 29 CC 20 15 = BELGIAN FOOTBALL @ 7°E 10°E = ABS 2/2A ( 75E ) = HD =  =  =  = 2026-11-29 16:07
 -10 11468 V 16963 = 13 D3 11 F7 29 CC 20 15 = BELGIAN FOOTBALL @ 7°E 10°E = 1.0W = 4:2:2 = HOL324 FEED NL =  =  = 2026-11-29 20:47
