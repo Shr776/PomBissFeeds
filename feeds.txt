@@ -1,5 +1,8 @@
+160 10996 V 7498 = 77 93 52 5C 99 08 86 27 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-11-29 10:31
 1005 3840 H 30000 = D2 EA 60 1C 1C 07 DD 00 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Deportivo La Coruña vs Barcelona =  = 2026-11-29 05:19
 100 10721 H 7500 = D9 3A 2C 3F 11 7F B4 44 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-11-29 01:55
 100 11246 H 7500 = D9 3A 2C 3F 11 7F B4 44 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-11-29 04:15
 19 12119 H 30000 = 53 41 2B BF 1C 32 15 63 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = BulgariaSat 1 ( 1.9E ) = 4:2:0 | 4:2:2 = Enc4A PLE SVC1 PRI 2475 =  =  = 2026-11-29 03:05
 130 10839 V 7200 = FF BF D1 8F 12 9E 01 B1 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = ISU FS GP6 Tokyo = ISU Figure Skating Grand Prix 6 =  = 2026-11-29 06:20
+130 10819 H 7200 = FF EC D1 BC 12 9E 01 B1 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = ISU ST WT4 Shanghai = ISU Short Track World Tour =  = 2026-11-29 10:27
+130 10829 V 7198 = D5 8A 2F 8E 73 91 BE C2 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  = Syed Modi India International 2026 BWF World Tour Super 300 24 - 29 November =  = 2026-11-29 10:25
