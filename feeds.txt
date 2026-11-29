@@ -1,3 +1,6 @@
+130 11058 H 7199 = 72 4C 9D 5B B4 35 23 0C = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-11-29 14:22
+130 11667 H 7199 = D8 B5 A9 36 E2 F6 13 EB = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = E394 MAIN =  =  = 2026-11-29 14:08
+420 11131 V 7200 = 26 03 71 9A 07 CA 94 65 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-11-29 14:07
 420 11624 V 7500 = 92 86 B8 D0 D7 61 46 7E = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 141 A =  =  = 2026-11-29 13:52
 130 11082 H 7200 = BC 20 26 02 11 29 CB 05 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN = Liga Portugal 2 - =  = 2026-11-29 13:48
 130 11187 V 9874 = C1 1B A9 85 4C 79 36 FB = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = SLQ-008 Main =  =  = 2026-11-29 13:40
@@ -10,6 +13,7 @@
 100 10721 H 7500 = D9 3A 2C 3F 11 7F B4 44 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-11-29 01:55
 100 11246 H 7500 = D9 3A 2C 3F 11 7F B4 44 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-11-29 04:15
 19 12119 H 30000 = 53 41 2B BF 1C 32 15 63 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = BulgariaSat 1 ( 1.9E ) = 4:2:0 | 4:2:2 = Enc4A PLE SVC1 PRI 2475 =  =  = 2026-11-29 03:05
+130 11684 H 7199 = 58 55 83 30 76 AC 77 99 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = HotBird 13F/13G ( 13E ) = 4:2:0 = G19 MAIN E-349 =  =  = 2026-11-29 14:13
 420 11122 V 7200 = 3C 90 8E 5A 07 CA CF A0 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-11-29 12:21
 130 10839 V 7200 = FF BF D1 8F 12 9E 01 B1 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = ISU FS GP6 Tokyo = ISU Figure Skating Grand Prix 6 =  = 2026-11-29 06:20
 130 10819 H 7200 = FF EC D1 BC 12 9E 01 B1 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = ISU ST WT4 Shanghai = ISU Short Track World Tour =  = 2026-11-29 10:27
