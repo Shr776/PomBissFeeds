@@ -1,3 +1,4 @@
+30 11176 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 3B ( 3E ) =  = SAU-0165 =  =  = 2026-11-30 14:55
 1005 3972 H 7500 = F2 57 41 8A 1E 6F 09 96 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 7 =  =  = 2026-11-30 00:24
 1005 3964 H 7500 = 95 B4 35 7E EA 15 10 0F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 =  =  = 2026-11-30 00:28
 1005 3912 V 7500 = BD 0B 68 30 BB 45 DF DF = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 =  =  = 2026-11-30 00:30
