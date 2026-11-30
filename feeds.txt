@@ -1,10 +1,14 @@
-30 3808 H 7200 = A1 E2 21 A4 B4 BD 61 D2 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3B ( 3E ) = 4:2:0 =  =  =  = 2026-11-30 18:59
-100 3905 V 3750 = D9 52 76 A1 6D F6 52 B5 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 10B ( 10E ) = 4.2.0 = SIGNAL 5 =  =  = 2026-11-30 19:01
 130 12680 H 7199 = 79 2E 60 07 1F D5 C3 B7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = BIH007 M =  =  = 2026-11-30 03:50
 750 11685 V 3750 = 12 13 13 38 12 13 15 3A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = 4.2.0 = Unname =  =  = 2026-11-30 15:07
 192 11501 V 7200 = 60 80 19 F9 0F 52 E1 42 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 1N/1P ( 19.2E ) = 4.2.0 = LIVE_BROADCASTING_LINE1 =  =  = 2026-11-30 18:31
 100 3895 V  = EB 54 4F 8E D0 B1 DA 5B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-11-30 18:49
 130 12689 H 7199 = 60 80 19 F9 0F 52 E1 42 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-012 M =  =  = 2026-11-30 18:58
+192 11560 V 7200 = 60 80 19 F9 0F 52 E1 42 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 1N/1P ( 19.2E ) = 4.2.0 = FIN006-MAIN =  =  = 2026-11-30 19:42
+192 11573 V 7200 = 60 80 19 F9 0F 52 E1 42 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 1N/1P ( 19.2E ) = 4.2.0 = FIBA WC Quali =  =  = 2026-11-30 20:01
+30 10969 H 7500 = CD F1 32 F0 EE 20 26 34 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 3B ( 3E ) = 4:2:0 = F529_CDF_PRIV1 =  =  = 2026-11-30 19:39
+30 3808 H 7200 = A1 E2 21 A4 B4 BD 61 D2 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3B ( 3E ) = 4:2:0 =  =  =  = 2026-11-30 18:59
+90 12709 H 4166 = 30 11 20 61 26 AB CD 9E = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 9B ( 9E ) = 4:2:0 =  =  =  = 2026-11-30 19:20
+100 11305 V 7199 = F7 A5 9D 39 B3 E6 C1 5A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 2 MN =  =  = 2026-11-30 19:19
 1005 3840 H 30000 = 7F 56 0F E4 BC 37 8A 7D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-11-30 18:47
 30 4010 V 7200 = 27 F8 42 61 12 F6 CB D3 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-11-30 16:54
 30 11176 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 3B ( 3E ) =  = SAU-0165 =  =  = 2026-11-30 14:55
