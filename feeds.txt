@@ -1,3 +1,4 @@
+30 4010 V 7200 = 27 F8 42 61 12 F6 CB D3 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-11-30 16:54
 130 12680 H 7199 = 79 2E 60 07 1F D5 C3 B7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = BIH007 M =  =  = 2026-11-30 03:50
 750 11685 V 3750 = 12 13 13 38 12 13 15 3A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = 4.2.0 = Unname =  =  = 2026-11-30 15:07
 30 11176 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 3B ( 3E ) =  = SAU-0165 =  =  = 2026-11-30 14:55
