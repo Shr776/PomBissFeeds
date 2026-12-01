@@ -1,4 +1,5 @@
 130 11694 H 7199 = 88 81 AA B3 CC 65 43 74 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC006A Main =  =  = 2026-12-01 15:50
+100 3890 V  = EB 54 4F 8E D0 B1 DA 5B = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-01 16:30
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-0165 =  =  = 2026-12-01 15:44
 215 10998 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 =  =  = 2026-12-01 15:45
 215 11006 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SNG8B =  =  = 2026-12-01 15:47
@@ -13,6 +14,7 @@
 1005 3985 V 7499 = 23 37 28 82 7B A8 97 BA = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 12 = Carolina Panthers vs Tampa Bay Buccaneers (@ Raymond James Stadium) = 2026-12-01 04:40
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Monday Night RAW =  = 2026-12-01 01:09
 192 11515 V 7200 = 60 80 19 F9 0F 52 E1 42 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 1N/1P ( 19.2E ) = 4:2:0 = unnamed = FIBA Basketball World Cup 2027 - Qualifiers =  = 2026-12-01 01:08
+70 12703 H 4166 = 01 EF 12 02 AB 20 26 F1 = Football Algeria  Ligue1  Ligue2 Mobilis  @Alcomsat 24.8W ( No Chat Only Key) = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-01 16:06
 130 11685 H 7200 = BC 03 12 D1 FF AA BC 65 = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-01 06:28
 1005 4115 H 7200 = CC 3B A1 A8 23 4C 3B AA = Water Sports (Swimming Water Polo: Various Satellites) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-01 14:55
 1005 3746 H 7200 = 20 26 CD 13 29 EF 06 1E = Table Tennis 7°E 100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2026 CD 1 =  =  = 2026-12-01 13:23
