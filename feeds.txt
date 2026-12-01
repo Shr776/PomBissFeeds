@@ -1,8 +1,10 @@
+765 4026 H 7200 = CC AA 55 CB 55 95 17 01 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Apstar 7 ( 76.5E ) = 4:2:0 | SD =  =  =  = 2026-12-01 13:08
 160 11172 H 7200 = 6C 00 9D 09 9C 8A E1 07 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = MYASTRKL-M =  =  = 2026-12-01 11:36
 160 11189 H 7200 = E7 B7 FF 9D 9A B1 A8 F3 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = TLCAT-002-2 =  =  = 2026-12-01 11:38
 1005 4160 H 14498 = AB CD 20 98 26 AB CD 9E = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = CTA Tour_M =  =  = 2026-12-01 09:43
 1005 3985 V 7499 = 23 37 28 82 7B A8 97 BA = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 12 = Carolina Panthers vs Tampa Bay Buccaneers (@ Raymond James Stadium) = 2026-12-01 04:40
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Monday Night RAW =  = 2026-12-01 01:09
 192 11515 V 7200 = 60 80 19 F9 0F 52 E1 42 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 1N/1P ( 19.2E ) = 4:2:0 = unnamed = FIBA Basketball World Cup 2027 - Qualifiers =  = 2026-12-01 01:08
+1005 3746 H 7200 = 20 26 CD 13 29 EF 06 1E = Table Tennis 7°E 100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = 2026 CD 1 =  =  = 2026-12-01 13:23
 0 11115 H 4399 = 12 34 12 58 34 12 34 7A = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds =  = 4.2.0 = SNG 03 _MAIN =  =  = 2026-12-01 12:16
 130 11685 H 7200 = BC 03 12 D1 FF AA BC 65 = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-01 06:28
