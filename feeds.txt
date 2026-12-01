@@ -1,8 +1,12 @@
 130 10829 H 7199 = 94 6A 9C 9A 58 6F 30 F7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BUK-KAD =  =  = 2026-12-01 18:21
-130 12552 H 7200 = FE D1 95 64 4F 29 6C E4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-ELV-SRA = EHF =  = 2026-12-01 18:54
-130 12687 H 7200 = NO KEY = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = DFB-Pokal - Holstein Kiel vs Colonia =  = 2026-12-01 18:37
-130 12696 H 7200 = A7 C3 9F 09 2D 81 BE 6C = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 | sd = ENC 1 = DFB-Pokal -  Stuttgart vs Dynamo Dresden =  = 2026-12-01 18:40
-130 12687 H 7200 = 4D 6A 9F 56 1C 83 E7 86 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = DFB-Pokal - Holstein Kiel vs Colonia =  = 2026-12-01 18:48
+130 12552 H 7200 = FE D1 98 67 4F 29 6C E4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-ELV-SRA = EHF =  = 2026-12-01 18:54
+130 11676 H 7200 = D5 9F 8C 00 7E 2E EC 98 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF = EHF =  = 2026-12-01 19:06
+130 11667 H 7200 = 73 5D 68 38 DF 23 1E 20 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 | HD = EDS807HD.1 = EHF =  = 2026-12-01 19:13
+130 12534 H 7200 = 39 5E 28 BF 00 3B AB E6 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = EHF European League - =  = 2026-12-01 19:16
+130 12543 H 7200 = 7F CA 91 DA 51 65 2D E3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-TAT-MTH = EHF European League - =  = 2026-12-01 19:18
+130 10801 H 7200 = 96 A3 6F A8 51 C7 85 9D = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-NEX-HAM = EHF European League - =  = 2026-12-01 19:55
+130 12687 H 7200 = NO KEY = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 = DFB-Pokal - Holstein Kiel vs Colonia =  = 2026-12-01 19:08
+130 11592 H 9874 = A9 E9 21 B3 F2 32 58 7C = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:2 = LK ENC 11 =  =  = 2026-12-01 19:19
 765 4026 H 7200 = CC AA 55 CB 55 95 17 01 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Apstar 7 ( 76.5E ) = 4:2:0 | SD =  =  =  = 2026-12-01 13:08
 30 4010 V 7200 = 3E 63 D7 78 E9 61 6C B6 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-01 18:31
 160 11126 H 9874 = 2C F6 77 99 BF FC 8E 49 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:2 = SLQ-008 Main =  =  = 2026-12-01 15:30
@@ -11,7 +15,6 @@
 130 12707 H 7199 = 88 81 AA B3 CC 65 43 74 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = MCR 005 MAIN =  =  = 2026-12-01 18:09
 160 10986 V 9600 = 04 8C AE 3E 26 12 01 39 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:2 = POL 48 ENC1 =  =  = 2026-12-01 18:19
 130 11075 V 9875 = 2C F6 77 99 BF FC 8E 49 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:2 = UKI-1462-1 = FIFA Women's World Cup 2027, Qualifiers - Slovenia vs Netherlands =  = 2026-12-01 18:23
-130 11058 H 7199 = B2 E8 C4 5E 7F 91 AD BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-01 18:11
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-0165 =  =  = 2026-12-01 15:44
 215 10998 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 =  =  = 2026-12-01 15:45
 215 11006 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SNG8B =  =  = 2026-12-01 15:47
