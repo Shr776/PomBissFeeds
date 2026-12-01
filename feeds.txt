@@ -1,7 +1,14 @@
+130 11694 H 7199 = 88 81 AA B3 CC 65 43 74 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC006A Main =  =  = 2026-12-01 15:50
+215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-0165 =  =  = 2026-12-01 15:44
+215 10998 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = Main SAUDI065 =  =  = 2026-12-01 15:45
+215 11006 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SNG8B =  =  = 2026-12-01 15:47
 130 11684 H 7199 = CC 3B A1 A8 23 4C 3B AA = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-01 14:28
-765 4026 H 7200 = CC AA 55 CB 55 95 17 01 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Apstar 7 ( 76.5E ) = 4:2:0 | SD =  =  =  = 2026-12-01 13:08
+160 11126 H 9874 = 2C F6 77 99 BF FC 8E 49 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:2 = SLQ-008 Main =  =  = 2026-12-01 15:30
 160 11172 H 7200 = 6C 00 9D 09 9C 8A E1 07 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = MYASTRKL-M =  =  = 2026-12-01 11:36
 160 11189 H 7200 = E7 B7 FF 9D 9A B1 A8 F3 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = TLCAT-002-2 =  =  = 2026-12-01 11:38
+160 11180 H 7199 = C6 4D 8E A1 8E B2 E8 28 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = CNBRTV-001M =  =  = 2026-12-01 15:24
+1005 4164 V 7200 = C6 4D 8E A1 8E B2 E8 28 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNBRTV-001M = Beijing Guoan vs Ratchaburi =  = 2026-12-01 15:27
+765 4026 H 7200 = CC AA 55 CB 55 95 17 01 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Apstar 7 ( 76.5E ) = 4:2:0 | SD =  =  =  = 2026-12-01 13:08
 1005 4160 H 14498 = AB CD 20 98 26 AB CD 9E = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = CTA Tour_M =  =  = 2026-12-01 09:43
 1005 3985 V 7499 = 23 37 28 82 7B A8 97 BA = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 12 = Carolina Panthers vs Tampa Bay Buccaneers (@ Raymond James Stadium) = 2026-12-01 04:40
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Monday Night RAW =  = 2026-12-01 01:09
