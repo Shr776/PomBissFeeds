@@ -1,3 +1,7 @@
+160 11153 H 7200 = 2C 24 BF 0F 91 7A FB 06 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = FI03_NE3 =  =  = 2026-12-01 09:31
+160 11142 H 7200 = 8B F9 87 0B CF 26 77 6C = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = Fi02_NE2 =  =  = 2026-12-01 09:37
+160 11162 H 7200 = 70 5A B0 7A D0 BE EC 7A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-01 09:55
+1005 4160 H 14498 = AB CD 20 98 26 AB CD 9E = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = CTA Tour_M =  =  = 2026-12-01 09:43
 1005 3985 V 7499 = 23 37 28 82 7B A8 97 BA = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 12 = Carolina Panthers vs Tampa Bay Buccaneers (@ Raymond James Stadium) = 2026-12-01 04:40
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Monday Night RAW =  = 2026-12-01 01:09
 192 11515 V 7200 = 60 80 19 F9 0F 52 E1 42 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 1N/1P ( 19.2E ) = 4:2:0 = unnamed = FIBA Basketball World Cup 2027 - Qualifiers =  = 2026-12-01 01:08
