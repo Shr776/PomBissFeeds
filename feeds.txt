@@ -1,3 +1,7 @@
+130 11694 H 7200 = 91 D4 B6 1B E8 A3 FC 87 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 7 = DFB-Pokal - =  = 2026-12-02 17:34
+1005 4115 H 7200 = E7 A2 9C 25 5F 4B 81 2B = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-02 17:42
+1005 4124 H 7200 = 91 D4 B6 1B E8 A3 FC 87 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  = DFB-Pokal - =  = 2026-12-02 17:47
+420 11067 V 7500 = 19 55 EC 5A ED 42 3C 6B = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) =  = ATV SNG 1 MAIN =  =  = 2026-12-02 17:23
 100 3890 V  = EB 54 4F 8E D0 B1 DA 5B = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-02 16:36
 30 4000 V 7200 = 61 B4 D9 EE 84 1A 4A E8 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-02 13:18
 30 4010 V 7200 = 65 BE BB DE F6 5F DF 34 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-02 15:39
@@ -11,6 +15,7 @@
 160 11171 H 7200 = 4B 8B D4 AA B1 12 FC BF = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-02 09:43
 160 11162 H 7200 = 95 1E A2 55 75 AA 96 B5 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = VNMVTV-002 =  =  = 2026-12-02 09:54
 160 11190 H 7200 = 07 61 CC 34 78 1F EE 85 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-02 11:37
+130 11638 H 7200 = DF 52 89 BA 1D 56 72 E5 = Beach soccer 10°E  7 East = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi19_GNVE = CAF Beach Soccer Africa Cup of Nations Senegal 2026 - Malawi vs Angola =  = 2026-12-02 17:44
 130 11685 H 7200 = CA 33 B1 AE C4 FA FF BD = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-02 08:13
 130 11685 H 7200 = CA 33 B1 AE C4 FA FF BD = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-02 13:52
 1005 4115 H 7200 = CC 3B A1 A8 23 4C 3B AA = Water Sports (Swimming Water Polo: Various Satellites) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-02 13:59
