@@ -1,7 +1,8 @@
-130 11635 V 9600 = 93 1C 7C 2B 1A 53 41 AE = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = G21 Via 2 =  =  = 2026-12-03 22:57
+100 3895 V 3750 = D9 52 76 A1 6D F6 52 B5 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:0 = SIGNAL 7 =  =  = 2026-12-03 23:58
+130 11642 H 9600 = A2 13 44 F9 23 23 32 78 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01 ACB =  =  = 2026-12-03 23:14
 130 12679 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 123 A =  =  = 2026-12-03 18:51
 160 12537 H 7200 = 57 E2 6E A7 8D 96 EF 12 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4.2.0 = ITA 491 PIACENZA MAIN =  =  = 2026-12-03 22:42
-130 11058 H 7199 = 98 CD 5D C2 ED 62 EF 3E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-03 22:08
+130 11058 H 7199 = 98 CD 5D C2 ED 62 EF 3E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-03 22:08
 130 10839 V 7199 = D1 20 3E 2F 79 FF DF 57 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-03 18:10
 130 11090 H 7199 = D1 20 3E 2F 79 FF CF 47 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea =  =  = 2026-12-03 18:54
 130 12526 H 7199 = 82 5A AD 89 19 D7 98 88 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-ELM-BER-PSG =  =  = 2026-12-03 19:02
