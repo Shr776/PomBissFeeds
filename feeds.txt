@@ -1,3 +1,4 @@
+130 11618 V 7199 = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SWE-043 FIS NC TRONDHEIM =  =  = 2026-12-03 17:18
 30 4010 V 7200 = 9F F8 32 C9 68 9A CC CE = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-03 16:52
 130 11090 H 7199 = FF EB D1 BB 20 4E 01 6F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = ISU STWT5 Beijing =  =  = 2026-12-03 12:22
 130 11058 H 7199 = 98 CD 5D C2 ED 62 EF 3E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-03 16:07
@@ -12,7 +13,6 @@
 160 11190 H 7200 = 82 E9 FE 69 97 52 16 FF = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-03 14:47
 160 11190 H 7200 = 82 E9 FE 69 97 52 16 FF = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-03 14:49
 420 11678 V 7500 = 74 69 AE 8B CD 45 62 74 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-119 Main =  =  = 2026-12-03 13:23
-1005 4145 H 7200 = FF EB D1 BB 20 4E 01 6F = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = AsiaSat 5 ( 100.5E ) = 4:2:0 = ISU STWT5 Beijing =  =  = 2026-12-03 12:59
 130 12678 H 7199 = D5 B7 F2 7E C8 E4 91 3D = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 1 =  =  = 2026-12-03 03:39
 20 12625 H 9600 = C1 34 11 06 5A 58 A1 53 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-03 00:00
 400 11155 V 4400 = 66 C6 99 C5 79 81 19 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = hd | 4.2.0 = SNG 07 - Chain A =  =  = 2026-12-03 15:24
