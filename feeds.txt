@@ -15,6 +15,8 @@
 420 11678 V 7500 = 74 69 AE 8B CD 45 62 74 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-119 Main =  =  = 2026-12-03 13:23
 130 12678 H 7199 = D5 B7 F2 7E C8 E4 91 3D = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 1 =  =  = 2026-12-03 03:39
 20 12625 H 9600 = C1 34 11 06 5A 58 A1 53 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-03 00:00
+130 10838 V 7199 = D1 20 3E 2F 01 FF EC EC = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = RBM TV =  =  = 2026-12-03 17:35
+260 12631 V 3600 = FE DA FC D4 BB 00 D3 8E = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = egy-013 =  =  = 2026-12-03 17:29
 400 11155 V 4400 = 66 C6 99 C5 79 81 19 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = hd | 4.2.0 = SNG 07 - Chain A =  =  = 2026-12-03 15:24
 260 11601 H 3500 = A1 16 DF 96 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = ISH-ENC3 =  =  = 2026-12-03 16:32
 260 11140 V 8800 = 96 3A 59 29 69 11 C7 41 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:2 | 4:2:0 = UAE074-M =  =  = 2026-12-03 16:56
