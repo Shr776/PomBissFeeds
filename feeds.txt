@@ -1,6 +1,15 @@
+160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = sd | 4:2:0 = F4-1 4.5MH =  =  = 2026-12-04 18:11
+20 12702 V 7200 = 04 12 DD F3 CB 68 54 87 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-04 20:56
+130 11058 H 7199 = 2D 60 57 E4 BF D4 3A CD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = EUROLEAGUE ROUND 15 MAIN =  =  = 2026-12-04 20:52
+130 11058 H 7200 = 2D 60 57 E4 BF D4 3A CD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-04 11:52
+130 11636 V 8020 = 58 15 BA 27 94 C9 72 CF = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi11_GNVE =  =  = 2026-12-04 18:14
+1005 4164 H 7200 = FF DD D1 AD 20 4E 01 6F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = GCUK Enc 08 =  =  = 2026-12-04 20:48
+130 10847 H 7200 = AB BA 20 85 26 12 04 3C = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = E 095 MAIN =  =  = 2026-12-04 20:47
 100 3890 H 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 10B ( 10E ) = 4:2:0 = TAN004-MAIN =  =  = 2026-12-04 14:31
 130 11627 V 7199 = 13 78 F2 7D D0 7F 17 66 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC 11 =  =  = 2026-12-04 17:50
 30 11666 H 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = MRC-008-LONGINES-BUC =  =  = 2026-12-04 20:05
+130 11088 V 7200 = 13 78 F2 7D D0 7F 17 66 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi11_GNVE =  =  = 2026-12-04 20:42
+30 11082 V 3500 = 15 5A B6 25 77 81 49 41 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 3B ( 3E ) = 4.2.0 = Grapefruit =  =  = 2026-12-04 20:24
 130 12687 H 7500 = 31 0A 46 81 3B 38 9C 0F = BOXING all satellites feeds (10E .....) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-04 17:51
 1005 3966 V 7500 = 31 0A 46 81 3B 38 9C 0F = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Zuffa Boxing =  =  = 2026-12-04 20:00
 130 11068 H 7199 = 87 35 A3 5F 9C 09 87 2C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 01:33
@@ -27,15 +36,14 @@
 130 11618 V 7200 = 98 EC F1 75 07 7A 78 F9 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SWE-043 FIS NC TRONDHEIM = Mitsubishi Electric FIS Nordic Combined World Cup -Trondheim (NOR) =  = 2026-12-04 13:51
 130 11590 H 9874 = 12 26 AC E4 BD 53 41 51 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:2 = SLQ-008 MAIN =  =  = 2026-12-04 18:03
 130 11615 H 9874 = 20 28 39 81 84 99 59 76 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FIS Ski Wisla B =  =  = 2026-12-04 18:17
-130 11058 H 7200 = 2D 60 57 E4 BF D4 3A CD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-04 11:52
-130 11636 V 8020 = 58 15 BA 27 94 C9 72 CF = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi11_GNVE =  =  = 2026-12-04 18:14
-160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = sd | 4:2:0 = F4-1 4.5MH =  =  = 2026-12-04 18:11
 100 3810 H 7200 = NO KEY = UEFA International Football (Euro  Qualifiers Friendlies PreSeason Continental Cup Hybrid Legends etc) Please state if 4:2:0 or 4:2:2 = Eutelsat 10B ( 10E ) =  =  =  =  = 2026-12-04 15:00
-420 12661 V 4800 = 20 27 FE 45 ED 12 04 03 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-04 19:32
 160 11602 H 3500 = B1 16 DF A6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = sng_1 =  =  = 2026-12-04 14:00
 160 11600 H 3500 = NO KEY = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-04 18:20
 30 11084 V 3200 = NO KEY = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) =  =  =  =  = 2026-12-04 18:22
 260 11132 V 4400 = 96 3A 59 29 69 11 C7 41 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A =  =  = 2026-12-04 18:27
+390 11467 H 5000 = 20 00 20 40 00 20 00 20 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Hellas Sat 3/4 ( 39E ) = 4.2.0 = KUW-003B =  =  = 2026-12-04 20:30
+420 12661 V 4800 = 20 27 FE 45 ED 12 04 03 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-04 19:32
+160 10962 H 3332 = B8 A2 E2 3C 5A AE 45 4D = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4:2:0 =  = Regular NEWS Feed fixed Camera =  = 2026-12-04 20:18
 130 11637 H 7199 = CD CB BE 56 4D 44 BD 4E = Beach soccer 10°E  7 East = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi19_GNVE =  =  = 2026-12-04 17:57
 130 11684 H 7199 = C0 D4 FF 93 BB A3 11 6F = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-04 05:11
 130 11684 H 7199 = C0 D4 FF 93 BB A3 11 6F = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-04 13:45
