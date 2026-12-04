@@ -1,3 +1,4 @@
+420 11039 V 7200 = F5 10 45 4A 12 43 F1 46 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD = PROD2 AURILLAC main =  =  = 2026-12-04 21:02
 160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = sd | 4:2:0 = F4-1 4.5MH =  =  = 2026-12-04 18:11
 20 12702 V 7200 = 04 12 DD F3 CB 68 54 87 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-04 20:56
 130 11058 H 7199 = 2D 60 57 E4 BF D4 3A CD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = EUROLEAGUE ROUND 15 MAIN =  =  = 2026-12-04 20:52
