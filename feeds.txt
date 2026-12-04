@@ -1,1 +1,18 @@
-0 0 0 0 = NO KEY = @VUSOLO = NO SAT = NO QUALITY = کانال تخصصی لینوکس = Linux for all = لینوکس برای همه
+31 3795 H 7200 = 51 11 14 76 73 81 83 77 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3C ( 3.1E ) = 4:2:0 =  =  =  = 2026-12-04 17:56
+70 10970 V 15000 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 7C ( 7E ) = 4:2:2 =  =  =  = 2026-12-04 17:55
+130 11068 H 7199 = 87 35 A3 5F 9C 09 87 2C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 01:33
+130 11655 H 7119 = B4 6B B2 D1 29 AD 10 E6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-04 17:51
+130 11628 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-04 17:52
+130 12687 H 7500 = 31 0A 46 81 3B 38 9C 0F = BOXING all satellites feeds (10E .....) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-04 17:51
+100 3890 H 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 10B ( 10E ) = 4:2:0 = TAN004-MAIN =  =  = 2026-12-04 14:31
+130 11629 V 7199 = 13 78 F2 7D D0 7F 17 66 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi15_GNVE =  =  = 2026-12-04 17:50
+100 3810 H 7200 = NO KEY = UEFA International Football (Euro  Qualifiers Friendlies PreSeason Continental Cup Hybrid Legends etc) Please state if 4:2:0 or 4:2:2 = Eutelsat 10B ( 10E ) =  =  =  =  = 2026-12-04 15:00
+130 11609 V 7200 = A7 0E F2 A7 4D 76 E1 A4 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SWE-043 FIS CC TRONDHEIM = FIS Cross-Country World Cup -Trondheim (NOR) =  = 2026-12-04 11:47
+130 11609 V 7200 = A7 0E F2 A7 4D 76 E1 A4 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SWE-043 FIS CC TRONDHEIM = FIS Cross-Country World Cup -Trondheim (NOR) =  = 2026-12-04 13:33
+130 11618 V 7200 = 98 EC F1 75 07 7A 78 F9 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SWE-043 FIS NC TRONDHEIM = Mitsubishi Electric FIS Nordic Combined World Cup -Trondheim (NOR) =  = 2026-12-04 13:51
+130 11058 H 7200 = 2D 60 57 E4 BF D4 3A CD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-04 11:52
+130 11637 H 7199 = CD CB BE 56 4D 44 BD 4E = Beach soccer 10°E  7 East = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi19_GNVE =  =  = 2026-12-04 17:57
+160 11602 H 3500 = B1 16 DF A6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = sng_1 =  =  = 2026-12-04 14:00
+130 11684 H 7199 = C0 D4 FF 93 BB A3 11 6F = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-04 05:11
+130 11684 H 7199 = C0 D4 FF 93 BB A3 11 6F = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-04 13:45
+1005 4115 H 7200 = 32 14 CA 10 DB 1C 5D 54 = Water Sports (Swimming Water Polo: Various Satellites) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-04 13:50
