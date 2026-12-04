@@ -1,3 +1,4 @@
+30 11499 V 7499 = FC D1 12 DF 04 CC 80 50 = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-04 23:01
 70 10970 V 15000 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 7C ( 7E ) = 4:2:2 =  =  =  = 2026-12-04 17:55
 20 12511 H 15000 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 | HD =  =  =  = 2026-12-04 18:25
 20 12525 H 7200 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 =  =  =  = 2026-12-04 18:27
@@ -16,7 +17,6 @@
 420 11048 V 7200 = F4 86 45 BF 16 43 F1 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-04 23:05
 30 11082 V 3500 = 15 5A B6 25 77 81 49 41 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 3B ( 3E ) = 4.2.0 = Grapefruit =  =  = 2026-12-04 20:24
 70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 7C ( 7E ) = 4:2:2 = Polsat Sport = Liga Tauron - Zawiercie vs Norwid Czestochowa =  = 2026-12-04 23:02
-30 11499 V 7499 = FC D1 12 DF 04 CC 80 50 = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-04 23:01
 160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = sd | 4:2:0 = F4-1 4.5MH =  =  = 2026-12-04 18:11
 20 12702 V 7200 = 04 12 DD F3 CB 68 54 87 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-04 20:56
 130 11058 H 7199 = 2D 60 57 E4 BF D4 3A CD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = EUROLEAGUE ROUND 15 MAIN =  =  = 2026-12-04 20:52
