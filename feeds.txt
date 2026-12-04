@@ -1,16 +1,22 @@
-30 11499 V 7499 = FC D1 12 DF 04 CC 80 50 = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-04 23:01
-420 11245 H 7200 = F6 42 45 7D 15 43 F1 49 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD = F642-NICE =  =  = 2026-12-04 22:15
-130 11071 V 7120 = 11 DD 01 EF AA 7A A7 CB = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Rugby Bath v Bristol =  =  = 2026-12-04 22:53
-130 10829 V 7199 = FF FF D1 CF 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO =  =  = 2026-12-04 19:00
-130 10847 V 7199 = FF DC D1 AC 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main =  =  = 2026-12-04 19:26
-130 10820 V 7199 = FF AD D1 7D 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR-BRA SWE-GER =  =  = 2026-12-04 19:28
-130 10828 H 7199 = FF AB D1 7B 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-04 22:03
 70 10970 V 15000 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 7C ( 7E ) = 4:2:2 =  =  =  = 2026-12-04 17:55
 20 12511 H 15000 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 | HD =  =  =  = 2026-12-04 18:25
 20 12525 H 7200 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 =  =  =  = 2026-12-04 18:27
 0 10994 V 7200 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST =  = 4:2:2 =  =  =  = 2026-12-04 18:37
 0 10984 V 7200 = 71 4C 16 D3 35 B2 0A F1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST =  = 4:2:0 =  =  =  = 2026-12-04 18:38
 130 10838 H 7200 = 28 31 10 69 23 16 46 7F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 5 =  =  = 2026-12-04 21:39
+130 11061 V 7119 = FE 33 6A 9B 34 26 C3 1D = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Sheffield v West Ham =  =  = 2026-12-04 23:08
+130 11061 V 7119 = FE 33 6A 9B 34 26 C3 1D = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Sheffield v West Ham =  =  = 2026-12-04 23:17
+130 10829 V 7199 = FF FF D1 CF 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO =  =  = 2026-12-04 19:00
+130 10847 V 7199 = FF DC D1 AC 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main =  =  = 2026-12-04 19:26
+130 10820 V 7199 = FF AD D1 7D 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR-BRA SWE-GER =  =  = 2026-12-04 19:28
+130 10828 H 7199 = FF AB D1 7B 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-04 22:03
+130 10847 V 7199 = FF FD D1 CD 20 4E 79 E7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main =  =  = 2026-12-04 23:15
+420 11245 H 7200 = F6 42 45 7D 15 43 F1 49 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD = F642-NICE =  =  = 2026-12-04 22:15
+130 11071 V 7120 = 11 DD 01 EF AA 7A A7 CB = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Rugby Bath v Bristol =  =  = 2026-12-04 22:53
+420 11048 V 7200 = F4 86 45 BF 16 43 F1 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-04 23:05
+30 11082 V 3500 = 15 5A B6 25 77 81 49 41 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 3B ( 3E ) = 4.2.0 = Grapefruit =  =  = 2026-12-04 20:24
+70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 7C ( 7E ) = 4:2:2 = Polsat Sport = Liga Tauron - Zawiercie vs Norwid Czestochowa =  = 2026-12-04 23:02
+30 11499 V 7499 = FC D1 12 DF 04 CC 80 50 = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-04 23:01
 160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = sd | 4:2:0 = F4-1 4.5MH =  =  = 2026-12-04 18:11
 20 12702 V 7200 = 04 12 DD F3 CB 68 54 87 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-04 20:56
 130 11058 H 7199 = 2D 60 57 E4 BF D4 3A CD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = EUROLEAGUE ROUND 15 MAIN =  =  = 2026-12-04 20:52
@@ -19,7 +25,6 @@
 130 11627 V 7199 = 13 78 F2 7D D0 7F 17 66 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC 11 =  =  = 2026-12-04 17:50
 30 11666 H 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = MRC-008-LONGINES-BUC =  =  = 2026-12-04 20:05
 130 11088 V 7200 = 13 78 F2 7D D0 7F 17 66 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi11_GNVE =  =  = 2026-12-04 20:42
-30 11082 V 3500 = 15 5A B6 25 77 81 49 41 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 3B ( 3E ) = 4.2.0 = Grapefruit =  =  = 2026-12-04 20:24
 130 12687 H 7500 = 31 0A 46 81 3B 38 9C 0F = BOXING all satellites feeds (10E .....) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-04 17:51
 1005 3966 V 7500 = 31 0A 46 81 3B 38 9C 0F = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Zuffa Boxing =  =  = 2026-12-04 20:00
 130 11068 H 7199 = 87 35 A3 5F 9C 09 87 2C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-04 01:33
