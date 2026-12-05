@@ -1,3 +1,7 @@
+420 11163 H 7200 = F4 86 46 C0 27 53 F2 6C = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-05 17:10
+130 11676 H 7120 = 7C 12 01 8F 02 7B AA 27 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Herlequins v Leicester =  =  = 2026-12-05 18:28
+70 11173 H 7200 = F5 77 46 B2 32 53 F2 77 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 7C ( 7E ) = 4:2:0 =  = TOP 14 - Pau vs Stade Francais =  = 2026-12-05 20:06
+130 11667 V 7119 = 99 00 AA 43 CC 44 55 65 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Saracens V Northampton =  =  = 2026-12-05 21:03
 420 10968 V 7500 = 41 35 F6 6C 7B EE BD 26 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 MAIN =  =  = 2026-12-05 13:06
 420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 18:26
 420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 20:56
@@ -25,9 +29,6 @@
 1005 3840 H 30000 = 30 70 D6 76 00 F6 16 0C = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Villarreal vs Real Sociedad =  = 2026-12-05 20:07
 1005 3840 H 30000 = 42 0F E8 39 00 55 97 EC = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 3 = Barcelona vs Celta de Vigo =  = 2026-12-05 20:14
 130 11655 H 7199 = BC 20 26 02 12 05 CB E2 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-05 20:11
-420 11163 H 7200 = F4 86 46 C0 27 53 F2 6C = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-05 17:10
-130 11676 H 7120 = 7C 12 01 8F 02 7B AA 27 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Herlequins v Leicester =  =  = 2026-12-05 18:28
-70 11173 H 7200 = F5 77 46 B2 32 53 F2 77 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 7C ( 7E ) = 4:2:0 =  = TOP 14 - Pau vs Stade Francais =  = 2026-12-05 20:06
 30 12737 H 7200 = 23 23 AB F1 22 71 FF 92 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3B ( 3E ) = 4:2:0 = MRC003-MAIN =  =  = 2026-12-05 19:17
 130 12551 H 9750 = 05 12 AB C2 DF 20 26 25 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4.2.0 = Ireland v Poland World =  =  = 2026-12-05 20:06
 -8 11463 V 7200 = FD A5 31 D3 05 DD 79 5B = BOXING all satellites feeds (10E .....) = Thor 5/6/7 ( 0.8W ) = 4:2:0 =  =  =  = 2026-12-05 20:04
