@@ -1,7 +1,17 @@
+1005 3860 V 30000 = E6 C6 96 42 5A 5F D7 90 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = LK ENC 10 =  =  = 2026-12-05 13:20
+0 11589 H 9875 = 12 26 AC E4 BD 53 41 51 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. =  =  =  =  =  = 2026-12-05 13:31
+19 10799 H 7199 = NO KEY = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = BulgariaSat 1 ( 1.9E ) =  =  =  =  = 2026-12-05 13:41
+130 11058 H 7200 = 72 4C 9D 5B B4 35 29 12 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-05 13:43
+130 11067 H 7200 = 33 CA BC B9 76 A9 34 53 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-05 13:52
 130 11609 V 7200 = 44 27 BE 29 34 46 55 CF = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SWE-043 FIS CC TRONDHEIM = Mitsubishi Electric FIS Nordic Combined World Cup -Trondheim (NOR) =  = 2026-12-05 11:43
+1005 4155 V 7200 = 5B 3E 47 E0 AA EF 78 11 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNSSTC-01 main =  =  = 2026-12-05 13:39
+130 11082 H 7200 = 3A 27 CB 2C EE 1E E5 F1 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = TENNIS = Nitto ATP Finals - Turin (ITA) =  = 2026-12-05 13:09
+30 10976 H 3599 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 3B ( 3E ) =  =  =  =  = 2026-12-05 13:06
+420 10968 V 7500 = 41 35 F6 6C 7B EE BD 26 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 MAIN =  =  = 2026-12-05 13:06
 1005 3840 H 30000 = E8 7C 1B 7F 1B 20 76 B1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Rayo Vallecano vs Levante =  = 2026-12-05 08:53
 192 11817 V 31428 = 98 AE ED 33 9C C0 D0 2C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Astra 1N/1P ( 19.2E ) = 4:2:0 = Astra 1 Service 1 = BKFC Fight Night HERSHEY =  = 2026-12-05 06:37
 0 11466 V 16960 = FC D1 12 DF 04 CC 80 50 = BELGIAN FOOTBALL @ 7°E 10°E =  = HD = HOL324 FEED FR Newslive.nl =  =  = 2026-12-05 00:35
+420 11084 V 6900 = 90 81 27 38 65 43 58 00 = Bulgaria Football Feeds = Türksat 3A/4A/5B/6A ( 42E ) = HD = ATV Broadcast Solutions =  =  = 2026-12-05 14:01
 130 10828 H 7200 = E7 3F FD 23 AD 12 05 C4 = Athletics Marathons etc (10°E 7°E 100.5°E.... etc) = HotBird 13F/13G ( 13E ) = 4.2.0 | 4:2:0 = ENC-1 MAIN =  =  = 2026-12-05 11:38
 130 12706 H 7200 = BA CA DE 62 AB 05 12 C2 = JUDO  KARATE FEEDS = HotBird 13F/13G ( 13E ) = 4.2.0 | 4:2:0 = Fi03 KDDI =  =  = 2026-12-05 11:24
 420 11672 V 7200 = 23 15 73 AB 10 D4 E4 C8 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  =  = 2026-12-05 11:20
