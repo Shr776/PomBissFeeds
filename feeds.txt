@@ -4,7 +4,11 @@
 130 12601 V 7199 = EE 55 AB EE DD 05 12 F4 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-05 22:10
 100 11285 V 7200 = CB AD 05 7D 12 FF CA DB = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 10B ( 10E ) = 4.2.0 = F558 inter FOOT =  =  = 2026-12-05 22:41
 70 11165 V 7199 = AB CF 05 7F 12 ED FF FE = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-05 22:57
+420 11138 V 5000 = DB E6 9D 5E 07 CB 84 56 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Türksat 3A/4A/5B/6A ( 42E ) = HD = ITA_907_B =  =  = 2026-12-05 23:03
+70 11134 V 4999 = E5 B2 DE 75 07 CB 66 38 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-05 23:08
+420 11138 V 5000 = DB E6 9D 5E 07 CB 84 56 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Türksat 3A/4A/5B/6A ( 42E ) = HD = ITA_907_B =  =  = 2026-12-05 23:29
 130 10820 V 7199 = E7 9F FB 81 DD 12 05 F4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-05 22:27
+130 10848 H 7199 = E7 9F FA 80 CD 12 05 E4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea =  =  = 2026-12-05 23:12
 420 10968 V 7500 = 41 35 F6 6C 7B EE BD 26 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 MAIN =  =  = 2026-12-05 13:06
 420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 18:26
 420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 20:56
