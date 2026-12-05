@@ -1,28 +1,34 @@
-30 10959 H 7200 = 51 3B 68 F4 8C 30 5E 1A = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORT =  =  = 2026-12-05 18:18
-130 11070 V 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi11_GNVE =  =  = 2026-12-05 20:21
-215 11180 H 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 21B ( 21.5E ) = 4:2:0 =  =  =  = 2026-12-05 20:35
-160 12519 H 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4.2.0 | HD = Service-1 =  =  = 2026-12-05 21:23
-160 12538 H 7199 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-05 22:00
 30 12737 H 7200 = 23 23 AB F1 22 71 FF 92 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3B ( 3E ) = 4:2:0 = MRC003-MAIN =  =  = 2026-12-05 19:17
 130 12551 H 9750 = 05 12 AB C2 DF 20 26 25 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4.2.0 = Ireland v Poland World =  =  = 2026-12-05 20:06
 100 11285 V 7200 = CB AD 05 7D 12 FF CA DB = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 10B ( 10E ) = 4.2.0 = F558 inter FOOT =  =  = 2026-12-05 21:42
-1005 3840 H 30000 = E8 7C 1B 7F 1B 20 76 B1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Rayo Vallecano vs Levante =  = 2026-12-05 08:53
-1005 3840 H 30000 = 30 70 D6 76 00 F6 16 0C = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Villarreal vs Real Sociedad =  = 2026-12-05 20:07
-1005 3840 H 30000 = 42 0F E8 39 00 55 97 EC = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 3 = Barcelona vs Celta de Vigo =  = 2026-12-05 20:14
-1005 3840 H 30000 = D7 AC C1 44 54 FD 52 A3 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = Barcelona vs Celta de Vigo =  = 2026-12-05 21:14
-130 10839 H 7199 = E7 9F FA 80 ED 12 05 04 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-05 18:24
-130 10820 V 7199 = E7 9F FB 81 BD 12 05 D4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-05 19:45
-130 10848 H 7199 = E7 9F FA 80 CD 12 05 E4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea =  =  = 2026-12-05 19:48
-130 10839 H 7199 = E7 9F FA 80 BD 12 05 D4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-05 21:12
+130 12601 V 7199 = EE 55 AB EE DD 05 12 F4 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-05 22:10
+100 11285 V 7200 = CB AD 05 7D 12 FF CA DB = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 10B ( 10E ) = 4.2.0 = F558 inter FOOT =  =  = 2026-12-05 22:41
+70 11165 V 7199 = AB CF 05 7F 12 ED FF FE = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-05 22:57
+130 10820 V 7199 = E7 9F FB 81 DD 12 05 F4 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-05 22:27
+420 10968 V 7500 = 41 35 F6 6C 7B EE BD 26 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 MAIN =  =  = 2026-12-05 13:06
+420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 18:26
+420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 20:56
+160 11189 H 4936 = 20 10 20 50 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-05 22:24
 420 11163 H 7200 = F4 86 46 C0 27 53 F2 6C = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-05 17:10
 130 11676 H 7120 = 7C 12 01 8F 02 7B AA 27 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Herlequins v Leicester =  =  = 2026-12-05 18:28
 70 11173 H 7200 = F5 77 46 B2 32 53 F2 77 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 7C ( 7E ) = 4:2:0 =  = TOP 14 - Pau vs Stade Francais =  = 2026-12-05 20:06
 130 11667 H 7119 = 99 00 AA 43 CC 44 55 65 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Saracens V Northampton =  =  = 2026-12-05 21:03
-420 10968 V 7500 = 41 35 F6 6C 7B EE BD 26 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 MAIN =  =  = 2026-12-05 13:06
-420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 18:26
-420 11624 V 7500 = 84 F5 3E B7 15 4A EC 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-036 MAIN =  =  = 2026-12-05 20:56
+100 11246 H 7200 = 1E 83 F2 93 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 = URC =  =  = 2026-12-05 22:12
+160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-033 out1 = Boxing: MB Boxing Night 30: The Battle Of Legnica - middleweight: Karol Welter - John Serunjogi =  = 2026-12-05 22:06
+130 10857 H 7199 = 28 31 BB 41 AA 16 46 06 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 7 =  =  = 2026-12-05 22:05
+130 11058 H 7200 = 72 4C 9D 5B B4 35 29 12 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Dutch Eredivisie - Willem II vs Feyenoord =  = 2026-12-05 13:43
+130 11058 H 7200 = 72 4C 9D 5B B4 35 31 1A = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-12-05 22:03
+30 10959 H 7200 = 51 3B 68 F4 8C 30 5E 1A = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORT =  =  = 2026-12-05 18:18
+130 11070 V 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi11_GNVE =  =  = 2026-12-05 20:21
+215 11180 H 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 21B ( 21.5E ) = 4:2:0 =  =  =  = 2026-12-05 20:35
+160 12519 H 7200 = E6 C6 96 42 5A 5F D7 90 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4.2.0 | HD = Service-1 =  =  = 2026-12-05 21:23
+1005 3840 H 30000 = E8 7C 1B 7F 1B 20 76 B1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Rayo Vallecano vs Levante =  = 2026-12-05 08:53
+1005 3840 H 30000 = 30 70 D6 76 00 F6 16 0C = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Villarreal vs Real Sociedad =  = 2026-12-05 20:07
+1005 3840 H 30000 = 42 0F E8 39 00 55 97 EC = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 3 = Barcelona vs Celta de Vigo =  = 2026-12-05 20:14
+1005 3840 H 30000 = D7 AC C1 44 54 FD 52 A3 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = Barcelona vs Celta de Vigo =  = 2026-12-05 21:14
 130 11067 H 7200 = 33 CA BC B9 76 A9 34 53 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = UFC Fight Night - Adesanya vs Kopylov =  = 2026-12-05 13:52
 160 12607 H 30000 = 62 98 A7 A1 BB 5E 32 4B = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:2 = TX-1 SAT =  =  = 2026-12-05 17:18
+-8 11463 V 7200 = FD A5 31 D3 05 DD 79 5B = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Thor 5/6/7 ( 0.8W ) = 4:2:0 =  =  =  = 2026-12-05 20:04
 130 11067 H 7200 = 33 CA BC B9 76 A9 34 53 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = UFC Fight Night - Adesanya vs Kopylov =  = 2026-12-05 20:10
 1005 3966 V 7200 = F2 34 AC D2 22 38 11 6B = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-05 20:34
 160 12510 H 7199 = B4 54 BC C4 A1 1C 23 E0 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-05 20:36
@@ -38,17 +44,8 @@
 70 11067 V 7200 = AB 32 A2 7F 2C 23 2A 79 = UEFA International Football (Euro  Qualifiers Friendlies PreSeason Continental Cup Hybrid Legends etc) Please state if 4:2:0 or 4:2:2 = Eutelsat 7C ( 7E ) = 4:2:0 = SWE-054 MAIN =  =  = 2026-12-05 18:48
 70 11047 V 9875 = 72 A1 D6 E9 C0 AF 90 FF = UEFA International Football (Euro  Qualifiers Friendlies PreSeason Continental Cup Hybrid Legends etc) Please state if 4:2:0 or 4:2:2 = Eutelsat 7C ( 7E ) = 4:2:0 = NLEMG HOL-312-1 = FIFA World Cup, Women - Netherlands vs Slovenia =  = 2026-12-05 20:18
 130 11655 H 7199 = BC 20 26 02 12 05 CB E2 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-05 20:11
--8 11463 V 7200 = FD A5 31 D3 05 DD 79 5B = BOXING all satellites feeds (10E .....) = Thor 5/6/7 ( 0.8W ) = 4:2:0 =  =  =  = 2026-12-05 20:04
 420 11678 V 7500 = 5C 9D ED E6 1D DA 90 87 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-143A =  =  = 2026-12-05 17:31
 420 11646 V 7500 = E7 E2 5F 28 BA 7A 17 4B = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 123 A =  =  = 2026-12-05 20:00
-130 11628 H 7119 = EE FA D3 BB 3A 32 99 05 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch - Bolton v Blackburn =  =  = 2026-12-05 15:23
-1005 3992 V 7119 = 09 9E 4A F1 44 B2 56 4C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-05 16:43
-130 12525 H 7119 = 09 9E 4A F1 44 B2 56 4C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4.2.0 = Pitch-Stoke v QPR =  =  = 2026-12-05 18:09
-130 11630 H 7119 = FE A4 64 66 B8 3F C3 78 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4.2.0 = Pitch - Bolton v Blackburn =  =  = 2026-12-05 18:17
-100 11276 H 7199 = 6C AE BE D8 E3 9D BF 3F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4:2:2 = Unname =  =  = 2026-12-05 18:18
-130 12583 V 7199 = 28 31 1D 76 43 16 46 9F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 3 =  =  = 2026-12-05 19:35
--8 10983 V 7200 = 6C AE BE D8 E3 9D BF 3F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Thor 5/6/7 ( 0.8W ) = 4:2:0 =  =  =  = 2026-12-05 19:50
-100 11264 V 15000 = 6C AE BE D8 E3 9D BF 3F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4:2:2 = Unname =  =  = 2026-12-05 19:59
 0 11466 V 16960 = FC D1 12 DF 04 CC 80 50 = BELGIAN FOOTBALL @ 7°E 10°E =  = HD = HOL324 FEED FR Newslive.nl =  =  = 2026-12-05 00:35
 750 11086 V 7500 = FC D2 12 E0 05 CC 10 E1 = BELGIAN FOOTBALL @ 7°E 10°E = ABS 2/2A ( 75E ) = 4:2:2 = BEL096 STBY CHA-STVV =  =  = 2026-12-05 18:44
 130 11609 V 7200 = 44 27 BE 29 34 46 55 CF = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SWE-043 FIS CC TRONDHEIM = Mitsubishi Electric FIS Nordic Combined World Cup -Trondheim (NOR) =  = 2026-12-05 11:43
@@ -59,8 +56,8 @@
 30 4031 V 7200 = FA CA 55 19 11 AD DA 98 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Eutelsat 3B ( 3E ) = 4:2:0 = IRL 2026 Navi Mumbai Main =  =  = 2026-12-05 17:20
 30 4010 V 7200 = D4 7C 64 B4 5D 2C BA 43 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-05 17:04
 160 12545 H 7200 = 05 12 AA C1 BB 20 26 01 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 = E-228 Main =  =  = 2026-12-05 14:03
-130 11058 H 7200 = 72 4C 9D 5B B4 35 29 12 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Dutch Eredivisie - Willem II vs Feyenoord =  = 2026-12-05 13:43
 130 11082 H 7200 = 3A 27 CB 2C EE 1E E5 F1 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = TENNIS = Nitto ATP Finals - Turin (ITA) =  = 2026-12-05 13:09
+70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = SPORT Shows  Press Conference (News Awards  Magazine Shows eg Sky SportTransworldOmnisport) feeds = Eutelsat 7C ( 7E ) = 4.2.2 = POL-068_ch1 = Gala Guttmanny 2026 =  = 2026-12-05 22:22
 130 11609 V 7500 = 16 27 FE 3B ED 20 26 33 = Concert feed = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 =  =  = 2026-12-05 21:50
 420 12661 V 4800 = FE ED 10 FB 15 19 97 C5 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC SEC =  =  = 2026-12-05 20:01
 192 11220 H 9875 = A2 6D BA C9 12 05 CE E5 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Astra 1N/1P ( 19.2E ) = HD = ZDF DSNG =  =  = 2026-12-05 21:26
