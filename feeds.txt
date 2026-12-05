@@ -1,3 +1,4 @@
+160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-033 out1 = Boxing: MB Boxing Night 30: The Battle Of Legnica - middleweight: Karol Welter - John Serunjogi =  = 2026-12-05 22:06
 30 12737 H 7200 = 23 23 AB F1 22 71 FF 92 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3B ( 3E ) = 4:2:0 = MRC003-MAIN =  =  = 2026-12-05 19:17
 130 12551 H 9750 = 05 12 AB C2 DF 20 26 25 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4.2.0 = Ireland v Poland World =  =  = 2026-12-05 20:06
 100 11285 V 7200 = CB AD 05 7D 12 FF CA DB = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 10B ( 10E ) = 4.2.0 = F558 inter FOOT =  =  = 2026-12-05 21:42
@@ -18,7 +19,6 @@
 70 11173 H 7200 = F5 77 46 B2 32 53 F2 77 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 7C ( 7E ) = 4:2:0 =  = TOP 14 - Pau vs Stade Francais =  = 2026-12-05 20:06
 130 11667 H 7119 = 99 00 AA 43 CC 44 55 65 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Saracens V Northampton =  =  = 2026-12-05 21:03
 100 11246 H 7200 = 1E 83 F2 93 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 = URC =  =  = 2026-12-05 22:12
-160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-033 out1 = Boxing: MB Boxing Night 30: The Battle Of Legnica - middleweight: Karol Welter - John Serunjogi =  = 2026-12-05 22:06
 130 10857 H 7199 = 28 31 BB 41 AA 16 46 06 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 7 =  =  = 2026-12-05 22:05
 130 11058 H 7200 = 72 4C 9D 5B B4 35 29 12 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Dutch Eredivisie - Willem II vs Feyenoord =  = 2026-12-05 13:43
 130 11058 H 7200 = 72 4C 9D 5B B4 35 31 1A = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-12-05 22:03
