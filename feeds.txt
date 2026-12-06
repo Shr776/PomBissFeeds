@@ -1,3 +1,5 @@
+1130 11305 V 7200 = BC 20 26 02 12 06 CB E3 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Palapa D ( 113E ) = 4.2.0 = E 095 MAIN =  =  = 2026-12-06 17:07
+160 11153 H 7199 = AA AA 06 5A 12 BB BB 88 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 = E-73 =  =  = 2026-12-06 21:34
 130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie =  = 2026-12-06 07:19
 130 11067 H 7200 = 72 4C 9D 5B B4 35 35 1E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Eredivisie =  = 2026-12-06 16:59
 130 11058 H 7199 = 72 4C 9D 5B B4 35 37 20 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-06 21:00
@@ -53,7 +55,6 @@
 19 11128 V 15000 = 94 7A 02 10 49 69 DA 8C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = BulgariaSat 1 ( 1.9E ) = 4.2.2 =  =  =  = 2026-12-06 16:38
 160 10970 V 15000 = 7B F5 3B AB 88 0B B4 47 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 16D ( 16E ) = 4:2:2 = unnamed =  =  = 2026-12-06 17:15
 48 12676 H 15000 = 94 7A 02 10 49 69 DA 8C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 4A ( 4.8E ) = HD = plymouth fa cup =  =  = 2026-12-06 17:53
-1130 11305 V 7200 = BC 20 26 02 12 06 CB E3 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Palapa D ( 113E ) = 4.2.0 = E 095 MAIN =  =  = 2026-12-06 17:07
 0 11471 V 7499 = FC D3 12 E1 06 CC 12 E4 = BELGIAN FOOTBALL @ 7°E 10°E =  = HD =  =  =  = 2026-12-06 16:50
 420 11165 V 7200 = BC 41 52 4F BC A4 3E 9E = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 12:52
 100 11246 H 7200 = 3E 83 F2 83 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 = Top10 =  =  = 2026-12-06 16:21
@@ -72,6 +73,7 @@
 130 11082 H 7200 = D9 E8 99 5A 1E 7E E5 81 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = TENNIS = Nitto ATP Finals - Turin (ITA) =  = 2026-12-06 12:27
 1005 3952 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-06 00:44
 160 12512 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 02:54
+130 11637 H 7200 = 34 6C 35 D5 EF D4 08 CB = Beach soccer 10°E  7 East = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi19_GNVE =  =  = 2026-12-06 21:39
 130 4146 H 7200 = D1 20 6E 5F 01 FF CA CA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = GCUK Enc 01 =  =  = 2026-12-06 11:10
 130 10801 H 7200 = D1 20 6E 5F 01 FF BA BA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = RBM TV = ISU Speed Skating World Cup - Heerenveen =  = 2026-12-06 17:41
 1005 4007 H 7200 = D1 20 6E 5F 01 FF BA BA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 = GCUK Enc 08 = ISU Speed Skating World Cup - Heerenveen =  = 2026-12-06 19:47
