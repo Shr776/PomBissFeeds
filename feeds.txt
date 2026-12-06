@@ -1,6 +1,3 @@
-1005 3860 V 30000 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = AsiaSat 5 ( 100.5E ) = 4:2:0 = LK ENC 10 =  =  = 2026-12-06 11:20
-160 12537 H 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = hd | 4:2:0 = LK ENC 12 =  =  = 2026-12-06 14:50
-130 11186 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = LK ENC 10 =  =  = 2026-12-06 17:30
 420 10982 V 7200 = 4E A4 B6 A8 B6 B3 81 EA = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  =  = 2026-12-06 11:22
 70 10970 V 15000 = 7B F5 3B AB 88 0B B4 47 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 7C ( 7E ) = 4:2:2 = unnamed =  =  = 2026-12-06 12:29
 420 11275 V 7200 = DF 3F 4C 6A DB 7F 07 61 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 13:30
@@ -13,6 +10,14 @@
 31 11631 V 7200 = 94 7A 02 10 49 69 DA 8C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 3C ( 3.1E ) = 4.2.0 = No name =  =  = 2026-12-06 16:36
 19 11128 V 15000 = 94 7A 02 10 49 69 DA 8C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = BulgariaSat 1 ( 1.9E ) = 4.2.2 =  =  =  = 2026-12-06 16:38
 160 10970 V 15000 = 7B F5 3B AB 88 0B B4 47 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 16D ( 16E ) = 4:2:2 = unnamed =  =  = 2026-12-06 17:15
+48 12676 H 15000 = 94 7A 02 10 49 69 DA 8C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 4A ( 4.8E ) = HD = plymouth fa cup =  =  = 2026-12-06 17:53
+1005 3860 V 30000 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = AsiaSat 5 ( 100.5E ) = 4:2:0 = LK ENC 10 =  =  = 2026-12-06 11:20
+160 12537 H 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = hd | 4:2:0 = LK ENC 12 =  =  = 2026-12-06 14:50
+130 11186 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = LK ENC 10 =  =  = 2026-12-06 17:30
+130 11204 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = GVA_Fi05 =  =  = 2026-12-06 17:33
+130 11627 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = LK ENC11 =  =  = 2026-12-06 17:35
+130 11213 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Service-1 =  =  = 2026-12-06 17:38
+130 11195 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = GVA_Fi04 =  =  = 2026-12-06 17:43
 130 10820 V 7200 = D1 20 6E 5F 79 FF EE 66 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR BRA SWE SVK = Women's EHF EURO 2026 - =  = 2026-12-06 17:14
 1130 11305 V 7200 = BC 20 26 02 12 06 CB E3 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Palapa D ( 113E ) = 4.2.0 = E 095 MAIN =  =  = 2026-12-06 17:07
 130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie =  = 2026-12-06 07:19
@@ -45,6 +50,9 @@
 1005 3840 H 30000 = A4 80 FE 22 8A 4E DE B6 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Athletic Club vs Real Madrid =  = 2026-12-06 06:17
 1005 3952 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-06 00:44
 160 12512 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 02:54
+130 4146 H 7200 = D1 20 6E 5F 01 FF CA CA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = GCUK Enc 01 =  =  = 2026-12-06 11:10
+130 10801 H 7200 = D1 20 6E 5F 01 FF BA BA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = RBM TV = ISU Speed Skating World Cup - Heerenveen =  = 2026-12-06 17:41
+216 0200 H  = FE ED 06 F1 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-06 17:41
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.0 = TVP POL-32 ENC 1 = Football: Betclic 1. Liga Ruch Chorzów - Puszcza Niepołomice =  = 2026-12-06 15:40
 160 12639 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-033 out1 = PKO BP Ekstraklasa - match: Pogoń Szczecin - Górnik Zabrze =  = 2026-12-06 16:35
 0 11464 V 7200 = 23 15 73 AB 10 D4 E4 C8 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W =  = 4.2.0 = No name =  =  = 2026-12-06 16:31
@@ -54,4 +62,3 @@
 1005 4115 H 7200 = 32 14 CA 10 DB 1C 5D 54 = Water Sports (Swimming Water Polo: Various Satellites) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Beijing2026 =  =  = 2026-12-06 13:11
 1005 12649 V 8000 = 20 26 12 58 04 05 06 0F = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = SET_SNG =  =  = 2026-12-06 12:50
 420 11132 V 5001 = 73 70 85 68 07 CC 60 33 = ITALY Feeds RAI  Mediaset (News Sports News TV Shows NOT Live Sports ie NOT Italian Football) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 12:34
-130 4146 H 7200 = D1 20 6E 5F 01 FF CA CA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = GCUK Enc 01 =  =  = 2026-12-06 11:10
