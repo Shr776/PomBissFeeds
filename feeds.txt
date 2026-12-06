@@ -1,11 +1,18 @@
-192 12266 H 31428 = 3D 83 4C 0C 8F 75 0A 0E = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  = NFL - Detroit Lions vs Atlanta Falcons =  = 2026-12-06 10:46
-1005 3975 V 7500 = 94 1E 0C BE BD 98 65 BA = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-06 19:59
-1005 3966 V 7500 = 2E 16 C7 0B C1 96 71 C8 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-06 20:01
+130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie =  = 2026-12-06 07:19
+130 11067 H 7200 = 72 4C 9D 5B B4 35 35 1E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Eredivisie =  = 2026-12-06 16:59
+130 11058 H 7199 = 72 4C 9D 5B B4 35 37 20 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-06 21:00
 130 10820 V 7200 = D1 20 6E 5F 79 FF EE 66 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR BRA SWE SVK = Women's EHF EURO 2026 - =  = 2026-12-06 17:14
 130 10848 H 7200 = D1 20 6E 5F 79 FF EB 63 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = EHF BRNO =  =  = 2026-12-06 19:57
+160 12718 H 4998 = 13 57 AB 15 CD 24 68 59 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 20:08
+130 10838 H 7200 = D1 20 6E 5F 79 FF BA 32 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = ITA-415 Main =  =  = 2026-12-06 20:20
+130 10820 V 7200 = D1 20 6E 5F 79 FF DA 52 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR BRA GER SRB =  =  = 2026-12-06 20:47
+130 10811 H 7199 = 07 6C C9 3C 3D 5B FF 97 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-06 18:42
+130 10819 H 7200 = 05 CA 8D 5C D7 67 01 3F = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Greek Super League - Paok vs Volos =  = 2026-12-06 20:46
 160 10975 H 3600 = NO KEY = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-06 14:35
 20 12525 H 7200 = 06 12 CA E2 AE 11 02 C1 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = 4:2:0 = D-473 Regensburg =  =  = 2026-12-06 16:48
 1005 4117 V 9875 = 60 78 D8 B0 D4 CB 64 03 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi17_GNVE =  =  = 2026-12-06 19:53
+130 11614 V 14400 = B2 20 41 13 3B 0D 98 E0 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4.2.0 = Fi18_GNVE =  =  = 2026-12-06 20:33
+130 10827 H 7500 = 16 27 FE 3B ED 20 26 33 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4.2.0 = UKI-1852 C1 =  =  = 2026-12-06 20:30
 1005 3860 V 30000 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = AsiaSat 5 ( 100.5E ) = 4:2:0 = LK ENC 10 =  =  = 2026-12-06 11:20
 160 12537 H 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = hd | 4:2:0 = LK ENC 12 =  =  = 2026-12-06 14:50
 130 11186 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = LK ENC 10 =  =  = 2026-12-06 17:30
@@ -14,17 +21,25 @@
 130 11213 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Service-1 =  =  = 2026-12-06 17:38
 130 11195 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = GVA_Fi04 =  =  = 2026-12-06 17:43
 31 3974 H 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3C ( 3.1E ) = hd | 4:2:0 =  =  =  = 2026-12-06 19:12
-30 4018 V 7200 = FA CA 55 19 11 AD DA 98 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Eutelsat 3B ( 3E ) = 4:2:0 = IRL 2026 Navi Mumbai Main =  =  = 2026-12-06 19:08
-130 10811 H 7199 = 07 6C C9 3C 3D 5B FF 97 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-06 18:42
-160 12510 H 7200 = 01 E9 D9 C3 5B DE 65 9E = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4.2.0 = ITA633_BACKUP =  =  = 2026-12-06 16:45
-130 11636 V 7200 = 95 5C 80 71 B9 DE 21 B8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Liga SOLVERDE Volleyball - Efanor vs Braga =  = 2026-12-06 18:12
+130 11070 V 7200 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = GVA_Fi06 =  =  = 2026-12-06 20:27
 420 11687 V 7500 = F4 45 96 CF F5 20 DA EF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-06 14:17
 420 11687 V 7500 = F4 45 96 CF F5 20 DA EF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-06 15:08
 130 11666 H 7200 = D6 C2 E9 81 A4 F8 13 AF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = TANDBERG = Greece Stoiximan GBL - Mykonos vs Panathinaikos =  = 2026-12-06 15:30
 420 11656 V 7500 = 27 3E CE 33 F0 AA 3E D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR122A =  =  = 2026-12-06 16:06
 1105 11051 V 7500 = 30 AC 59 35 70 EE D4 32 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ChinaSat 10 ( 110.5E ) = 4.2.2 = TUR-119 Main =  =  = 2026-12-06 18:10
+130 11088 V 7200 = B6 E2 05 9D B5 D3 5D E5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = Fi01_ACB =  =  = 2026-12-06 20:25
+130 11676 H 7200 = F1 E7 A3 7B B9 D6 25 B4 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = E394 main = Greece Stoiximan GBL - =  = 2026-12-06 20:26
 1005 3840 H 30000 = A4 80 FE 22 8A 4E DE B6 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Athletic Club vs Real Madrid =  = 2026-12-06 06:17
 1005 3840 H 30001 = 51 12 C0 23 12 D5 DA C1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 4 = Spain - LALIGA EA SPORTS Matchday 15 = Athletic Club vs Real Madrid = 2026-12-06 18:08
+1005 3840 H 30001 = EF AE 4B E8 9B C7 9C FE = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 2 = Spain - LALIGA EA SPORTS Matchday 15 = Getafe CF vs Valencia CF = 2026-12-06 20:13
+192 12266 H 31428 = 3D 83 4C 0C 8F 75 0A 0E = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  = NFL - Detroit Lions vs Atlanta Falcons =  = 2026-12-06 10:46
+1005 3975 V 7500 = 94 1E 0C BE BD 98 65 BA = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-06 19:59
+1005 3966 V 7500 = 2E 16 C7 0B C1 96 71 C8 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-06 20:01
+1005 3984 V 7500 = 25 68 CF 5C 91 DC 58 C5 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-12-06 20:07
+1005 3993 V 7500 = 11 FF C8 D8 15 E6 E7 E2 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-12-06 20:08
+30 4018 V 7200 = FA CA 55 19 11 AD DA 98 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Eutelsat 3B ( 3E ) = 4:2:0 = IRL 2026 Navi Mumbai Main =  =  = 2026-12-06 19:08
+160 12510 H 7200 = 01 E9 D9 C3 5B DE 65 9E = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4.2.0 = ITA633_BACKUP =  =  = 2026-12-06 16:45
+130 11636 V 7200 = 95 5C 80 71 B9 DE 21 B8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Liga SOLVERDE Volleyball - Efanor vs Braga =  = 2026-12-06 18:12
 420 10982 V 7200 = 4E A4 B6 A8 B6 B3 81 EA = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  =  = 2026-12-06 11:22
 70 10970 V 15000 = 7B F5 3B AB 88 0B B4 47 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 7C ( 7E ) = 4:2:2 = unnamed =  =  = 2026-12-06 12:29
 420 11275 V 7200 = DF 3F 4C 6A DB 7F 07 61 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 13:30
@@ -39,9 +54,6 @@
 160 10970 V 15000 = 7B F5 3B AB 88 0B B4 47 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 16D ( 16E ) = 4:2:2 = unnamed =  =  = 2026-12-06 17:15
 48 12676 H 15000 = 94 7A 02 10 49 69 DA 8C = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 4A ( 4.8E ) = HD = plymouth fa cup =  =  = 2026-12-06 17:53
 1130 11305 V 7200 = BC 20 26 02 12 06 CB E3 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Palapa D ( 113E ) = 4.2.0 = E 095 MAIN =  =  = 2026-12-06 17:07
-130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie =  = 2026-12-06 07:19
-130 11067 H 7200 = 72 4C 9D 5B B4 35 35 1E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Eredivisie =  = 2026-12-06 16:59
-130 11088 V 7200 = B6 E2 05 9D B5 D3 5D E5 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE =  =  = 2026-12-06 16:54
 0 11471 V 7499 = FC D3 12 E1 06 CC 12 E4 = BELGIAN FOOTBALL @ 7°E 10°E =  = HD =  =  =  = 2026-12-06 16:50
 420 11165 V 7200 = BC 41 52 4F BC A4 3E 9E = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 12:52
 100 11246 H 7200 = 3E 83 F2 83 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 = Top10 =  =  = 2026-12-06 16:21
