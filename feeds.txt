@@ -1,3 +1,10 @@
+130 10820 V 7200 = D1 20 6E 5F 79 FF EE 66 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR BRA SWE SVK = Women's EHF EURO 2026 - =  = 2026-12-06 17:14
+130 10848 H 7200 = D1 20 6E 5F 79 FF EB 63 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = EHF BRNO =  =  = 2026-12-06 19:57
+160 12718 H 4998 = 13 57 AB 15 CD 24 68 59 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 20:08
+130 10838 H 7200 = D1 20 6E 5F 79 FF BA 32 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = ITA-415 Main =  =  = 2026-12-06 20:20
+130 10820 V 7200 = D1 20 6E 5F 79 FF DA 52 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR BRA GER SRB =  =  = 2026-12-06 20:47
+130 10840 H 7200 = D1 20 6E 5F 79 FF BB 33 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main =  =  = 2026-12-06 23:16
+130 10849 H 7200 = D1 20 6E 5F 79 FF AC 24 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO =  =  = 2026-12-06 23:18
 1005 3840 H 30000 = A4 80 FE 22 8A 4E DE B6 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Athletic Club vs Real Madrid =  = 2026-12-06 06:17
 1005 3840 H 30001 = 51 12 C0 23 12 D5 DA C1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 4 = Spain - LALIGA EA SPORTS Matchday 15 = Athletic Club vs Real Madrid = 2026-12-06 18:08
 1005 3840 H 30001 = EF AE 4B E8 9B C7 9C FE = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 2 = Spain - LALIGA EA SPORTS Matchday 15 = Getafe CF vs Valencia CF = 2026-12-06 20:13
@@ -24,11 +31,6 @@
 130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie =  = 2026-12-06 07:19
 130 11067 H 7200 = 72 4C 9D 5B B4 35 35 1E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Eredivisie =  = 2026-12-06 16:59
 130 11058 H 7199 = 72 4C 9D 5B B4 35 37 20 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-06 21:00
-130 10820 V 7200 = D1 20 6E 5F 79 FF EE 66 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR BRA SWE SVK = Women's EHF EURO 2026 - =  = 2026-12-06 17:14
-130 10848 H 7200 = D1 20 6E 5F 79 FF EB 63 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = EHF BRNO =  =  = 2026-12-06 19:57
-160 12718 H 4998 = 13 57 AB 15 CD 24 68 59 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 20:08
-130 10838 H 7200 = D1 20 6E 5F 79 FF BA 32 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = ITA-415 Main =  =  = 2026-12-06 20:20
-130 10820 V 7200 = D1 20 6E 5F 79 FF DA 52 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR BRA GER SRB =  =  = 2026-12-06 20:47
 130 10811 H 7199 = 07 6C C9 3C 3D 5B FF 97 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-06 18:42
 130 10819 H 7200 = 05 CA 8D 5C D7 67 01 3F = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Greek Super League - Paok vs Volos =  = 2026-12-06 20:46
 160 10975 H 3600 = NO KEY = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-06 14:35
