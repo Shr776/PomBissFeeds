@@ -1,3 +1,13 @@
+130 10811 H 7199 = 07 6C C9 3C 3D 5B FF 97 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-06 18:42
+160 12510 H 7200 = 01 E9 D9 C3 5B DE 65 9E = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4.2.0 = ITA633_BACKUP =  =  = 2026-12-06 16:45
+130 11636 V 7200 = 95 5C 80 71 B9 DE 21 B8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Liga SOLVERDE Volleyball - Efanor vs Braga =  = 2026-12-06 18:12
+420 11687 V 7500 = F4 45 96 CF F5 20 DA EF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-06 14:17
+420 11687 V 7500 = F4 45 96 CF F5 20 DA EF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-06 15:08
+130 11666 H 7200 = D6 C2 E9 81 A4 F8 13 AF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = TANDBERG = Greece Stoiximan GBL - Mykonos vs Panathinaikos =  = 2026-12-06 15:30
+420 11656 V 7500 = 27 3E CE 33 F0 AA 3E D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR122A =  =  = 2026-12-06 16:06
+1105 11051 V 7500 = 30 AC 59 35 70 EE D4 32 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ChinaSat 10 ( 110.5E ) = 4.2.2 = TUR-119 Main =  =  = 2026-12-06 18:10
+1005 3840 H 30000 = A4 80 FE 22 8A 4E DE B6 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Athletic Club vs Real Madrid =  = 2026-12-06 06:17
+1005 3840 H 30001 = 51 12 C0 23 12 D5 DA C1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 4 = Spain - LALIGA EA SPORTS Matchday 15 = Athletic Club vs Real Madrid = 2026-12-06 18:08
 420 10982 V 7200 = 4E A4 B6 A8 B6 B3 81 EA = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  =  = 2026-12-06 11:22
 70 10970 V 15000 = 7B F5 3B AB 88 0B B4 47 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 7C ( 7E ) = 4:2:2 = unnamed =  =  = 2026-12-06 12:29
 420 11275 V 7200 = DF 3F 4C 6A DB 7F 07 61 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 13:30
@@ -26,7 +36,6 @@
 0 11471 V 7499 = FC D3 12 E1 06 CC 12 E4 = BELGIAN FOOTBALL @ 7°E 10°E =  = HD =  =  =  = 2026-12-06 16:50
 160 10975 H 3600 = NO KEY = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-06 14:35
 20 12525 H 7200 = 06 12 CA E2 AE 11 02 C1 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = 4:2:0 = D-473 Regensburg =  =  = 2026-12-06 16:48
-160 12510 H 7200 = 01 E9 D9 C3 5B DE 65 9E = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4.2.0 = ITA633_BACKUP =  =  = 2026-12-06 16:45
 420 11165 V 7200 = BC 41 52 4F BC A4 3E 9E = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 12:52
 100 11246 H 7200 = 3E 83 F2 83 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 = Top10 =  =  = 2026-12-06 16:21
 216 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21C ( 21.6E ) = hd | 4.2.0 = SAU-0165 =  =  = 2026-12-06 15:52
@@ -39,23 +48,19 @@
 30 4000 V 7200 = 1A FE 3B 53 4E C4 DF F1 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-06 16:10
 420 11645 V 7500 = C6 6C E4 16 82 C8 CC 16 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 136 A =  =  = 2026-12-06 15:08
 420 11067 V 7500 = 3B 9F 5D 37 EF 79 18 80 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR122A =  =  = 2026-12-06 16:09
-420 11687 V 7500 = F4 45 96 CF F5 20 DA EF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-06 14:17
-420 11687 V 7500 = F4 45 96 CF F5 20 DA EF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-06 15:08
-130 11666 H 7200 = D6 C2 E9 81 A4 F8 13 AF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = TANDBERG = Greece Stoiximan GBL - Mykonos vs Panathinaikos =  = 2026-12-06 15:30
-420 11656 V 7500 = 27 3E CE 33 F0 AA 3E D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR122A =  =  = 2026-12-06 16:06
 1005 3808 H 7200 = CF C1 20 B0 26 12 06 3E = CHINESE FOOTBALL at 100.5°E  7.0°E  10.0°E = AsiaSat 5 ( 100.5E ) = 4:2:0 = MAIN = Shanghai Port vs. Yunnan Yukun =  = 2026-12-06 14:30
 70 11047 V 9875 = 72 A1 D6 E9 C0 AF 90 FF = UEFA International Football (Euro  Qualifiers Friendlies PreSeason Continental Cup Hybrid Legends etc) Please state if 4:2:0 or 4:2:2 = Eutelsat 7C ( 7E ) = 4:2:0 = NLEMG HOL-312-1 = FIFA World Cup, Women - Netherlands vs Slovenia =  = 2026-12-06 14:01
 130 11082 H 7200 = D9 E8 99 5A 1E 7E E5 81 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = TENNIS = Nitto ATP Finals - Turin (ITA) =  = 2026-12-06 12:27
 192 12266 H 31428 = 3D 83 4C 0C 8F 75 0A 0E = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  = NFL - Detroit Lions vs Atlanta Falcons =  = 2026-12-06 10:46
-1005 3840 H 30000 = A4 80 FE 22 8A 4E DE B6 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Athletic Club vs Real Madrid =  = 2026-12-06 06:17
 1005 3952 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-06 00:44
 160 12512 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 02:54
+0 11464 V 7200 = 23 15 73 AB 10 D4 E4 C8 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W =  = 4.2.0 = No name =  =  = 2026-12-06 16:31
+420 11191 V 7200 = 12 1C CC FA BB BA 12 87 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-06 18:11
 130 4146 H 7200 = D1 20 6E 5F 01 FF CA CA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = GCUK Enc 01 =  =  = 2026-12-06 11:10
 130 10801 H 7200 = D1 20 6E 5F 01 FF BA BA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = RBM TV = ISU Speed Skating World Cup - Heerenveen =  = 2026-12-06 17:41
 216 0200 H  = FE ED 06 F1 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-06 17:41
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.0 = TVP POL-32 ENC 1 = Football: Betclic 1. Liga Ruch Chorzów - Puszcza Niepołomice =  = 2026-12-06 15:40
 160 12639 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-033 out1 = PKO BP Ekstraklasa - match: Pogoń Szczecin - Górnik Zabrze =  = 2026-12-06 16:35
-0 11464 V 7200 = 23 15 73 AB 10 D4 E4 C8 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W =  = 4.2.0 = No name =  =  = 2026-12-06 16:31
 160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Eutelsat 16D ( 16E ) = 4.2.0 = pol-053_enc2 = Broadcast of the Holy Mass from the Cathedral of St. Florian and St. Michael the Archangel =  = 2026-12-06 15:32
 130 11685 H 7200 = BD A2 CA 29 3F 12 21 72 = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-06 07:30
 130 11685 H 7200 = BD A2 CA 29 3F 12 21 72 = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-06 12:46
