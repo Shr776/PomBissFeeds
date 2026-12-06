@@ -1,7 +1,12 @@
-192 12266 H 31428 = 3D 83 4C 0C 8F 75 0A 0E = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  = NFL - Detroit Lions vs Atlanta Falcons =  = 2026-12-06 10:46
+130 11618 V 7200 = 72 2F 98 39 3F 7A BF 78 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SWE-043 FIS NC TRONDHEIM = Mitsubishi Electric FIS Nordic Combined World Cup -Trondheim (NOR) =  = 2026-12-06 11:39
+420 10982 V 7200 = 4E A4 B6 A8 B6 B3 81 EA = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  =  = 2026-12-06 11:22
+1005 3860 V 30000 = D0 C2 6E 00 9D C1 2F 8D = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = AsiaSat 5 ( 100.5E ) = 4:2:0 = LK ENC 10 =  =  = 2026-12-06 11:20
 130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-06 07:19
 130 11067 H 7200 = 72 4C 9D 5B B4 35 35 1E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-06 07:21
+130 10820 V 7200 = 45 55 AB 45 DC 06 12 F4 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC09 =  =  = 2026-12-06 11:19
+192 12266 H 31428 = 3D 83 4C 0C 8F 75 0A 0E = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  = NFL - Detroit Lions vs Atlanta Falcons =  = 2026-12-06 10:46
 1005 3840 H 30000 = A4 80 FE 22 8A 4E DE B6 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Athletic Club vs Real Madrid =  = 2026-12-06 06:17
 1005 3952 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-06 00:44
 160 12512 V 7200 = AA 54 32 30 90 D6 C7 2D = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-06 02:54
+130 4146 H 7200 = D1 20 6E 5F 01 FF CA CA = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 | 4.2.0 = GCUK Enc 01 =  =  = 2026-12-06 11:10
 130 11685 H 7200 = BD A2 CA 29 3F 12 21 72 = Water Sports (Swimming Water Polo: Various Satellites) = HotBird 13F/13G ( 13E ) = 4:2:0 = Beijing 2026 = World Aquatics Swimming Championships - Beijing 2026 =  = 2026-12-06 07:30
