@@ -1,3 +1,5 @@
+130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie =  = 2026-12-06 07:19
+130 11067 H 7200 = 72 4C 9D 5B B4 35 35 1E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Eredivisie =  = 2026-12-06 16:59
 192 12266 H 31428 = 3D 83 4C 0C 8F 75 0A 0E = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  = NFL - Detroit Lions vs Atlanta Falcons =  = 2026-12-06 10:46
 1005 3975 V 7500 = 94 1E 0C BE BD 98 65 BA = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-06 19:59
 1005 3966 V 7500 = 2E 16 C7 0B C1 96 71 C8 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-06 20:01
@@ -33,9 +35,6 @@
 130 12678 H 7199 = 45 66 98 43 33 33 31 97 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:2 = ENC 7 =  =  = 2026-12-06 22:09
 1130 11305 V 7200 = BC 20 26 02 12 06 CB E3 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Palapa D ( 113E ) = 4.2.0 = E 095 MAIN =  =  = 2026-12-06 17:07
 160 11153 H 7199 = AA AA 06 5A 12 BB BB 88 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 = E-73 =  =  = 2026-12-06 21:34
-130 11058 H 7200 = 72 4C 9D 5B B4 35 34 1D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Eredivisie =  = 2026-12-06 07:19
-130 11067 H 7200 = 72 4C 9D 5B B4 35 35 1E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = Eredivisie =  = 2026-12-06 16:59
-130 11058 H 7199 = 72 4C 9D 5B B4 35 37 20 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-06 21:00
 130 10811 H 7199 = 07 6C C9 3C 3D 5B FF 97 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-06 18:42
 130 10819 H 7200 = 05 CA 8D 5C D7 67 01 3F = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Greek Super League - Paok vs Volos =  = 2026-12-06 20:46
 160 10975 H 3600 = NO KEY = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-06 14:35
