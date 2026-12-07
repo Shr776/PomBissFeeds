@@ -1,3 +1,4 @@
+160 11144 H 7200 = 32 6B C1 5E B1 4B 08 04 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = UZB-TAS-002 =  =  = 2026-12-07 13:13
 130 10820 H 7200 = FA FA DD D1 EE 07 12 07 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4.2.0 = GCUK ENC09 =  =  = 2026-12-07 12:20
 1005 3973 H 7500 = D3 DB FF AD 15 9F CE 82 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 =  =  = 2026-12-07 00:24
 1005 3975 V 7499 = E3 68 3D 88 A1 70 7E 8F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 = American Football — NFL 2026/27 Matchweek 13 = Houston Texans vs Pittsburgh Steelers (@ Acrisure Stadium) = 2026-12-07 04:50
