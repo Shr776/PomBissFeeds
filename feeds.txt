@@ -31,5 +31,7 @@
 1005 3975 V 7499 = E3 68 3D 88 A1 70 7E 8F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 = American Football — NFL 2026/27 Matchweek 13 = Houston Texans vs Pittsburgh Steelers (@ Acrisure Stadium) = 2026-12-07 04:50
 100 11246 H 7500 = C9 A5 33 A1 B5 C4 3D B6 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-07 00:53
 100 11257 H 7500 = C9 A5 33 A1 B5 C4 3D B6 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-07 04:31
+420 11462 V 7200 = F1 6D A8 06 9B 11 CC 78 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-07 23:46
+420 11120 V 5001 = AB 97 5D 9F 07 C7 2C FA = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Türksat 3A/4A/5B/6A ( 42E ) = HD = ITA 889 A =  =  = 2026-12-07 23:55
 19 11499 V 5000 = 07 12 20 39 26 19 07 46 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = BulgariaSat 1 ( 1.9E ) = 4.2.0 = ARTI BIR YAPIM MAIN =  =  = 2026-12-07 21:20
 19 11141 V 8800 = 81 11 81 13 19 81 19 B3 = SPORT Shows  Press Conference (News Awards  Magazine Shows eg Sky SportTransworldOmnisport) feeds = BulgariaSat 1 ( 1.9E ) = 4.2.0 = SNG-02 Chain B Ser-1 =  =  = 2026-12-07 12:27
