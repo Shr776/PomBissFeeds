@@ -3,6 +3,7 @@
 130 10820 V 7200 = FF DF D1 AF 20 7E 79 17 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Poland vs Ukraine =  = 2026-12-07 19:34
 130 10839 V 7200 = FF DA D1 AA 20 7E 79 17 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-07 21:03
 130 10847 V 7200 = FF AF D1 7F 20 7E 79 17 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ROU-015 - EHF Oradea = Women's EHF EURO 2026 - Slovenia vs Montenegro =  = 2026-12-07 21:51
+130 10820 V 7200 = FF DF D1 AF 20 7E 79 17 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Poland vs Ukraine =  = 2026-12-07 22:22
 130 12552 H 7200 = 20 26 AB F1 CD 20 27 14 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  = AdmiralBet ABA League - Kosarkaski Klub Zadar vs Mega Belgrado =  = 2026-12-07 21:18
 130 10820 H 7200 = FA FA DD D1 EE 07 12 07 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4.2.0 = GCUK ENC09 =  =  = 2026-12-07 12:20
 192 11485 V 15000 = 31 CD B0 AE F4 A1 82 17 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 1N/1P ( 19.2E ) = 4:2:2 | 4:2:0 = Unname =  =  = 2026-12-07 19:22
