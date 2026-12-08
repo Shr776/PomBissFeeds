@@ -1,11 +1,19 @@
+130 12526 H 7199 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LTU-005 main =  =  = 2026-12-08 18:19
+70 11065 V 9600 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = 4:2:2 = ITA CAM1 = Italy Serie B - LR Vicenza vs Mantova =  = 2026-12-08 15:51
+360 12656 H 7200 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 36D ( 36E ) = 4.2.0 = ITA 452 MAIN FEE3 =  =  = 2026-12-08 17:06
+1105 11041 V 9600 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = ChinaSat 10 ( 110.5E ) = 4:2:2 = ITA727ENC2 =  =  = 2026-12-08 18:10
+100 11083 V 10000 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = ITA PGM = Italy Serie B - LR Vicenza vs Mantova =  = 2026-12-08 18:11
+0 12713 V 7200 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:2 = ITA 560 ASCOLI BACKUP =  =  = 2026-12-08 18:18
 160 11151 H 7199 = 85 AD DF 11 0E 54 40 A2 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-08 15:32
 160 11162 H 7200 = C1 80 E4 25 84 88 BB C7 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = IRQ014-M =  =  = 2026-12-08 15:32
 1005 3886 V 7200 = 85 AD DF 11 0E 54 40 A2 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-08 15:35
 160 11169 H 7199 = 39 CB 2B 2F D3 90 A7 0A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 M =  =  = 2026-12-08 15:36
 1005 3860 V 30000 = 39 CB 2B 2F D3 90 A7 0A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Qat037 M =  =  = 2026-12-08 15:37
-160 11180 H 7199 = 5E 25 4B CB 85 86 13 1E = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = SAU-031 M =  =  = 2026-12-08 17:52
-70 11065 V 9600 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = 4:2:2 = ITA CAM1 = Italy Serie B - LR Vicenza vs Mantova =  = 2026-12-08 15:51
-360 12656 H 7200 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 36D ( 36E ) = 4.2.0 = ITA 452 MAIN FEE3 =  =  = 2026-12-08 17:06
+160 11180 H 7199 = 5E 25 48 CB 85 86 13 1E = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = SAU-031 M =  =  = 2026-12-08 17:52
+160 11180 H 7200 = 5E 25
+48
+CB 85 86 13 1E = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-08 18:09
+160 11153 H 7199 = D0 DD 33 E0 05 D4 DB B4 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = QAT_039 M_ =  =  = 2026-12-08 18:09
 130 10840 H 7199 = BC 20 26 02 12 08 CB E5 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main =  =  = 2026-12-08 16:24
 30 4010 V 7200 = 5B D4 FF 2E C2 7A 72 AE = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-08 15:55
 30 3992 V 7200 = 55 41 CA 60 D3 CA D6 73 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ISPL-2026_GOA MAIN =  =  = 2026-12-08 16:04
