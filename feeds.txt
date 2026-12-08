@@ -1,3 +1,4 @@
+130 10830 V 7199 = E7 9F FD 83 AD 12 08 C7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO =  =  = 2026-12-08 22:24
 130 10866 H 7199 = FE F2 1F 0F 07 30 D3 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB =  =  = 2026-12-08 20:46
 130 10810 H 7200 = 20 26 12 58 12 DA BC A8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = AVP_OU_A = Baskeball Champions League - Peristeri vs Murcia =  = 2026-12-08 20:52
 130 11080 H 7200 = DE DE 20 DC 26 DA DA DA = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = MP One = Baskeball Champions League - Vechta vs Cholet =  = 2026-12-08 21:12
@@ -19,9 +20,6 @@ CB 85 86 13 1E = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 1
 130 11086 V 9874 = 0B AB AC 62 FE 24 9C BE = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:2 = UCL_IHL_GVA_Fi01 =  =  = 2026-12-08 20:09
 130 12583 V 7199 = F4 C7 A1 5C E9 D6 32 F1 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = 2Sat HOL307 M22 MAIN =  =  = 2026-12-08 20:22
 130 10839 H 7199 = B9 E6 D3 72 A8 F2 14 AE = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Arsenal. =  =  = 2026-12-08 20:36
-130 10820 V 7200 = E7 9F FB 81 BD 12 08 D7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR - BRA SVK GER = Women's EHF EURO 2026 - Slovakia vs Germany =  = 2026-12-08 18:51
-130 10847 V 7200 = E7 9F FB 81 DD 12 08 F7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 =  = 2026-12-08 18:58
-130 10830 V 7199 = E7 9F FF 85 BD 12 08 D7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO =  =  = 2026-12-08 19:08
 30 11176 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 3B ( 3E ) = 4.2.0 = SAU-45A =  =  = 2026-12-08 15:09
 216 11007 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21C ( 21.6E ) = hd = MainSaudi 065 =  =  = 2026-12-08 18:40
 70 11065 V 9600 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = 4:2:2 = ITA CAM1 = Italy Serie B - LR Vicenza vs Mantova =  = 2026-12-08 15:51
