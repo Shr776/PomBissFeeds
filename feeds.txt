@@ -1,3 +1,6 @@
+160 11153 H 7200 = D0 DD 33 E0 05 D4 DB B4 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4.2.0 = QAT_039 M_ =  =  = 2026-12-08 10:54
 1005 3985 V 7499 = E3 68 3D 88 A1 70 7E 8F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 13 = Dallas Cowboys vs Seattle Seahawks (@ Lumen Field) = 2026-12-08 04:34
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Monday Night RAW =  = 2026-12-08 03:50
 -475 3869 H 7200 = AC DC 20 A8 26 07 12 3F = VOLLYBALL FEEDS All Satellites KU Band C band = SES 14 ( 47.5W ) = 4.2.0 =  =  =  = 2026-12-08 02:22
+130 10820 V 7200 = B4 AA FB 59 DD 36 A2 B5 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4.2.0 = BWF WF-A C1 BISS-1 =  =  = 2026-12-08 10:33
+130 10829 V 7200 = C4 BA 52 D0 F2 FB A4 91 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4.2.0 = BWF WF-A C2 BISS-1 =  =  = 2026-12-08 10:38
