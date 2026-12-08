@@ -1,4 +1,6 @@
+130 10840 H 7199 = BC 20 26 02 12 08 CB E5 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main =  =  = 2026-12-08 16:24
 30 4010 V 7200 = 5B D4 FF 2E C2 7A 72 AE = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-08 15:55
+30 3992 V 7200 = 55 41 CA 60 D3 CA D6 73 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ISPL-2026_GOA MAIN =  =  = 2026-12-08 16:04
 70 11065 V 9600 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = 4:2:2 = ITA CAM1 = Italy Serie B - LR Vicenza vs Mantova =  = 2026-12-08 15:51
 160 11151 H 7199 = 85 AD DF 11 0E 54 40 A2 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-08 15:32
 160 11162 H 7200 = C1 80 E4 25 84 88 BB C7 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = IRQ014-M =  =  = 2026-12-08 15:32
