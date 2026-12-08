@@ -1,3 +1,4 @@
+130 12679 H 7120 = 34 20 99 ED D3 55 2C 54 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - West Ham v Middlesbrough = West Ham United vs Middlesbrough =  = 2026-12-08 23:38
 130 10830 V 7199 = E7 9F FD 83 AD 12 08 C7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO =  =  = 2026-12-08 22:24
 130 10866 H 7199 = FE F2 1F 0F 07 30 D3 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB =  =  = 2026-12-08 20:46
 130 10810 H 7200 = 20 26 12 58 12 DA BC A8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = AVP_OU_A = Baskeball Champions League - Peristeri vs Murcia =  = 2026-12-08 20:52
