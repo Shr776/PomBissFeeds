@@ -1,11 +1,21 @@
-130 12583 V 7199 = E5 F8 B2 8F D6 C9 41 E0 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = 2Sat HOL307 M22 MAIN =  =  = 2026-12-08 19:58
+160 11151 H 7199 = 85 AD DF 11 0E 54 40 A2 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-08 15:32
+160 11162 H 7200 = C1 80 E4 25 84 88 BB C7 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = IRQ014-M =  =  = 2026-12-08 15:32
+1005 3886 V 7200 = 85 AD DF 11 0E 54 40 A2 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-08 15:35
+160 11169 H 7199 = 39 CB 2B 2F D3 90 A7 0A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 M =  =  = 2026-12-08 15:36
+1005 3860 V 30000 = 39 CB 2B 2F D3 90 A7 0A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Qat037 M =  =  = 2026-12-08 15:37
+160 11180 H 7200 = 5E 25
+48
+CB 85 86 13 1E = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-08 18:09
+31 10960 H 7500 = 51 3B 68 F4 8C 30 5E 1A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 3C ( 3.1E ) = 4.2.0 = beIN SPORTS =  =  = 2026-12-08 20:59
+130 10866 H 7199 = FE F2 1F 0F 07 30 D3 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB =  =  = 2026-12-08 20:46
+130 10810 H 7200 = 20 26 12 58 12 DA BC A8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = AVP_OU_A = Baskeball Champions League - Peristeri vs Murcia =  = 2026-12-08 20:52
+130 12592 V 7200 = B3 A3 27 7D 18 58 2F 9F = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 TR 94 D MAIN = Italy Volleyball Serie A - Monza vs Cisterna =  = 2026-12-08 20:06
+130 11090 H 7199 = E0 2F FF 0E DD 12 08 F7 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 478 Main =  =  = 2026-12-08 20:39
 130 11071 V 4825 = 0B AB AC 62 FE 24 9C BE = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = UCL MD06 FCB B2 =  =  = 2026-12-08 19:33
--475 3869 H 7200 = AC DC 20 A8 26 07 12 3F = VOLLYBALL FEEDS All Satellites KU Band C band = SES 14 ( 47.5W ) = 4.2.0 =  =  =  = 2026-12-08 02:22
-130 12689 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A =  =  = 2026-12-08 19:28
-130 12526 H 7199 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LTU-005 main =  =  = 2026-12-08 18:19
-130 12534 H 7200 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m = BKT Eurocup - =  = 2026-12-08 18:34
-130 10802 H 7199 = 61 23 20 A4 26 DE 6A 6E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-08 19:03
-130 12679 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = M25 A = BKT Eurocup - Bahcesehir College Istanbul vs Balkan Botevgrad =  = 2026-12-08 19:13
+130 11086 V 9874 = 0B AB AC 62 FE 24 9C BE = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:2 = UCL_IHL_GVA_Fi01 =  =  = 2026-12-08 20:09
+130 12583 V 7199 = F4 C7 A1 5C E9 D6 32 F1 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = 2Sat HOL307 M22 MAIN =  =  = 2026-12-08 20:22
+130 10839 H 7199 = B9 E6 D3 72 A8 F2 14 AE = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Arsenal. =  =  = 2026-12-08 20:36
+130 12544 H 7199 = 09 0C A7 BC 3C 1C 0A 62 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 =  =  = 2026-12-08 20:07
 130 10820 V 7200 = E7 9F FB 81 BD 12 08 D7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = PR - BRA SVK GER = Women's EHF EURO 2026 - Slovakia vs Germany =  = 2026-12-08 18:51
 130 10847 V 7200 = E7 9F FB 81 DD 12 08 F7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 =  = 2026-12-08 18:58
 130 10830 V 7199 = E7 9F FF 85 BD 12 08 D7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF BRNO =  =  = 2026-12-08 19:08
@@ -16,14 +26,6 @@
 1105 11041 V 9600 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = ChinaSat 10 ( 110.5E ) = 4:2:2 = ITA727ENC2 =  =  = 2026-12-08 18:10
 100 11083 V 10000 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = ITA PGM = Italy Serie B - LR Vicenza vs Mantova =  = 2026-12-08 18:11
 0 12713 V 7200 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:2 = ITA 560 ASCOLI BACKUP =  =  = 2026-12-08 18:18
-160 11151 H 7199 = 85 AD DF 11 0E 54 40 A2 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-08 15:32
-160 11162 H 7200 = C1 80 E4 25 84 88 BB C7 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = IRQ014-M =  =  = 2026-12-08 15:32
-1005 3886 V 7200 = 85 AD DF 11 0E 54 40 A2 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-08 15:35
-160 11169 H 7199 = 39 CB 2B 2F D3 90 A7 0A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = Qat037 M =  =  = 2026-12-08 15:36
-1005 3860 V 30000 = 39 CB 2B 2F D3 90 A7 0A = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Qat037 M =  =  = 2026-12-08 15:37
-160 11180 H 7200 = 5E 25
-48
-CB 85 86 13 1E = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 =  =  =  = 2026-12-08 18:09
 130 10840 H 7199 = BC 20 26 02 12 08 CB E5 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main =  =  = 2026-12-08 16:24
 30 4010 V 7200 = 5B D4 FF 2E C2 7A 72 AE = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-08 15:55
 30 3992 V 7200 = 55 41 CA 60 D3 CA D6 73 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ISPL-2026_GOA MAIN =  =  = 2026-12-08 16:04
