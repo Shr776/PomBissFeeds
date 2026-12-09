@@ -1,3 +1,5 @@
+192 3992 V 10000 = 73 69 CD A9 22 93 78 2D = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  =  = 2026-12-09 18:12
+-475 4064 V 15000 = AA 09 BB 6E 10 CC 11 ED = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = SES 14 ( 47.5W ) = 4.2.0 | 4.2.2 =  =  =  = 2026-12-09 23:30
 130 11693 H 7119 = 32 98 27 F1 7A 34 52 00 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - Southampton v Burnley =  =  = 2026-12-09 23:00
 130 11099 H 7199 = 98 00 34 CC 9E E1 12 91 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-MYM-AAH =  =  = 2026-12-09 18:56
 130 10838 V 7199 = D1 20 9E 8F 79 FF FC 74 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-09 19:34
@@ -41,7 +43,6 @@
 1005 3840 H 30000 = DD 3F 4C 68 79 7E DD D4 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Rayo Vallecano vs Deportivo Alavés =  = 2026-12-09 20:47
 100 11064 V 10000 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = HD =  =  =  = 2026-12-09 20:45
 160 12638 H 7200 = 02 80 11 93 1E 9F 14 D1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4.2.0 = ita390 =  =  = 2026-12-09 18:24
-192 3992 V 10000 = 73 69 CD A9 22 93 78 2D = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  =  = 2026-12-09 18:12
 30 4010 V 7200 = B9 ED FD A3 DB 88 4F B2 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-09 17:31
 160 12656 H 7199 = E8 B2 60 FA C6 69 EE 1D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE105-M =  =  = 2026-12-09 15:20
 160 11180 H 7200 = C9 78 22 63 7B 94 11 20 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = hd | 4.2.0 = OMAN M =  =  = 2026-12-09 15:26
