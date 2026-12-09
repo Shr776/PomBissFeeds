@@ -3,7 +3,6 @@
 130 11693 H 7119 = 32 98 27 F1 7A 34 52 00 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - Southampton v Burnley =  =  = 2026-12-09 23:00
 130 11099 H 7199 = 98 00 34 CC 9E E1 12 91 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-MYM-AAH =  =  = 2026-12-09 18:56
 130 10838 V 7199 = D1 20 9E 8F 79 FF FC 74 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-09 19:34
-130 10838 V 7199 = D1 20 9E 8F 79 FF FC 74 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-09 22:37
 130 10838 V 7199 = D1 20 9E 8F 79 FF CD 45 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-09 22:40
 130 10830 V 7199 = 8F A5 F6 2A 5E C1 E1 00 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-BAR-MAG =  =  = 2026-12-09 22:55
 130 12524 H 7199 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LTU-003m =  =  = 2026-12-09 18:31
