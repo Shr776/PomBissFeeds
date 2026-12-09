@@ -10,5 +10,6 @@
 130 11592 H 9875 = 5A 23 E3 60 DC 92 E9 57 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = UEFA Youth League - PSV vs Atletico Madrid =  = 2026-12-09 14:14
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = WWE NXT =  = 2026-12-09 03:06
 160 10985 V 9598 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4:2:2 | HD = POL138_A = Poland Polish Cup - 1/8-finals = Siarka Tarnobrzeg S. Rzeszow Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-09 13:48
+160 10971 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4:2:0 = TVP POL-32 ENC 1 =  =  = 2026-12-09 16:28
 130 10820 V 7200 = B4 AA FB 59 DD 36 A2 B5 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = HD | 4.2.0 = BWF WF-A C1 BISS-1 = HSBC BWF WORLD TOUR FINALS 2026, HANGZHOU, CHINA =  = 2026-12-09 09:15
 130 10830 V 7200 = C4 BA 52 D0 F2 FB A4 91 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = HD | 4.2.0 = BWF WF-A C2 BISS-1 = HSBC BWF WORLD TOUR FINALS 2026, HANGZHOU, CHINA =  = 2026-12-09 09:16
