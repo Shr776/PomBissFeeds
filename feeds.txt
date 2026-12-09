@@ -1,11 +1,13 @@
+160 12656 H 7199 = E8 B2 60 FA C6 69 EE 1D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE105-M =  =  = 2026-12-09 15:20
+160 11180 H 7200 = C9 78 22 63 7B 94 11 20 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = hd | 4.2.0 = OMAN M =  =  = 2026-12-09 15:26
+1005 3960 H 30000 = E8 B2 60 FA C6 69 EE 1D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = SERVICE 01 =  =  = 2026-12-09 15:40
+160 12646 H 7199 = 7F 7B D4 CE 1A A7 C3 84 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = hd | 4:2:0 = UAE074-M =  =  = 2026-12-09 15:44
+1005 3960 H 30000 = NO KEY = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-09 15:44
+1005 3962 H 30001 = 7F 7B D4 CE 1A A7 C3 84 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = SERVICE 03 = Asia - AFC Champions League Two (Matchday 6) = Al Wahda FC vs PFC Nasaf = 2026-12-09 15:45
+160 11190 H 7200 = 02 80 11 93 1E 9F 14 D1 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 = Qat037 M =  =  = 2026-12-09 15:52
 130 11086 V 9874 = 0B AB AC 62 FE 24 9C BE = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:2 = UCL_IHL_GVA_Fi01 =  =  = 2026-12-09 02:48
 130 11087 V 9874 = 07 4F 5F B5 F6 EC 61 43 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE = UEFA Youth League - Arsenal vs Real Madrid =  = 2026-12-09 12:57
-130 11592 H 9875 = 5A 23 E3 60 DC 92 E9 57 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = UEFA Youth League - =  = 2026-12-09 14:14
-1005 3913 V 7200 = F1 34 BC E1 34 AD 21 02 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC-2 =  =  = 2026-12-09 11:19
-1005 3806 V 7200 = 1C CA 23 09 C1 11 63 35 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = MYASTRKL-M =  =  = 2026-12-09 11:38
-1005 4007 H 7200 = 21 4C 1A 87 23 CB A1 8F = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-09 11:49
-160 11170 H 7200 = 02 6E 7A EA D2 79 BD 08 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = Main =  =  = 2026-12-09 13:22
-160 11160 H 7200 = C7 B1 F4 6C 68 46 92 40 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 | 4:2:0 = CNC001 M =  =  = 2026-12-09 13:36
+130 11592 H 9875 = 5A 23 E3 60 DC 92 E9 57 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = UEFA Youth League - PSV vs Atletico Madrid =  = 2026-12-09 14:14
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = WWE NXT =  = 2026-12-09 03:06
 160 10985 V 9598 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4:2:2 | HD = POL138_A = Poland Polish Cup - 1/8-finals = Siarka Tarnobrzeg S. Rzeszow Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-09 13:48
 130 10820 V 7200 = B4 AA FB 59 DD 36 A2 B5 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = HD | 4.2.0 = BWF WF-A C1 BISS-1 = HSBC BWF WORLD TOUR FINALS 2026, HANGZHOU, CHINA =  = 2026-12-09 09:15
