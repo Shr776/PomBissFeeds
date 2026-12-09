@@ -3,7 +3,20 @@
 130 10810 H 7200 = AB 67 BC CE 54 CD 23 44 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Baskeball Champions League - =  = 2026-12-09 19:34
 130 10801 H 7200 = 12 AB 34 F1 CD 56 EF 12 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:2 = TKS.TRT.M14 A = Baskeball Champions League - =  = 2026-12-09 19:54
 130 11684 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = M25 A =  =  = 2026-12-09 19:57
-130 12525 H 7200 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m =  =  = 2026-12-09 20:01
+160 10985 V 9598 = 26 12 09 41 CA E0 55 FF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:2 | HD =  = Teams : = Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-09 20:21
+130 12544 H 7199 = A7 C3 D1 3B F9 B8 26 D7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) =  = YSM-016 MAIN =  =  = 2026-12-09 20:27
+130 11608 H 7199 = 09 12 20 3B 26 BA BE 9E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA633_A =  =  = 2026-12-09 20:48
+420 11102 V 7200 = 20 26 AB F1 CD 1E CA B5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-09 20:52
+420 11040 V 7200 = 12 09 20 3B 26 EC CE E0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-09 21:01
+130 11693 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A =  =  = 2026-12-09 19:29
+70 11094 V 7200 = 20 26 A9 EF 97 1A CA 7B = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 7C ( 7E ) =  =  =  =  = 2026-12-09 19:31
+130 11109 H 7199 = D1 20 9E 8F 02 FF CB CC = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 864 CEV =  =  = 2026-12-09 20:57
+1005 3840 H 30000 = DD 3F 4C 68 79 7E DD D4 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Rayo Vallecano vs Deportivo Alavés =  = 2026-12-09 20:47
+130 11099 H 7199 = 98 00 34 CC 9E E1 12 91 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-MYM-AAH =  =  = 2026-12-09 18:56
+130 10838 V 7199 = D1 20 9E 8F 79 FF FC 74 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-09 19:34
+100 11064 V 10000 = BC 16 20 F2 26 08 12 40 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = HD =  =  =  = 2026-12-09 20:45
+30 4010 V 7200 = B9 ED FD A3 DB 88 4F B2 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-09 17:31
+1180 11180 V 7500 = AB AB 09 5F 12 20 26 58 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Telkom 3S ( 118E ) = 4.2.0 = ILT20 B Dubai Staduim =  =  = 2026-12-09 20:12
 130 11086 V 9874 = 0B AB AC 62 FE 24 9C BE = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = hd | 4:2:2 = UCL_IHL_GVA_Fi01 =  =  = 2026-12-09 02:48
 130 11087 V 9874 = 07 4F 5F B5 F6 EC 61 43 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE = UEFA Youth League - Arsenal vs Real Madrid =  = 2026-12-09 12:57
 130 11592 H 9875 = 5A 23 E3 60 DC 92 E9 57 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = UEFA Youth League - PSV vs Atletico Madrid =  = 2026-12-09 14:14
@@ -13,13 +26,8 @@
 160 12651 V 17138 = 82 46 FA C2 BA DA 09 9D = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = Eutelsat 16D ( 16E ) = 4:2:0 = Arsenal Feed2 =  =  = 2026-12-09 19:08
 160 12633 V 17139 = 82 46 FA C2 BA DA 09 9D = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = Eutelsat 16D ( 16E ) = 4:2:0 = Arsenal Feed1 =  =  = 2026-12-09 19:20
 70 11166 H 9700 = AB 11 23 DF DF BC 22 BD = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = Eutelsat 7C ( 7E ) = 4:2:2 =  =  =  = 2026-12-09 19:44
-130 11099 H 7199 = 98 00 34 CC 9E E1 12 91 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = EHF-CLM-MYM-AAH =  =  = 2026-12-09 18:56
-130 10838 V 7199 = D1 20 9E 8F 79 FF FC 74 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-09 19:34
-130 11693 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A =  =  = 2026-12-09 19:29
-70 11094 V 7200 = 20 26 A9 EF 97 1A CA 7B = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 7C ( 7E ) =  =  =  =  = 2026-12-09 19:31
 160 12638 H 7200 = 02 80 11 93 1E 9F 14 D1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4.2.0 = ita390 =  =  = 2026-12-09 18:24
 192 3992 V 10000 = 73 69 CD A9 22 93 78 2D = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Astra 1N/1P ( 19.2E ) = 4:2:2 =  =  =  = 2026-12-09 18:12
-30 4010 V 7200 = B9 ED FD A3 DB 88 4F B2 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-09 17:31
 160 12656 H 7199 = E8 B2 60 FA C6 69 EE 1D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE105-M =  =  = 2026-12-09 15:20
 160 11180 H 7200 = C9 78 22 63 7B 94 11 20 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = hd | 4.2.0 = OMAN M =  =  = 2026-12-09 15:26
 1005 3960 H 30000 = E8 B2 60 FA C6 69 EE 1D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = SERVICE 01 =  =  = 2026-12-09 15:40
@@ -28,6 +36,7 @@
 1005 3962 H 30001 = 7F 7B D4 CE 1A A7 C3 84 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = SERVICE 03 = Asia - AFC Champions League Two (Matchday 6) = Al Wahda FC vs PFC Nasaf = 2026-12-09 15:45
 160 11190 H 7200 = 02 80 11 93 1E 9F 14 D1 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4.2.0 = Qat037 M =  =  = 2026-12-09 15:52
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = WWE NXT =  = 2026-12-09 03:06
+260 11091 V 8501 = FE ED CD B8 BB AD 02 6A = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  =  = 2026-12-09 20:45
 260 11095 V 3599 = FA DD CC A3 DB EF 60 2A = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  =  = 2026-12-09 19:03
 260 12609 H 4999 = 20 76 20 B6 76 20 76 0C = FUTSAL Mini-football FEEDS (all competions FIFA UEFA National...) = Badr 4/5/6/7 ( 26E ) =  =  =  =  = 2026-12-09 18:56
 160 10985 V 9598 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4:2:2 | HD = POL138_A = Poland Polish Cup - 1/8-finals = Siarka Tarnobrzeg S. Rzeszow Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-09 13:48
