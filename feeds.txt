@@ -1,11 +1,18 @@
-750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = 4.2.0 = SNG MK2 =  =  = 2026-12-10 18:52
-130 11675 H 7200 = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 | HD = TVS UE1 HD Sendeweg1 =  =  = 2026-12-10 18:42
-420 11487 V 6799 = 53 27 00 7A 00 53 27 7A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 =  =  =  = 2026-12-10 18:39
+70 11045 V 14400 = F5 76 46 B1 35 13 F1 39 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-10 19:35
 130 10847 V 7200 = FF FC D1 CC 21 0E 79 A8 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Hungary vs Spain =  = 2026-12-10 16:35
 130 11109 H 7199 = 6C A1 75 82 A1 C2 92 F5 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 =  =  = 2026-12-10 18:35
+130 10847 V 7200 = FF FC D1 CC 21 0E 79 A8 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Hungary vs Spain =  = 2026-12-10 19:24
+130 11675 H 7200 = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 | HD = TVS UE1 HD Sendeweg1 =  =  = 2026-12-10 18:42
+130 11087 V 7200 = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = ITA864 A FIS =  =  = 2026-12-10 19:12
+130 11082 H 7199 = FF AC D1 7C 21 0E 01 30 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 MAIN =  =  = 2026-12-10 19:17
+160 12633 V 14400 = CA BA 97 1B 13 BA CA 97 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-10 19:08
+160 12633 V 14400 = CA BA 97 1B 13 BA CA 97 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-10 19:09
+31 3795 H 7200 = FA BA 26 DA 43 FD E6 26 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3C ( 3.1E ) = 4:2:0 = Spain v Senegal =  =  = 2026-12-10 16:06
+31 3806 H 7200 = FA BA 26 DA 43 FD E6 26 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3C ( 3.1E ) = 4:2:0 =  =  =  = 2026-12-10 19:02
+750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = 4.2.0 = SNG MK2 =  =  = 2026-12-10 18:52
+420 11487 V 6799 = 53 27 00 7A 00 53 27 7A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 =  =  =  = 2026-12-10 18:39
 160 11102 H 7199 = B0 22 54 26 98 CF AB 12 = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 = SNG 022 MAIN =  =  = 2026-12-10 18:33
 30 4010 V 7200 = 1C B3 FB CA EE CD 8D 48 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-10 16:44
-31 3795 H 7200 = FA BA 26 DA 43 FD E6 26 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3C ( 3.1E ) = 4:2:0 = Spain v Senegal =  =  = 2026-12-10 16:06
 1005 4007 H 7200 = AC 13 BA 79 C1 69 32 5C = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-10 11:20
 1005 3766 V 7200 = 21 31 BE 10 35 A3 21 F9 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-10 12:21
 1005 3735 V 7200 = 2C 31 AB 08 23 15 1C 54 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = MYASTRKL-M =  =  = 2026-12-10 13:51
