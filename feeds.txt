@@ -1,3 +1,4 @@
+160 12638 H 7200 = 02 80 11 93 1E 9F 14 D1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4.2.0 = ita390 =  =  = 2026-12-10 15:29
 1005 4007 H 7200 = AC 13 BA 79 C1 69 32 5C = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-10 11:20
 1005 3766 V 7200 = 21 31 BE 10 35 A3 21 F9 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-10 12:21
 1005 3735 V 7200 = 2C 31 AB 08 23 15 1C 54 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = MYASTRKL-M =  =  = 2026-12-10 13:51
