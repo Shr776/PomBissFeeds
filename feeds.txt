@@ -1,8 +1,6 @@
 1005 4007 H 7200 = AC 13 BA 79 C1 69 32 5C = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-10 11:20
 1005 3766 V 7200 = 21 31 BE 10 35 A3 21 F9 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-10 12:21
 1005 3735 V 7200 = 2C 31 AB 08 23 15 1C 54 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = MYASTRKL-M =  =  = 2026-12-10 13:51
-130 11100 H 7200 = FF DB D1 AB 21 0E 01 30 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4.2.0 = GCUK Enc 01 = ISU Figure Skating Grand Prix Final =  = 2026-12-10 08:59
-1005 3973 H 7200 = FF DB D1 AB 21 0E 01 30 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 = ISU FS  Chongqing =  =  = 2026-12-10 10:47
-1005 4146 V 7200 = 2C 6F 52 ED 99 77 3D 4D = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNSSTC-02-Main =  =  = 2026-12-10 11:47
+1005 3808 H 7200 = FF DB D1 AB 21 0E 01 30 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 = ISU FS Chongqing =  =  = 2026-12-10 14:11
 130 10820 V 7200 = 92 FF 3B CC 64 56 6D 27 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-10 04:35
 130 10829 V 7200 = DB EA 95 5A CC FA DF A5 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C2 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-10 04:36
