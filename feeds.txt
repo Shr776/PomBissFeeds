@@ -1,5 +1,8 @@
-215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-045A =  =  = 2026-12-11 15:00
 1005 4007 H 7119 = 2D 0D 4A 84 38 96 EB B9 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-11 14:35
+160 12545 H 7199 = AA AA BB 0F BB 12 34 01 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = SAU-032 MAIN =  =  = 2026-12-11 15:21
+130 11628 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = one fight 182 feed =  =  = 2026-12-11 15:58
+130 11637 H 7119 = B4 6B B2 D1 29 AD 10 E6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = One friday X feed =  =  = 2026-12-11 16:01
+215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = hd | 4:2:0 = SAU-045A =  =  = 2026-12-11 15:00
 130 11058 H 7199 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-11 13:56
 130 11060 V 7200 = B7 9E 5D B2 12 8F 8D 2E = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = ITA864 A FIS =  =  = 2026-12-11 11:13
 130 11609 H 7200 = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 | HD = TVS UE1 HD Sendeweg1 =  =  = 2026-12-11 11:29
