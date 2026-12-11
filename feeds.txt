@@ -49,7 +49,6 @@
 420 12661 V 4800 = FE ED 10 FB 15 19 97 C5 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC SAT =  =  = 2026-12-11 19:57
 192 11501 V 7200 = 26 11 05 3C 04 03 11 18 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Astra 1N/1P ( 19.2E ) = 4.2.2 = SNG =  =  = 2026-12-11 21:56
 70 11150 V 7200 = E9 C1 1E C8 07 C5 59 25 = Water Sports (Swimming Water Polo: Various Satellites) = Eutelsat 7C ( 7E ) = 1920x1080 | 4:2:0 = ENC A ITA 379 = Italy =  = 2026-12-11 21:13
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-11 20:58
 1005 3973 H 7200 = E0 1F FC FB BD 12 11 E0 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-11 11:08
 130 10800 H 7199 = E0 1F FC FB BD 12 11 E0 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-11 19:02
 130 11109 H 7199 = E0 1F FC FB DD 12 11 00 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 MAIN =  =  = 2026-12-11 19:14
