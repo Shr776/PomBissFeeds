@@ -1,3 +1,8 @@
+160 12536 H 7199 = E2 AD 31 C0 E5 8F 9C 10 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074-M =  =  = 2026-12-11 17:42
+420 11687 V 7500 = FA 69 A6 09 C3 90 BA 0D = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main =  =  = 2026-12-11 18:37
+130 11068 H 7199 = 1F 1C 25 60 47 CE 12 27 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA629 MAIN =  =  = 2026-12-11 21:16
+-300 12701 H 9600 = CB A1 11 7D AA 21 CA 95 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Hispasat 30W-5/6 ( 30W ) = 4:2:0 =  =  =  = 2026-12-11 23:53
+130 11636 V 7119 = CC 3D 34 3D 3A 42 3E BA = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = EFL - =  =  = 2026-12-11 23:02
 160 12511 V 7200 = F5 11 46 4C 36 23 F1 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 = PROD2 COLOMIERS main = PRO D2 - Colomiers vs Montauban =  = 2026-12-11 20:45
 160 12648 V 7200 = F5 76 46 B1 37 23 F1 4B = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 =  = PRO D2 - =  = 2026-12-11 21:28
 160 12656 V 7200 = F6 42 46 7E 39 23 F1 4D = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 = F642-val = PRO D2 - Valence vs Narbonne =  = 2026-12-11 21:33
@@ -14,13 +19,9 @@
 1005 3840 H 30000 = 13 8F FE A0 D1 C1 B3 45 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Elche vs Sevilla =  = 2026-12-11 21:47
 1005 4133 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-11 16:32
 130 11058 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-11 21:41
-160 12536 H 7199 = E2 AD 31 C0 E5 8F 9C 10 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074-M =  =  = 2026-12-11 17:42
-420 11687 V 7500 = FA 69 A6 09 C3 90 BA 0D = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main =  =  = 2026-12-11 18:37
-130 11068 H 7199 = 1F 1C 25 60 47 CE 12 27 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA629 MAIN =  =  = 2026-12-11 21:16
 160 10973 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = F4-1 4.5MHz =  =  = 2026-12-11 17:41
 160 12654 H 9874 = 11 12 BA DD ED 24 12 23 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL FC Bayern =  =  = 2026-12-11 20:27
 160 11169 H 7500 = B0 22 54 26 98 CF AB 12 = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 = SNG 022 MAIN =  =  = 2026-12-11 20:23
-192 11572 V 7199 = D4 60 20 54 26 12 11 49 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Astra 1N/1P ( 19.2E ) = 4:2:2 = SNG =  =  = 2026-12-11 16:12
 130 11592 H 9874 = 36 62 88 20 3F 76 8F 44 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA560 hb 13155a12 prog mai =  =  = 2026-12-11 18:32
 130 11603 H 9874 = 25 E2 76 7D A3 3F 98 7A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 hb13 f 155c12 clean =  =  = 2026-12-11 18:38
 130 11656 H 7199 = DE DC E4 9E 58 9F 25 1C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 315 MAIN =  =  = 2026-12-11 18:43
@@ -46,9 +47,9 @@
 130 11058 H 7199 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-11 13:56
 1005 4133 H 7200 = 41 24 AA 0F DE 51 4A 79 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = AsiaSat 5 ( 100.5E ) = 4:2:0 = FIA F1 Awards APAC-M =  =  = 2026-12-11 11:34
 1005 3966 V 7499 = 59 59 23 D5 87 99 17 37 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 14 = Minnesota Vikings vs New England Patriots (@ Gillette Stadium) = 2026-12-11 05:03
-216 0200 H  = FE ED 11 F6 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-11 20:44
-216 0200 H  = FE ED 11 FC 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-11 22:45
+216 11580 H 5000 = FE ED 11 FC 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-11 20:50
 160 10983 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out1 =  =  = 2026-12-11 22:12
+192 11572 V 7199 = D4 60 20 54 26 12 11 49 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Astra 1N/1P ( 19.2E ) = 4:2:2 = SNG =  =  = 2026-12-11 16:12
 420 12661 V 4800 = FE ED 10 FB 15 19 97 C5 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC SAT =  =  = 2026-12-11 19:57
 192 11501 V 7200 = 26 11 05 3C 04 03 11 18 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Astra 1N/1P ( 19.2E ) = 4.2.2 = SNG =  =  = 2026-12-11 21:56
 70 11150 V 7200 = E9 C1 1E C8 07 C5 59 25 = Water Sports (Swimming Water Polo: Various Satellites) = Eutelsat 7C ( 7E ) = 1920x1080 | 4:2:0 = ENC A ITA 379 = Italy =  = 2026-12-11 21:13
