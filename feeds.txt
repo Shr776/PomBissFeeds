@@ -1,9 +1,19 @@
-1005 3840 H 30000 = 13 8F FE A0 D1 C1 B3 45 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Elche vs Sevilla =  = 2026-12-11 21:47
-1005 4133 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-11 16:32
-130 11058 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-11 21:41
 160 12511 V 7200 = F5 11 46 4C 36 23 F1 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 = PROD2 COLOMIERS main = PRO D2 - Colomiers vs Montauban =  = 2026-12-11 20:45
 160 12648 V 7200 = F5 76 46 B1 37 23 F1 4B = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 =  = PRO D2 - =  = 2026-12-11 21:28
 160 12656 V 7200 = F6 42 46 7E 39 23 F1 4D = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 = F642-val = PRO D2 - Valence vs Narbonne =  = 2026-12-11 21:33
+70 11058 V 7200 = F1 95 46 CC 38 23 F1 4C = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 7C ( 7E ) = 4:2:0 = PROD2-ANG = PRO D2 - Angouleme vs Beziers =  = 2026-12-11 22:10
+70 11164 V 7200 = 14 AB DE 9D 45 11 12 68 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 7C ( 7E ) = 4:2:0 = SF LNR UK = European Rugby Championship Cup - Stade Francais vs Northampton =  = 2026-12-11 22:12
+100 11258 V 7199 = 34 AA 12 F0 AA 34 AA 88 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = Glasgow v Section Paloise =  =  = 2026-12-11 22:18
+100 11267 V 7199 = 34 BB 12 01 BB 34 BB AA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = SF v Northampton =  =  = 2026-12-11 22:19
+160 12594 H 7200 = F5 77 46 B2 40 23 F1 54 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 =  = PRO D2 - Agen vs Aurillac =  = 2026-12-11 22:35
+130 10838 V 7199 = F4 7E 0A 7C 6A AA 0A 1E = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-11 16:47
+130 10838 V 7199 = BB DB 5B F1 48 F1 52 8B = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-11 20:02
+130 10846 V 7199 = D0 11 7E 5F 37 FF 91 C7 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 Interview Feed =  =  = 2026-12-11 22:02
+216 11651 H 6666 = 53 10 31 94 24 1B E9 28 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 21C ( 21.6E ) = 4.2.0 = F-509 LNH SARAN MAIN =  =  = 2026-12-11 22:12
+130 10838 V 7199 = E7 9F FC 82 CD 12 11 F0 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-11 22:33
+1005 3840 H 30000 = 13 8F FE A0 D1 C1 B3 45 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Elche vs Sevilla =  = 2026-12-11 21:47
+1005 4133 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-11 16:32
+130 11058 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-11 21:41
 160 12536 H 7199 = E2 AD 31 C0 E5 8F 9C 10 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074-M =  =  = 2026-12-11 17:42
 420 11687 V 7500 = FA 69 A6 09 C3 90 BA 0D = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main =  =  = 2026-12-11 18:37
 130 11068 H 7199 = 1F 1C 25 60 47 CE 12 27 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA629 MAIN =  =  = 2026-12-11 21:16
@@ -16,8 +26,6 @@
 130 11656 H 7199 = DE DC E4 9E 58 9F 25 1C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 315 MAIN =  =  = 2026-12-11 18:43
 420 11126 V 5001 = 70 66 BA 90 07 CC 21 F4 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-11 19:10
 420 11140 V 7200 = BE 53 98 A9 07 CC 04 D7 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Türksat 3A/4A/5B/6A ( 42E ) = HD = RAI ITA99 A =  =  = 2026-12-11 19:48
-130 10838 V 7199 = F4 7E 0A 7C 6A AA 0A 1E = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-11 16:47
-130 10838 V 7199 = BB DB 5B F1 48 F1 52 8B = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-11 20:02
 420 11678 V 7500 = 4A 13 D3 30 B8 8D D5 1A = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 136 A =  =  = 2026-12-11 19:47
 130 11080 V 7199 = AB CD 12 8A 34 EF FF 22 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F641 D1 ARKEMA PARIS FC BKP =  =  = 2026-12-11 19:42
 130 11060 V 7200 = B7 9E 5D B2 12 8F 8D 2E = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = ITA864 A FIS =  =  = 2026-12-11 11:13
@@ -38,11 +46,13 @@
 130 11058 H 7199 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-11 13:56
 1005 4133 H 7200 = 41 24 AA 0F DE 51 4A 79 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = AsiaSat 5 ( 100.5E ) = 4:2:0 = FIA F1 Awards APAC-M =  =  = 2026-12-11 11:34
 1005 3966 V 7499 = 59 59 23 D5 87 99 17 37 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 14 = Minnesota Vikings vs New England Patriots (@ Gillette Stadium) = 2026-12-11 05:03
+216 0200 H  = FE ED 11 F6 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-11 20:44
+216 0200 H  = FE ED 11 FC 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-11 22:45
+160 10983 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 out1 =  =  = 2026-12-11 22:12
 420 12661 V 4800 = FE ED 10 FB 15 19 97 C5 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC SAT =  =  = 2026-12-11 19:57
 192 11501 V 7200 = 26 11 05 3C 04 03 11 18 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Astra 1N/1P ( 19.2E ) = 4.2.2 = SNG =  =  = 2026-12-11 21:56
 70 11150 V 7200 = E9 C1 1E C8 07 C5 59 25 = Water Sports (Swimming Water Polo: Various Satellites) = Eutelsat 7C ( 7E ) = 1920x1080 | 4:2:0 = ENC A ITA 379 = Italy =  = 2026-12-11 21:13
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-11 20:58
-216 0200 H  = FE ED 11 F6 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-11 20:44
 1005 3973 H 7200 = E0 1F FC FB BD 12 11 E0 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-11 11:08
 130 10800 H 7199 = E0 1F FC FB BD 12 11 E0 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-11 19:02
 130 11109 H 7199 = E0 1F FC FB DD 12 11 00 = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-100 MAIN =  =  = 2026-12-11 19:14
