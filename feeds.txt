@@ -1,1 +1,2 @@
-0 0 0 0 = NO KEY = @VUSOLO = NO SAT = NO QUALITY = کانال تخصصی لینوکس = Linux for all = لینوکس برای همه
+130 10820 V 7200 = 94 BA 28 76 35 64 42 DB = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-11 04:25
+130 10829 V 7200 = CD 19 B6 9C 46 9E 32 16 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C2 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-11 04:26
