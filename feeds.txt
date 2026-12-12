@@ -1,3 +1,12 @@
+420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main =  =  = 2026-12-12 13:06
+420 11647 V 7500 = 82 B0 45 77 5A D6 34 64 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 122 A =  =  = 2026-12-12 15:34
+420 10978 V 7500 = B3 CB E4 62 9C B0 42 8E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = Service 1 =  =  = 2026-12-12 19:16
+420 11542 V 7500 = 3A EB 55 7A 60 B3 DF F2 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = beINSPORTS TURKEY 3 =  =  = 2026-12-12 21:14
+130 12593 V 7199 = 20 26 AB F1 CD 20 27 14 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-12 21:37
+130 11647 H 7200 = E9 3F 22 4A 84 8B B2 C1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE = ACB - Breogan vs Real Madrid =  = 2026-12-12 22:52
+1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-12 11:07
+1005 3840 H 30000 = 05 56 13 6E B1 4F AC AC = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-12 19:34
+1005 3840 H 30000 = E1 EC 71 3E 53 3C 1D AC = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 =  = Real Betis VS Racing Santander ID:OVERON 2 = 2026-12-12 22:51
 100 11267 V 7199 = 34 BB 12 01 BB 34 BB AA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = SF v Northampton =  =  = 2026-12-12 18:14
 216 11651 H 6666 = AB BA 54 B9 DE 12 12 02 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 21C ( 21.6E ) = 4.2.2 =  =  =  = 2026-12-12 18:35
 216 11659 H 6666 = CA 25 ED DC 26 12 12 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 21C ( 21.6E ) = 4.2.0 = UKI-1852 C1 =  =  = 2026-12-12 19:29
@@ -5,19 +14,14 @@
 100 11258 V 7200 = 34 DD 12 23 DD 34 DD EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 =  =  =  = 2026-12-12 21:29
 100 11276 V 7199 = 36 BC 12 04 BC 36 BC AE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-12 22:16
 216 11667 H 6666 = EA 45 DB 0A 26 12 12 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 21C ( 21.6E ) = 4.2.0 = INTER DIRTY UK BACK TOULON =  =  = 2026-12-12 22:30
+130 12680 H 7199 = 32 AB 12 EF AB 32 AA 87 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-12 22:45
 130 12583 V 7199 = 8D AC B8 F1 67 08 0D 7C = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-12 18:39
 390 12633 V 7200 = D8 5A 99 CB E5 FF 61 45 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = Hellas Sat 3/4 ( 39E ) = 4:2:0 = E399 MAIN =  =  = 2026-12-12 22:23
-130 12526 H 7199 = AB CD 12 8A 34 EF FF 22 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  = France Premiere Ligue Women - Round 11 = Nantes W OL Lyonnes W Hot Bird 13B/13C/13E @ 13.0E ( KU-BAND ) = 2026-12-12 22:09
 130 10849 H 7200 = BC 20 26 02 12 12 CB EF = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-12 19:50
 -475 3869 H 7200 = AC DC 20 A8 26 07 12 3F = VOLLYBALL FEEDS All Satellites KU Band C band = SES 14 ( 47.5W ) = 4.2.0 =  =  =  = 2026-12-12 22:06
 130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 16:54
 130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 19:21
 130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 21:52
-420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main =  =  = 2026-12-12 13:06
-420 11647 V 7500 = 82 B0 45 77 5A D6 34 64 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 122 A =  =  = 2026-12-12 15:34
-420 10978 V 7500 = B3 CB E4 62 9C B0 42 8E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = Service 1 =  =  = 2026-12-12 19:16
-420 11542 V 7500 = 3A EB 55 7A 60 B3 DF F2 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = beINSPORTS TURKEY 3 =  =  = 2026-12-12 21:14
-130 12593 V 7199 = 20 26 AB F1 CD 20 27 14 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-12 21:37
 130 12553 H 7200 = AB BA 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 = E-228 Main =  =  = 2026-12-12 13:50
 160 12555 H 7200 = AA BB 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = hd | 4:2:0 = E-285 MAIN =  =  = 2026-12-12 16:54
 130 12602 V 7199 = AB 20 26 F1 12 12 BA DE = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main =  =  = 2026-12-12 21:34
@@ -51,8 +55,6 @@
 130 11636 V 7200 = 0D CB 31 09 BE 41 D2 D1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = FREESTYLE_RUKA_M = FIS Freestyle World Cup - Ruka (FIN) =  = 2026-12-12 19:19
 130 11070 V 7200 = 6B 94 FD FC E3 41 20 44 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN = FIS =  = 2026-12-12 19:28
 130 11656 H 7198 = B1 D5 5B E1 83 FB 9E 1C = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-12 19:35
-1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-12 11:07
-1005 3840 H 30000 = 05 56 13 6E B1 4F AC AC = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-12 19:34
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TKS.TRT.M14 A =  =  = 2026-12-12 13:21
 750 10969 V 7500 = BE 26 EC D0 E9 FC 22 07 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = ABS 2/2A ( 75E ) =  =  =  =  = 2026-12-12 16:30
 420 11669 V 7500 = 6F 4A 16 CF BE 33 7C 6D = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 122A =  =  = 2026-12-12 19:10
