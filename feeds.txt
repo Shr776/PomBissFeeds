@@ -1,9 +1,25 @@
+130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 16:54
+130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 19:21
+130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 21:52
+420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main =  =  = 2026-12-12 13:06
+420 11647 V 7500 = 82 B0 45 77 5A D6 34 64 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 122 A =  =  = 2026-12-12 15:34
+420 10978 V 7500 = B3 CB E4 62 9C B0 42 8E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = Service 1 =  =  = 2026-12-12 19:16
+420 11542 V 7500 = 3A EB 55 7A 60 B3 DF F2 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = beINSPORTS TURKEY 3 =  =  = 2026-12-12 21:14
+130 12593 V 7199 = 20 26 AB F1 CD 20 27 14 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-12 21:37
+130 12553 H 7200 = AB BA 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 = E-228 Main =  =  = 2026-12-12 13:50
+160 12555 H 7200 = AA BB 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = hd | 4:2:0 = E-285 MAIN =  =  = 2026-12-12 16:54
+130 12602 V 7199 = AB 20 26 F1 12 12 BA DE = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main =  =  = 2026-12-12 21:34
+100 11267 V 7199 = 34 BB 12 01 BB 34 BB AA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = SF v Northampton =  =  = 2026-12-12 18:14
+216 11651 H 6666 = AB BA 54 B9 DE 12 12 02 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 21C ( 21.6E ) = 4.2.2 =  =  =  = 2026-12-12 18:35
+216 11659 H 6666 = CA 25 ED DC 26 12 12 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 21C ( 21.6E ) = 4.2.0 = UKI-1852 C1 =  =  = 2026-12-12 19:29
+100 11246 H 7200 = 6A 94 A3 A1 DB 64 0E 4D = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 = EPCR =  =  = 2026-12-12 21:23
+100 11258 V 7200 = 34 DD 12 23 DD 34 DD EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 =  =  =  = 2026-12-12 21:29
 160 11171 H 7199 = B2 79 5C 87 8E A6 A3 D7 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = QAT037 B =  =  = 2026-12-12 16:29
 160 11162 H 7200 = D2 A1 84 F7 EE A3 54 E5 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = QAT_039 M_ =  =  = 2026-12-12 18:49
 130 11628 V 7200 = D1 A0 21 92 52 16 C9 31 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN =  =  = 2026-12-12 20:56
 0 11537 H 7200 = 81 3C FF BC 45 00 2C 71 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = HD | 4.2.0 = BKFC 97  Hollywood FL =  =  = 2026-12-12 03:33
 130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-12 14:50
-70 11102 V 7200 = 15 58 35 A2 71 42 63 16 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 7C ( 7E ) = 4.2.2 = Polsat Sport = Combat sports: Babilon MMA 62 in Ustka - light heavyweight: Szymon Kołecki - Michał Dreczkowski =  = 2026-12-12 20:48
+70 11102 V 7200 = 15 58 35 A2 71 42 63 16 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 7C ( 7E ) = 4.2.0 = Polsat Sport = Combat sports: Babilon MMA 62 in Ustka - light heavyweight: Szymon Kołecki - Michał Dreczkowski =  = 2026-12-12 20:48
 70 12708 H 6666 = 12 AC 12 D0 BD 20 26 03 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-12 18:48
 130 11061 V 7200 = E3 FF B3 95 00 52 D6 28 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi10_GNVE =  =  = 2026-12-12 20:33
 192 11634 H 7200 = 41 24 AA 0F DE 51 4A 79 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Astra 1N/1P ( 19.2E ) = 4.2.0 = FIA F1 Awards APAC-M =  =  = 2026-12-12 12:10
@@ -31,14 +47,6 @@
 130 11656 H 7198 = B1 D5 5B E1 83 FB 9E 1C = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-12 19:35
 1005 3840 H 30000 = EB 4D A3 DB 97 06 8C 29 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-12 11:07
 1005 3840 H 30000 = 05 56 13 6E B1 4F AC AC = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-12 19:34
-100 11267 V 7199 = 34 BB 12 01 BB 34 BB AA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = SF v Northampton =  =  = 2026-12-12 18:14
-216 11651 H 6666 = AB BA 54 B9 DE 12 12 02 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 21C ( 21.6E ) = 4.2.2 =  =  =  = 2026-12-12 18:35
-216 11659 H 6666 = CA 25 ED DC 26 12 12 4A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 21C ( 21.6E ) = 4.2.0 = UKI-1852 C1 =  =  = 2026-12-12 19:29
-130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 16:54
-130 10839 H 7200 = D1 21 2E 20 79 FF AD 25 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Women's EHF EURO 2026 - Montenegro vs Spain =  = 2026-12-12 19:21
-420 11678 V 7500 = 25 82 B0 57 D7 19 B7 A7 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR156 Main =  =  = 2026-12-12 13:06
-420 11647 V 7500 = 82 B0 45 77 5A D6 34 64 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 122 A =  =  = 2026-12-12 15:34
-420 10978 V 7500 = B3 CB E4 62 9C B0 42 8E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = Service 1 =  =  = 2026-12-12 19:16
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TKS.TRT.M14 A =  =  = 2026-12-12 13:21
 750 10969 V 7500 = BE 26 EC D0 E9 FC 22 07 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = ABS 2/2A ( 75E ) =  =  =  =  = 2026-12-12 16:30
 420 11669 V 7500 = 6F 4A 16 CF BE 33 7C 6D = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 122A =  =  = 2026-12-12 19:10
@@ -53,13 +61,7 @@
 30 4010 V 7200 = F3 EA C4 A1 56 29 1B 9A = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-12 17:40
 130 11628 V 8020 = C3 06 2A F3 72 28 A2 3C = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:2 = Fi11_GNVE =  =  = 2026-12-12 17:34
 70 11081 V 7500 = A4 B6 C8 22 F3 D7 A1 6B = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = hd | 4:2:0 = ITA 494 MAIN =  =  = 2026-12-12 17:13
-130 12553 H 7200 = AB BA 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 = E-228 Main =  =  = 2026-12-12 13:50
-160 12555 H 7200 = AA BB 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = hd | 4:2:0 = E-285 MAIN =  =  = 2026-12-12 16:54
 160 11187 H 7199 = 5F D5 9C D0 EA E9 9E 71 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = SWE-054 MAIN =  =  = 2026-12-12 14:10
-216 11596 H 5000 = FE ED 12 FD 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-12 20:45
-130 11669 H 9800 = 09 51 FE 58 ED 20 26 33 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = HotBird 13F/13G ( 13E ) = 4:2:0 = MISSFR-SEC =  =  = 2026-12-12 19:30
-420 12717 V 14401 = 09 51 FE 58 ED 20 26 33 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = MISS FRANCE PRINCIPAL =  =  = 2026-12-12 19:40
-130 11641 H 9873 = 0D F9 51 57 DC B6 4A DC = Athletics Marathons etc (10°E 7°E 100.5°E.... etc) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-12 19:25
 260 11132 V 4400 = 95 41 68 3E 79 82 33 2E = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-02 Main =  =  = 2026-12-12 14:34
 260 11138 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cubic073-A =  =  = 2026-12-12 14:42
 160 11601 H 3500 = C1 17 DF B7 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = ISH-ENC1 =  =  = 2026-12-12 15:17
@@ -68,6 +70,14 @@
 390 11461 H 5000 = 20 34 20 74 34 20 34 88 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Hellas Sat 3/4 ( 39E ) = 4.2.0 = KUW-004m =  =  = 2026-12-12 18:29
 360 11659 V 9875 = B1 21 63 35 69 74 11 EE = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 36D ( 36E ) = 4.2.2 = UAE074-M =  =  = 2026-12-12 18:55
 750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = ABS 2/2A ( 75E ) = 4.2.0 = SNG MK2 =  =  = 2026-12-12 19:22
+390 11456 H 5000 = 20 00 20 40 00 20 00 20 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Hellas Sat 3/4 ( 39E ) = 4.2.0 = KUW-003 MAIN =  =  = 2026-12-12 21:19
+70 11093 V 7200 = 15 58 35 A2 71 42 63 16 = Concert feed = Eutelsat 7C ( 7E ) = 4.2.0 = POL-103_ch1 = Christmas Party - Christmas Hit List =  = 2026-12-12 21:07
+70 10957 H 7200 = 12 12 CD F1 BA 91 74 BF = Table Tennis 7°E 100.5°E = Eutelsat 7C ( 7E ) = 4:2:2 = PATH1 Dirty = Table Tennis - =  = 2026-12-12 21:06
+130 11669 H 9800 = 09 51 FE 58 ED 20 26 33 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = HotBird 13F/13G ( 13E ) = 4:2:0 = MISSFR-SEC =  =  = 2026-12-12 19:30
+420 12717 V 14401 = 09 51 FE 58 ED 20 26 33 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = MISS FRANCE PRINCIPAL =  =  = 2026-12-12 19:40
+100 4050 H 7200 = CD 12 AF 8E 32 BE 49 39 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Eutelsat 10B ( 10E ) = 4:2:0 = J-Cole =  =  = 2026-12-12 21:02
+216 11596 H 5000 = FE ED 12 FD 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-12 20:45
+130 11641 H 9873 = 0D F9 51 57 DC B6 4A DC = Athletics Marathons etc (10°E 7°E 100.5°E.... etc) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-12 19:25
 1005 3964 H 7200 = D1 21 2E 20 01 FF FD FD = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-12 11:18
 130 11100 H 7200 = D1 21 2E 20 01 FF FD FD = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = HotBird 13F/13G ( 13E ) = 4:2:0 = GCUK ENC 02 =  =  = 2026-12-12 13:21
 1005 3946 H 7200 = D1 21 2E 20 01 FF EE EE = Figure Skating Artistic Skating SPEED SKATING  Dance on Ice - KU BANDC BAND = AsiaSat 5 ( 100.5E ) = 4:2:0 = GCUK Enc 08 =  =  = 2026-12-12 16:41
