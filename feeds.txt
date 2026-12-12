@@ -1,4 +1,13 @@
-130 10849 H 7200 = BC 20 26 02 12 12 CB EF = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-12 19:50
+160 11171 H 7199 = B2 79 5C 87 8E A6 A3 D7 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = QAT037 B =  =  = 2026-12-12 16:29
+160 11162 H 7200 = D2 A1 84 F7 EE A3 54 E5 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = QAT_039 M_ =  =  = 2026-12-12 18:49
+130 11628 V 7200 = D1 A0 21 92 52 16 C9 31 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = HotBird 13F/13G ( 13E ) = 4:2:0 = MRC-008-LONGINES-MAIN =  =  = 2026-12-12 20:56
+0 11537 H 7200 = 81 3C FF BC 45 00 2C 71 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = HD | 4.2.0 = BKFC 97  Hollywood FL =  =  = 2026-12-12 03:33
+130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-12 14:50
+70 11102 V 7200 = 15 58 35 A2 71 42 63 16 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 7C ( 7E ) = 4.2.2 = Polsat Sport = Combat sports: Babilon MMA 62 in Ustka - light heavyweight: Szymon Kołecki - Michał Dreczkowski =  = 2026-12-12 20:48
+70 12708 H 6666 = 12 AC 12 D0 BD 20 26 03 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-12 18:48
+130 11061 V 7200 = E3 FF B3 95 00 52 D6 28 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi10_GNVE =  =  = 2026-12-12 20:33
+192 11634 H 7200 = 41 24 AA 0F DE 51 4A 79 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Astra 1N/1P ( 19.2E ) = 4.2.0 = FIA F1 Awards APAC-M =  =  = 2026-12-12 12:10
+160 10973 V 9601 = AB BA 26 8B DC AE 12 9C = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Eutelsat 16D ( 16E ) = 4.2.2 = POL-90a = Car rallies: 64th Barbórka Rally - Karowa Criterion Stage =  = 2026-12-12 20:25
 160 10973 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = Fal1 Enc1 =  =  = 2026-12-12 13:43
 160 12655 H 9875 = 12 12 BA DE BE 20 09 E7 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Bremen = German Frauen-Bundesliga - Werder vs Frankfurt =  = 2026-12-12 14:01
 20 12524 H 7200 = 12 12 AE D2 BC 20 09 E5 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-12 14:59
@@ -7,6 +16,8 @@
 130 11630 H 9875 = 26 E6 CB D7 8C A7 FE 31 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = hd | 4:2:2 = D-408 ENC 1 =  =  = 2026-12-12 18:21
 192 11515 V 7200 = 03 41 30 74 09 02 01 0C = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 1N/1P ( 19.2E ) = hd | 4:2:2 | HD = SR D-551 Enc I =  =  = 2026-12-12 18:35
 20 12702 V 7200 = 12 12 AE D2 BC 20 09 E5 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-12 19:46
+130 11084 V 14400 = C1 18 36 0F BC 98 C7 1B = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = hd | 4:2:2 = Fi19GNVE_Buli6 =  =  = 2026-12-12 20:08
+130 10849 H 7200 = BC 20 26 02 12 12 CB EF = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-12 19:50
 31 11472 V 8021 = 14 D2 12 F8 12 CC 31 0F = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3C ( 3.1E ) = HD =  =  =  = 2026-12-12 19:43
 160 12536 H 9875 = AD C8 7A EF 06 4C 98 EA = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 16D ( 16E ) = hd | 4:2:0 = GVA_Fi03_LFP1_MENA =  =  = 2026-12-12 18:47
 160 11176 H 9875 = 7D 0D 4C D6 0A A7 33 E4 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 16D ( 16E ) = hd | 4:2:0 = GVA_Fi04 =  =  = 2026-12-12 18:56
@@ -31,10 +42,6 @@
 420 11624 V 7500 = F9 50 4F 98 1C CD 1C 05 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TKS.TRT.M14 A =  =  = 2026-12-12 13:21
 750 10969 V 7500 = BE 26 EC D0 E9 FC 22 07 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = ABS 2/2A ( 75E ) =  =  =  =  = 2026-12-12 16:30
 420 11669 V 7500 = 6F 4A 16 CF BE 33 7C 6D = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 122A =  =  = 2026-12-12 19:10
-192 11634 H 7200 = 41 24 AA 0F DE 51 4A 79 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Astra 1N/1P ( 19.2E ) = 4.2.0 = FIA F1 Awards APAC-M =  =  = 2026-12-12 12:10
-160 11171 H 7199 = B2 79 5C 87 8E A6 A3 D7 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = QAT037 B =  =  = 2026-12-12 16:29
-160 11162 H 7200 = D2 A1 84 F7 EE A3 54 E5 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4:2:0 = QAT_039 M_ =  =  = 2026-12-12 18:49
-70 12708 H 6666 = 12 AC 12 D0 BD 20 26 03 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-12 18:48
 130 12583 V 7199 = 8D AC B8 F1 67 08 0D 7C = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-12 18:39
 160 10985 V 9600 = AB BA 26 8B DC AE 12 9C = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:2 = POL-033 OUT1 = Oskar Kopera vs. Oskar Safaryan =  = 2026-12-12 17:43
 192 11396 H 7400 = 14 78 CA 56 CA 36 71 71 = BOXING all satellites feeds (10E .....) = Astra 1N/1P ( 19.2E ) = 4:2:0 = Default = Monte Carlo Showdown VII =  = 2026-12-12 18:28
@@ -48,9 +55,8 @@
 70 11081 V 7500 = A4 B6 C8 22 F3 D7 A1 6B = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = hd | 4:2:0 = ITA 494 MAIN =  =  = 2026-12-12 17:13
 130 12553 H 7200 = AB BA 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 = E-228 Main =  =  = 2026-12-12 13:50
 160 12555 H 7200 = AA BB 20 85 26 12 12 4A = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = hd | 4:2:0 = E-285 MAIN =  =  = 2026-12-12 16:54
-0 11537 H 7200 = 81 3C FF BC 45 00 2C 71 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = HD | 4.2.0 = BKFC 97  Hollywood FL =  =  = 2026-12-12 03:33
-130 11068 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-12 14:50
 160 11187 H 7199 = 5F D5 9C D0 EA E9 9E 71 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = SWE-054 MAIN =  =  = 2026-12-12 14:10
+216 11596 H 5000 = FE ED 12 FD 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-12 20:45
 130 11669 H 9800 = 09 51 FE 58 ED 20 26 33 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = HotBird 13F/13G ( 13E ) = 4:2:0 = MISSFR-SEC =  =  = 2026-12-12 19:30
 420 12717 V 14401 = 09 51 FE 58 ED 20 26 33 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = MISS FRANCE PRINCIPAL =  =  = 2026-12-12 19:40
 130 11641 H 9873 = 0D F9 51 57 DC B6 4A DC = Athletics Marathons etc (10°E 7°E 100.5°E.... etc) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-12 19:25
