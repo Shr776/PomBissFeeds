@@ -1,3 +1,5 @@
+1005 4177 V 9875 = AE EE 74 10 1F 55 97 0B = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = AsiaSat 5 ( 100.5E ) = 4:2:0 = WC_Luge_PyeongChang_M =  =  = 2026-12-12 10:44
+130 11060 V 7200 = CE 52 E3 03 8D 32 E7 A6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = ITA864 A FIS =  =  = 2026-12-12 10:49
 0 11537 H 7200 = 81 3C FF BC 45 00 2C 71 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = HD | 4.2.0 = BKFC 97  Hollywood FL =  =  = 2026-12-12 03:33
 130 10820 V 7200 = AE C2 96 06 F4 D4 D4 9C = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = BWF WF-A C1 BISS-1 = HSBC BWF World Tour Finals 2026 - =  = 2026-12-12 04:36
 192 11427 V 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-12 01:38
