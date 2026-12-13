@@ -1,3 +1,6 @@
+400 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Express AM7 ( 40E ) = 4.2.0 = SNG 02 - Chain A =  =  = 2026-12-13 21:31
+1005 3974 V 7500 = 31 F6 01 28 B3 A1 41 95 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-13 21:18
+1005 3966 V 7500 = B0 60 FF 0F A6 E8 65 F3 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-13 21:20
 130 10827 H 7199 = BC CB AD 34 C1 BC 25 A2 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-13 16:51
 31 10978 H 7500 = 3E 1B 04 5D 51 23 13 87 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 3C ( 3.1E ) = 4.2.0 | HD = NANTES PRIV =  =  = 2026-12-13 18:33
 130 10829 H 7200 = D9 A4 94 11 08 E9 62 53 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Germany vs France =  = 2026-12-13 19:55
@@ -21,7 +24,6 @@
 130 12592 V  = 20 26 AB F1 CD 20 27 14 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  = ABA Admiral League - ZAD vs VIE =  = 2026-12-13 19:09
 260 11126 H 3750 = 01 23 45 69 67 89 01 F1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  =  = 2026-12-13 20:21
 130 11646 H 7199 = F3 83 2E A4 AA 03 48 F5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB =  =  = 2026-12-13 20:37
-192 11509 V 17139 = 90 6A 92 8C D2 24 47 3D = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) = 4:2:0 =  =  =  = 2026-12-13 20:33
 130 12583 V 7199 = DB 91 92 FE 1C 5A A2 18 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-13 18:16
 130 10809 H  = 20 A0 81 41 FF F2 BE AF = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Greece - Super League: =  = 2026-12-13 20:17
 100 10754 H 7200 = 36 AA 12 F2 AA 36 AA 8A = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4.2.0 = ICC Exeter v Connacht =  =  = 2026-12-13 15:42
