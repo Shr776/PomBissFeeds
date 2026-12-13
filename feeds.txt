@@ -1,10 +1,12 @@
-400 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Express AM7 ( 40E ) = 4.2.0 = SNG 02 - Chain A =  =  = 2026-12-13 21:31
-1005 3974 V 7500 = 31 F6 01 28 B3 A1 41 95 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-13 21:18
-1005 3966 V 7500 = B0 60 FF 0F A6 E8 65 F3 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-13 21:20
 130 10827 H 7199 = BC CB AD 34 C1 BC 25 A2 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-13 16:51
 31 10978 H 7500 = 3E 1B 04 5D 51 23 13 87 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 3C ( 3.1E ) = 4.2.0 | HD = NANTES PRIV =  =  = 2026-12-13 18:33
 130 10829 H 7200 = D9 A4 94 11 08 E9 62 53 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Germany vs France =  = 2026-12-13 19:55
 160 12718 H  = 13 57 AB 15 CD 24 68 59 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = Live Broadcasting Line 1 = Hungary - NB I: =  = 2026-12-13 20:58
+130 10818 H  = E3 7F F9 5B 1D 01 19 37 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed = Europe - EHF Euro Women: =  = 2026-12-13 22:13
+130 10829 H 7200 = D9 A4 94 11 08 E9 62 53 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Germany vs France =  = 2026-12-13 22:19
+400 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Express AM7 ( 40E ) = 4.2.0 = SNG 02 - Chain A =  =  = 2026-12-13 21:31
+1005 3974 V 7500 = 31 F6 01 28 B3 A1 41 95 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-13 21:18
+1005 3966 V 7500 = B0 60 FF 0F A6 E8 65 F3 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-13 21:20
 130 11068 H 7199 = 72 4C 9D 5B B4 35 44 2D = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = DUTCH =  = 2026-12-13 11:24
 130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-13 14:26
 130 11058 H 7200 = 72 4C 9D 5B B4 35 45 2E = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-12-13 18:30
@@ -66,7 +68,9 @@
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  =  = 2026-12-13 02:31
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO = NXT TLC =  = 2026-12-13 01:29
 100 10721 H 7500 = 9C 3F A5 80 7D 33 E6 96 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-13 01:02
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-13 22:28
 216 11591 H 4000 = FE ED 13 FE 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-13 20:37
+216 11582 H 5000 = FE ED 13 FE 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-13 22:12
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = Concert feed = Eutelsat 16D ( 16E ) = 4.2.2 = POL 48 ENC1 = Silni 81 A concert dedicated to the heroes of martial law and people fighting for Poland's freedom =  = 2026-12-13 20:24
 160 12655 V 9600 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.2 = POL-141 ENC1 = Betclic 1. Liga - match: Polonia Warszawa - Puszcza Niepołomice =  = 2026-12-13 16:34
 160 10973 V 9601 = AB BA 26 8B DC AE 12 9C = Ekstraklasa League  (Polska Football) = Eutelsat 16D ( 16E ) = 4.2.0 = POL49 EN1 Katowice = PKO BP Ekstraklasa - match: GKS Katowice - Wisła Kraków =  = 2026-12-13 19:40
