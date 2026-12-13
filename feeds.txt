@@ -1,15 +1,18 @@
-130 11068 H 7199 = 72 4C 9D 5B B4 35 44 2D = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = DUTCH =  = 2026-12-13 11:24
-130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-13 13:16
-130 12553 H 7199 = D8 B5 A9 36 E2 F6 13 EB = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-13 13:58
+130 11188 V 9874 = 73 AB 48 66 BC CB 63 EA = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = Cyclocross Main =  =  = 2026-12-13 14:58
+30 4000 V 7200 = 7C FF 54 CF 1D B2 BC 8B = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-13 14:40
+130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-13 14:26
+130 12553 H 7199 = D8 B5 A9 36 E2 F6 13 EB = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-13 13:58
 130 11636 H 7200 = 13 12 20 45 26 FA CA EA = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-13 13:56
 130 11061 V 7199 = B1 49 2F 29 F0 A9 A9 42 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-13 11:40
 130 11655 H 7198 = 67 0E BD 32 89 ED BF 35 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-13 13:16
 160 11180 H 7500 = AB BA 20 85 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = Main =  =  = 2026-12-13 12:40
+130 11068 H 7199 = 72 4C 9D 5B B4 35 44 2D = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU = DUTCH =  = 2026-12-13 11:24
 1005 4164 H 7200 = 12 1F FE 2F AD CC 84 FD = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-13 07:46
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  =  = 2026-12-13 00:45
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  =  = 2026-12-13 02:31
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO = NXT TLC =  = 2026-12-13 01:29
 100 10721 H 7500 = 9C 3F A5 80 7D 33 E6 96 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-13 01:02
+31 10975 H 2499 = 61 DA 83 BE E3 56 2C 65 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 3C ( 3.1E ) = 4:2:2 =  =  =  = 2026-12-13 14:09
 130 11631 H 9874 = 0D F9 51 57 DC B6 4A DC = Athletics Marathons etc (10°E 7°E 100.5°E.... etc) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-13 13:32
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Eutelsat 16D ( 16E ) = 4.2.2 = POL-78 ENC 2 = Equestrian: Cavaliada Tour in Poznań - Grand Prix =  = 2026-12-13 13:14
 160 11125 H 4936 = 48 B5 7C 79 66 63 42 0B = MTVA Hungary Feeds = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-13 12:42
