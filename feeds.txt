@@ -1,5 +1,9 @@
+130 11068 H 7199 = 72 4C 9D 5B B4 35 44 2D = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-13 11:24
+130 11058 H 7199 = 72 4C 9D 5B B4 35 42 2B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-13 11:25
+130 11061 V 7199 = B1 49 2F 29 F0 A9 A9 42 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-13 11:40
 1005 4164 H 7200 = 12 1F FE 2F AD CC 84 FD = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-13 07:46
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  =  = 2026-12-13 00:45
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  =  = 2026-12-13 02:31
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO = NXT TLC =  = 2026-12-13 01:29
 100 10721 H 7500 = 9C 3F A5 80 7D 33 E6 96 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-13 01:02
+130 10820 V 7198 = 6B 26 5B EC 78 D8 91 E1 = Badminton (feed) @ Asiasat 100.5°EEutelsat 7°E etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  = HSBC BWF World Tour Finals 2026 - =  = 2026-12-13 11:07
