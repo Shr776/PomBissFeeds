@@ -1,3 +1,14 @@
+48 11481 V 7200 = EB AC DE 75 D0 14 F6 DA = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 4A ( 4.8E ) = 4:2:0 = Unnamed =  =  = 2026-12-13 15:35
+192 12543 V 7500 = 20 26 45 8B 6A D6 45 85 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 1N/1P ( 19.2E ) = 4:2:0 | 4:2:2 = GMR - Int =  =  = 2026-12-13 15:51
+31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 3C ( 3.1E ) = 4.2.0 | HD = beIN SPORTS HD =  =  = 2026-12-13 16:28
+30 10969 H 7500 = 25 6B FA 8A CD 57 4A 6E = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 3B ( 3E ) = 4:2:0 | HD =  =  =  = 2026-12-13 23:46
+130 12553 H 7199 = D8 B5 A9 36 E2 F6 13 EB = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-13 13:58
+130 11635 V  = 08 58 9D FD 14 69 F8 75 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Portugeuese Volleyball Women: =  = 2026-12-13 18:20
+160 12510 H  = 53 D3 DC 02 6C 47 9B 4E = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN = Italy - SuperLega: =  = 2026-12-13 19:41
+-475 3875 H 7200 = AC DC 20 A8 26 07 12 3F = VOLLYBALL FEEDS All Satellites KU Band C band = SES 14 ( 47.5W ) = 4.2.0 =  =  =  = 2026-12-13 23:21
+1005 3840 H 30000 = A8 DF C9 50 3B 23 B4 12 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-13 15:34
+1005 3840 H 30000 = BC 91 CA 17 AB C9 5D D1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 =  =  = 2026-12-13 20:00
+1005 3840 H 30000 = F3 5E 2B 7C 93 35 58 20 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  = Real Madrid VS CA Osasuna ID: OVERON 1 = 2026-12-13 23:05
 130 10827 H 7199 = BC CB AD 34 C1 BC 25 A2 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-13 16:51
 31 10978 H 7500 = 3E 1B 04 5D 51 23 13 87 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 3C ( 3.1E ) = 4.2.0 | HD = NANTES PRIV =  =  = 2026-12-13 18:33
 130 10829 H 7200 = D9 A4 94 11 08 E9 62 53 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Germany vs France =  = 2026-12-13 19:55
@@ -39,11 +50,6 @@
 420 11677 V  = A3 C9 E3 4F 39 59 2F C1 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = Türkiye 1. Lig - Week 18 =  = 2026-12-13 17:59
 420 11667 V  = F8 79 7C ED D1 11 1B FD = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Türkiye 1. Lig - Week 18 =  = 2026-12-13 18:04
 420 11647 V  = 18 BE 43 19 92 30 A2 64 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 142 = Turkey - 1. Lig: =  = 2026-12-13 20:03
-1005 3840 H 30000 = A8 DF C9 50 3B 23 B4 12 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-13 15:34
-1005 3840 H 30000 = BC 91 CA 17 AB C9 5D D1 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 =  =  = 2026-12-13 20:00
-130 12553 H 7199 = D8 B5 A9 36 E2 F6 13 EB = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 | HD | 1920x1080 =  =  =  = 2026-12-13 13:58
-130 11635 V  = 08 58 9D FD 14 69 F8 75 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POR 21 = Portugeuese Volleyball Women: =  = 2026-12-13 18:20
-160 12510 H  = 53 D3 DC 02 6C 47 9B 4E = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 TR F1A9 MAIN = Italy - SuperLega: =  = 2026-12-13 19:41
 31 3796 H 7200 = CC CC AA 42 BB FD E6 9E = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3C ( 3.1E ) = 4:2:0 =  =  =  = 2026-12-13 15:47
 31 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 3C ( 3.1E ) = 4.2.0 = QAT036 BACKUP =  =  = 2026-12-13 16:22
 215 11667 H 6666 = A4 06 42 EC 0D 41 75 C3 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 21B ( 21.5E ) = 4:2:0 = WDL Doha WF =  =  = 2026-12-13 16:38
@@ -60,15 +66,12 @@
 30 4010 V 7200 = 77 16 8E 1B 49 AB 47 3B = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-13 17:38
 130 11636 H 7200 = 13 12 20 45 26 FA CA EA = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-13 13:56
 160 12546 H 7199 = BC 20 26 02 12 13 CB F0 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-12-13 16:46
-48 11481 V 7200 = EB AC DE 75 D0 14 F6 DA = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 4A ( 4.8E ) = 4:2:0 = Unnamed =  =  = 2026-12-13 15:35
-192 12543 V 7500 = 20 26 45 8B 6A D6 45 85 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 1N/1P ( 19.2E ) = 4:2:0 | 4:2:2 = GMR - Int =  =  = 2026-12-13 15:51
-31 10968 H 7500 = 25 6B FA 8A CD 57 4A 6E = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 3C ( 3.1E ) = 4.2.0 | HD = beIN SPORTS HD =  =  = 2026-12-13 16:28
 130 11188 V 9874 = 73 AB 48 66 BC CB 63 EA = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = Cyclocross Main =  =  = 2026-12-13 14:58
 0 11536 H 7200 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E =  = 4:2:0 = UFC PATH C PRI =  =  = 2026-12-13 00:45
 130 11608 H 7199 = 77 33 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = UFC RMC PRI =  =  = 2026-12-13 02:31
 130 11689 H 15000 = 23 AB 51 1F 43 2C 24 93 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = WWE EURO = NXT TLC =  = 2026-12-13 01:29
 100 10721 H 7500 = 9C 3F A5 80 7D 33 E6 96 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-13 01:02
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-13 22:28
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-13 23:42
 216 11591 H 4000 = FE ED 13 FE 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-13 20:37
 216 11582 H 5000 = FE ED 13 FE 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-13 22:12
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = Concert feed = Eutelsat 16D ( 16E ) = 4.2.2 = POL 48 ENC1 = Silni 81 A concert dedicated to the heroes of martial law and people fighting for Poland's freedom =  = 2026-12-13 20:24
