@@ -1,10 +1,10 @@
+260 11089 V  = DC CE AD 57 58 DC 02 36 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  = Egyptian Basketball: =  = 2026-12-14 22:52
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-14 16:39
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-14 19:29
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-14 21:51
 130 12553 H 7199 = AA BB 20 85 26 12 14 4C = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main =  =  = 2026-12-14 21:37
 130 11058 H  = 72 4C 9D 5B B4 35 61 4A = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = Dutch Weekly Eredivise Highlights =  = 2026-12-14 21:26
 160 12655 H  = 14 12 CA F0 AF 14 65 28 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Leverkusen = Germany - Bundesliga Women: =  = 2026-12-14 19:52
-750 11125 H 3750 = A1 56 93 8A 32 31 31 94 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = hd | 4.2.0 | HD = SNG MK2 =  =  = 2026-12-14 18:38
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4.2.0 | sd = Qat037 Main =  =  = 2026-12-14 17:32
 30 4010 V 7200 = FA C1 E6 A1 E7 3E 44 69 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-14 17:29
 420 10970 V 7500 = DB A6 17 98 B8 C7 D9 58 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122A = Türkiye 1. Lig - Week 18 =  = 2026-12-14 17:00
