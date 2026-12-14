@@ -1,3 +1,6 @@
+100 3895 V  = 8C 95 5E 7F 81 D7 CD 25 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-14 23:40
+70 11123 V  = 14 50 05 69 07 CC EE C1 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 494 MAIN = Italy - Serie C - Group C: =  = 2026-12-14 23:47
+70 11123 V  = 14 50 05 69 07 CC EE C1 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 7C ( 7E ) = 4:2:0 = ITA 494 MAIN = Italy - Serie C - Group C: =  = 2026-12-14 23:54
 260 11089 V  = DC CE AD 57 58 DC 02 36 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  = Egyptian Basketball: =  = 2026-12-14 22:52
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-14 16:39
 130 10848 V 7200 = E7 9F F5 7B 5D 12 14 83 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-14 19:29
@@ -13,9 +16,7 @@
 1005 3840 H 30000 = E2 E6 F5 BD DC F5 F9 CA = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 =  =  = 2026-12-14 10:32
 1005 3944 H 7499 = 9B 07 85 27 87 3E 3A FF = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 3 = American Football — NFL 2026/27 Matchweek 14 = Los Angeles Chargers vs Las Vegas Raiders (@ Allegiant Stadium) = 2026-12-14 00:30
 1005 3975 V 7499 = 9D 70 FD 0A 2C 4F 2A A5 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 = American Football — NFL 2026/27 Matchweek 14 = Buffalo Bills vs Green Bay Packers (@ Lambeau Field) = 2026-12-14 04:45
-750 11178 H 7500 = FE ED 20 0B 26 FE ED 11 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = ABS 2/2A ( 75E ) = 4.2.0 | HD = JOR-011-A =  =  = 2026-12-14 17:00
-400 11150 V 4400 = 28 8A 56 08 69 55 B8 76 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Express AM7 ( 40E ) = 4.2.0 | HD = SNG 05 -Chain B =  =  = 2026-12-14 17:29
-1005 4133 H 7200 = 35 83 06 BE A3 AE A3 F4 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  =  = 2026-12-14 21:36
+390 12633 V  = AB CD AB 23 CD 12 34 13 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Hellas Sat 3/4 ( 39E ) = 4:2:0 = GCR100 = #CW: =  = 2026-12-14 23:32
 1005 3866 H 7200 = AA BB 12 77 34 20 26 7A = Field Hockey = AsiaSat 5 ( 100.5E ) = 4:2:0 = GC Encoder 3 =  =  = 2026-12-14 21:31
 260 12630 V 7498 = DE DF AF 6C C0 FE 01 BF = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Cleopatra =  =  = 2026-12-14 17:48
 260 12630 V 7500 = DE DF AF 6C C0 FE 01 BF = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  =  = 2026-12-14 20:43
