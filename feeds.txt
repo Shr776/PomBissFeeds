@@ -3,6 +3,11 @@
 130 12679 H  = 15 12 26 4D BA 9C 06 5C = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Europe - Eurocup: =  = 2026-12-15 19:49
 160 12647 V  = 16 12 20 48 26 AC BE 90 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = TORTONA-THESSALONIKI_ = Europe - Eurocup: =  = 2026-12-15 19:55
 130 11675 H 7200 = C9 A6 D2 41 F8 E7 31 10 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = E394 MAIN =  =  = 2026-12-15 19:56
+750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = 4.2.0 = SNG MK2 =  =  = 2026-12-15 20:51
+130 11198 V  = 54 C1 23 38 A1 64 1A 1F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = Spain - Copa del Rey: =  = 2026-12-15 19:08
+130 11603 H  = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = G22 via 1 = Spain - Copa del Rey: =  = 2026-12-15 20:32
+130 11210 V  = 21 4C 1A 87 23 C1 A2 86 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A = Spain - Copa del Rey: =  = 2026-12-15 20:38
+130 11634 V  = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E336 Via 1 = Spain - Copa del Rey: =  = 2026-12-15 20:42
 130 10846 V  = D1 21 5E 50 79 FF 55 CD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-15 16:22
 130 10819 V  = D1 21 5E 50 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Europe - EHF Euro Women: =  = 2026-12-15 16:50
 130 10829 V  = 01 19 F9 13 1D E3 7F 7F = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed = Europe - EHF Euro Women: =  = 2026-12-15 16:53
@@ -12,7 +17,6 @@
 130 11618 V  = 38 31 3C A5 0E 1E 9E CA = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = World - Club World Championship: =  = 2026-12-15 18:25
 130 11685 H  = 1E 6B 12 9B 6D D1 6A A8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Europe - Champions League Women: =  = 2026-12-15 19:01
 160 11125 H  = 22 F6 1A 32 C7 EB 19 CB = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4:2:0 = VASAS-LPSC = Europe - Champions League Women: =  = 2026-12-15 19:28
-130 11198 V  = 54 C1 23 38 A1 64 1A 1F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = Spain - Copa del Rey: =  = 2026-12-15 19:08
 160 12546 H 7200 = AB BA 14 79 12 20 26 58 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = HD = E 095 MAIN =  =  = 2026-12-15 00:10
 160 12555 H 7200 = AB BA 15 7A 12 20 26 58 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4.2.0 = E 095 MAIN =  =  = 2026-12-15 18:32
 1005 3966 V 7119 = 12 43 CC 21 DC 24 11 11 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-15 18:10
@@ -26,8 +30,10 @@
 130 11058 H 7200 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU = WWE John Cena Classic =  = 2026-12-15 04:58
 130 11058 H 7199 = 72 4C 9D 5B B4 35
 49 32 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-15 00:08
+260 12632 V 4201 = DE DF AF 6C C0 FE 02 C0 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  =  = 2026-12-15 20:43
+260 11094 V 3598 = DE DF AF 6C C0 FE 02 C0 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  =  = 2026-12-15 21:00
 130 11096 H 9700 = D1 21 5E 50 84 FF DD 60 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = CHL-CZE-PAR-BER =  =  = 2026-12-15 17:57
 130 10814 H 7200 = D1 21 5E 50 84 FF DA 5D = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4.2.0 = CHL-SWE-SKE-FRI =  =  = 2026-12-15 19:27
 130 10826 H 7200 = D1 21 5E 50 84 FF DA 5D = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4.2.0 = CHL-SUI-HCD-MAN =  =  = 2026-12-15 19:36
+160 12629 V  = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 = Line Broadcasting Line 1 = Slovakia - Tipsport liga: =  = 2026-12-15 20:08
 1005 4124 H 7200 = DA 54 F3 21 3F C2 65 66 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-15 18:16
-260 11093 V  = DE DF AF 6C C0 FE 02 C0 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 | HD = Egy OB HD4 = Egypt - Premier League: =  = 2026-12-15 17:47
