@@ -4,15 +4,20 @@
 160 12647 V  = 16 12 20 48 26 AC BE 90 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = TORTONA-THESSALONIKI_ = Europe - Eurocup: =  = 2026-12-15 19:55
 130 11675 H 7200 = C9 A6 D2 41 F8 E7 31 10 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = E394 MAIN =  =  = 2026-12-15 19:56
 750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = ABS 2/2A ( 75E ) = 4.2.0 = SNG MK2 =  =  = 2026-12-15 20:51
-130 11198 V  = 54 C1 23 38 A1 64 1A 1F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = Spain - Copa del Rey: =  = 2026-12-15 19:08
-130 11603 H  = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = G22 via 1 = Spain - Copa del Rey: =  = 2026-12-15 20:32
-130 11210 V  = 21 4C 1A 87 23 C1 A2 86 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A = Spain - Copa del Rey: =  = 2026-12-15 20:38
-130 11634 V  = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E336 Via 1 = Spain - Copa del Rey: =  = 2026-12-15 20:42
+130 11087 V  = 13 11 AA CE CC 20 23 0F = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 = Europe - Eurocup: =  = 2026-12-15 21:07
+130 10836 V  = 12 12 20 44 26 A1 D5 9C = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-90a = Europe - Champions League: =  = 2026-12-15 21:08
+130 10847 H  = EC CE 12 CC 15 AA AA 69 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = BB Frankfurt-London = Europe - Eurocup: =  = 2026-12-15 21:23
+130 10838 H  = 12 15 20 47 26 EC CE E0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = BB ROSTOCK - LE MANS = Europe - Eurocup: =  = 2026-12-15 21:54
 130 10846 V  = D1 21 5E 50 79 FF 55 CD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-15 16:22
 130 10819 V  = D1 21 5E 50 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Europe - EHF Euro Women: =  = 2026-12-15 16:50
 130 10829 V  = 01 19 F9 13 1D E3 7F 7F = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL 142 Interview Feed = Europe - EHF Euro Women: =  = 2026-12-15 16:53
 130 10846 V  = D1 21 5E 50 79 FF 55 CD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-15 19:21
 130 10819 V  = D1 21 5E 50 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Europe - EHF Euro Women: =  = 2026-12-15 19:51
+130 10846 V  = D1 21 5E 50 79 FF 55 CD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA-415 Main = Europe - EHF Euro Women: =  = 2026-12-15 21:52
+130 11198 V  = 54 C1 23 38 A1 64 1A 1F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN = Spain - Copa del Rey: =  = 2026-12-15 19:08
+130 11603 H  = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = G22 via 1 = Spain - Copa del Rey: =  = 2026-12-15 20:32
+130 11210 V  = 21 4C 1A 87 23 C1 A2 86 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = M3SATCOM FEED A = Spain - Copa del Rey: =  = 2026-12-15 20:38
+130 11634 V  = 11 5A C1 2C 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E336 Via 1 = Spain - Copa del Rey: =  = 2026-12-15 20:42
 130 11608 V  = AF 8C 8C C7 B9 D1 C8 52 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = World - Club World Championship: =  = 2026-12-15 17:30
 130 11618 V  = 38 31 3C A5 0E 1E 9E CA = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = World - Club World Championship: =  = 2026-12-15 18:25
 130 11685 H  = 1E 6B 12 9B 6D D1 6A A8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Europe - Champions League Women: =  = 2026-12-15 19:01
