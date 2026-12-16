@@ -1,4 +1,4 @@
-130 11058 H 7200 = 4D 69 92 48 FE E4 7C 5E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-16 01:48
+216 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 21C ( 21.6E ) = sd | 4.2.0 | HD = QAT036 BACKUP =  =  = 2026-12-16 13:47
 130 11058 H 7200 = AA 8A C2 F6 58 D2 D8 02 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-16 11:40
 30 4020 V 5000 = 56 CD 34 57 FA 83 EB 68 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = CLEAN FEED =  =  = 2026-12-16 11:12
 1005 4164 H 7200 = B1 23 AC 80 23 16 CA 03 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-16 10:39
