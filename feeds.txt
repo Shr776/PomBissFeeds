@@ -1,5 +1,5 @@
 30 4020 V 5000 = 56 CD 34 57 FA 83 EB 68 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = CLEAN FEED =  =  = 2026-12-16 11:12
-30 4010 V 7200 = 55 41 CA 60 D3 CA D6 73 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-16 19:52
+30 4010 V 7200 = 26 88 8A 38 72 4D D2 91 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGUE =  =  = 2026-12-16 19:52
 130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Croatia vs France =  = 2026-12-16 16:49
 130 10829 V 7200 = FF 91 D0 60 12 1E 37 67 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = POL 142 Interview Feed =  =  = 2026-12-16 19:39
 130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Croatia vs France =  = 2026-12-16 19:52
