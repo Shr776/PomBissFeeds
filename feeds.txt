@@ -1,3 +1,12 @@
+30 4020 V 5000 = 56 CD 34 57 FA 83 EB 68 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = CLEAN FEED =  =  = 2026-12-16 11:12
+30 4010 V 7200 = 55 41 CA 60 D3 CA D6 73 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M leage =  =  = 2026-12-16 19:52
+130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Croatia vs France =  = 2026-12-16 16:49
+130 10829 V 7200 = FF 91 D0 60 12 1E 37 67 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = POL 142 Interview Feed =  =  = 2026-12-16 19:39
+130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Croatia vs France =  = 2026-12-16 19:52
+130 11090 H 7200 = FF DB D1 AB 21 6E 02 91 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4.2.0 = NLEMG HOL-309-1 =  =  = 2026-12-16 19:35
+130 12679 H 7200 = 16 12 20 48 26 AB CD 9E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = B 191 DGI =  =  = 2026-12-16 19:23
+130 12601 V 7200 = 04 7A DF 5D 5F AA 01 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-16 19:29
+130 11641 H 9600 = A2 C7 54 BD 31 15 36 7C = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4.2.0 = M3SATCOM FEED A_ B =  =  = 2026-12-16 19:15
 130 11058 H 7200 = AA 8A C2 F6 58 D2 D8 02 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-16 14:01
 160 11189 H 7198 = 46 80 53 19 8B FA 52 D7 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-12-16 18:19
 1005 3974 V 7119 = 53 11 AD 11 DC 32 52 60 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-16 18:24
@@ -20,8 +29,6 @@
 216 10960 H 7500 = A4 06 42 EC 0D 41 75 C3 = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 21C ( 21.6E ) = sd | 4.2.0 | HD = QAT036 BACKUP =  =  = 2026-12-16 13:47
 160 12602 H 7200 = A1 B2 20 73 26 C3 D4 BD = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4.2.0 = QAT_039 M_ =  =  = 2026-12-16 14:27
 160 11153 H 7200 = 96 91 E2 09 D8 59 2E 5F = FIFA Internationals FIFA World Cup 2014 2018 2022 2026  QualifiersFriendlies. World Club Championship.  (7°E10°E etc) = Eutelsat 16D ( 16E ) = 4.2.0 | sd = Qat037 Main =  =  = 2026-12-16 17:24
-130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Croatia vs France =  = 2026-12-16 16:49
-30 4020 V 5000 = 56 CD 34 57 FA 83 EB 68 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = CLEAN FEED =  =  = 2026-12-16 11:12
 1005 4164 H 7200 = B1 23 AC 80 23 16 CA 03 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-16 10:39
 1005 4007 H 7200 = 21 21 BC FE 35 63 A5 3D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = PHTTSC-001-1 =  =  = 2026-12-16 10:54
 130 11058 H 7199 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-16 00:25
