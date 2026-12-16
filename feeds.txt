@@ -1,13 +1,14 @@
+130 10838 H  = 12 16 20 48 26 EC CE E0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = BB CHEMNITZ-TRENTO = Europe - Eurocup: =  = 2026-12-16 23:51
+160 12592 H 7200 = EE BB 20 C9 26 12 A5 DD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) =  = E-228 Main = Champions League : Porto =  = 2026-12-16 23:53
+130 10865 H  = E7 C9 F3 A3 A2 D6 41 B9 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = YSM-012 MAIN = Europe - Eurocup: =  = 2026-12-16 23:53
 130 11641 H 9600 = A2 C7 54 BD 31 15 36 7C = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4.2.0 = M3SATCOM FEED A_ B =  =  = 2026-12-16 19:15
 160 11188 H 9600 = A2 13 44 F9 23 23 32 78 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = G22 via 1 =  =  = 2026-12-16 21:00
 130 11630 H 9600 = C1 34 11 06 5A 58 A1 53 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = E-447 MAIN =  =  = 2026-12-16 21:10
 130 11654 H 9600 = 12 C7 15 EE 36 54 31 BB = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = HotBird 13F/13G ( 13E ) = 4:2:0 = A1Pro Via1 =  =  = 2026-12-16 21:10
 160 12536 H 9600 = 31 31 20 82 26 52 13 8B = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = G19 BU 2 =  =  = 2026-12-16 22:54
-1005 3974 V 7119 = 53 11 AD 11 DC 32 52 60 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-16 18:24
-1005 3966 V 7119 = 42 13 AB 00 BC 22 31 0F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-16 18:25
-100 12678 V 10000 = 54 AA CA C8 13 C6 BC 95 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = liv v bourn sat feed =  =  = 2026-12-16 21:33
-130 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-16 22:21
-130 12706 H 7120 = 53 11 AD 11 DC 32 52 60 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-16 22:49
+160 12511 H 9600 = 50 A1 C1 B2 34 11 5A 9F = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = E357 S.AND-VALEN =  =  = 2026-12-16 23:07
+160 12523 H 9600 = 51 2C 43 C0 12 EA 12 0E = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = E306 COPA_RAYOMA =  =  = 2026-12-16 23:12
+31 4134 H  = 12 C7 15 EE 36 54 31 BB = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 3C ( 3.1E ) =  =  =  =  = 2026-12-16 23:45
 130 11612 H  = 8F CE D0 2D 78 62 1C F6 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE = Europe - UEFA Champions League Women - League phase: =  = 2026-12-16 16:52
 130 11075 V 9875 = D1 45 D1 E7 BF C3 CA 4C = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = UEFA Champions League Women - =  = 2026-12-16 16:57
 130 11186 V  = 12 09 18 33 5B BB 3D 53 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:2 = DNK83_M4_enc1_main = Europe - UEFA Champions League Women - League phase: =  = 2026-12-16 17:10
@@ -21,6 +22,14 @@
 130 11694 H 7199 = 12 AB CD 8A 26 16 20 5C = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 2 =  =  = 2026-12-16 21:20
 130 10857 H  = 26 CA FE EE 16 20 12 48 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 6 = Europe - UEFA Champions League Women - League phase: =  = 2026-12-16 22:42
 130 10847 H  = 21 00 BE DF BE 16 12 E6 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 4 = Europe - UEFA Champions League Women - League phase: =  = 2026-12-16 22:46
+130 12688 H 7200 = 26 AB BA 8B 16 12 20 48 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = ENC 3 = UEFA Champions League Women - =  = 2026-12-16 23:38
+130 11058 H 7200 = AA 8A C2 F6 58 D2 D8 02 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-16 22:07
+130 11067 H 7200 = B4 1B AE 7D D1 A5 04 7A = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-16 23:22
+1005 3974 V 7119 = 53 11 AD 11 DC 32 52 60 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-16 18:24
+1005 3966 V 7119 = 42 13 AB 00 BC 22 31 0F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-16 18:25
+100 12678 V 10000 = 54 AA CA C8 13 C6 BC 95 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = liv v bourn sat feed =  =  = 2026-12-16 21:33
+130 12697 H 7120 = 42 13 AB 00 BC 22 31 0F = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-16 22:21
+130 12706 H 7120 = 53 11 AD 11 DC 32 52 60 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-16 22:49
 130 11090 H 7200 = FF DB D1 AB 21 6E 02 91 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4.2.0 = NLEMG HOL-309-1 =  =  = 2026-12-16 19:35
 70 11102 V 7200 = 20 26 A9 EF 97 1A CA 7B = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 7C ( 7E ) = 4:2:0 = POL-068_ch1 =  =  = 2026-12-16 20:42
 160 12604 V 7610 = 67 3D 5B FF 08 AD F2 A7 = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4:2:0 = ROU-031-1 =  =  = 2026-12-16 20:56
@@ -30,15 +39,6 @@
 130 10829 V 7200 = FF 91 D0 60 12 1E 37 67 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 = POL 142 Interview Feed =  =  = 2026-12-16 19:39
 130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Croatia vs France =  = 2026-12-16 19:52
 130 10820 V 7200 = 7D CD 63 AD 28 34 97 F3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main = Women's EHF EURO 2026 - Croatia vs France =  = 2026-12-16 22:21
-130 11058 H 7200 = AA 8A C2 F6 58 D2 D8 02 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-16 22:07
-130 12679 H 7200 = 16 12 20 48 26 AB CD 9E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = B 191 DGI =  =  = 2026-12-16 19:23
-130 12601 V 7200 = 04 7A DF 5D 5F AA 01 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-16 19:29
-130 10809 H 7200 = 22 66 AB 33 EA 20 26 30 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = SLQ-008 Main =  =  = 2026-12-16 20:02
-130 12552 H 7200 = 16 12 CA F2 BA 20 26 00 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-16 20:07
-130 10800 H 7200 = 15 44 FF 58 45 A1 2C 12 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = CZE-012-BCL_Pardubice-Utena =  =  = 2026-12-16 20:14
-130 12706 H 7200 = 4E 5B 29 D2 6D D1 9A D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) =  = TKS.TRT.M17 - A = BKT Eurocup - Turk Telekom vs Umana Reyer =  = 2026-12-16 20:32
-360 11084 V 3600 = AB CD EF 67 32 89 89 44 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 36D ( 36E ) = 4.2.0 = Jetour Unit 27 =  =  = 2026-12-16 20:54
-160 11172 H  = E5 80 40 A5 1C 4E ED 57 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = MNE-001 main = Europe - Eurocup: =  = 2026-12-16 22:04
 100 10727 V 7199 = D5 C1 5E F4 F7 6A B3 14 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4:2:0 = SINTRA 1 MN =  =  = 2026-12-16 21:10
 30 11578 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 3B ( 3E ) = 4.2.0 = SAU-0165 =  =  = 2026-12-16 15:12
 215 10998 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = hd | 4:2:0 = SAU-45A =  =  = 2026-12-16 16:02
