@@ -1,5 +1,6 @@
 1005 4146 H 7200 = A1 43 E4 C8 21 38 CA 23 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 09:52
 1005 4007 H 7200 = AB 21 E1 AD 49 C2 32 3D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Shopee Cup =  =  = 2026-12-17 11:50
+1005 4164 H 7200 = AB 36 34 15 E1 23 CC D0 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 12:08
 130 11058 H 7200 = 72 4C 9D 5B B4 35 62 4B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-17 03:04
 130 11067 H 7200 = 27 ED 53 67 44 E4 11 39 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-17 03:05
 100 10718 V 7200 = 2A F5 9D BC B3 C9 E6 62 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4.2.0 = SINTRA 2 MN =  =  = 2026-12-17 00:25
