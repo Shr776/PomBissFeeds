@@ -1,4 +1,5 @@
 130 12551 H  = D4 BD D0 61 22 76 E0 78 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5K12 CLEAN = Alpine Skiing: =  = 2026-12-17 14:01
+130 12539 H  = 94 B6 85 CF D1 CB FA 96 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5G12 MAIN = Alpine Skiing: =  = 2026-12-17 14:02
 1005 4146 H 7200 = A1 43 E4 C8 21 38 CA 23 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 09:52
 1005 4007 H 7200 = AB 21 E1 AD 49 C2 32 3D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Shopee Cup =  =  = 2026-12-17 11:50
 1005 4164 H 7200 = AB 36 34 15 E1 23 CC D0 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 12:08
