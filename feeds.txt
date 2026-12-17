@@ -1,3 +1,5 @@
+130 3966 V 7120 = 21 34 DD 32 CC 32 45 43 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 | SD = BT_SES_20_SDI = Fleetwood Town vs Everton =  = 2026-12-17 22:53
+130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Crewe Alexandra vs Salford City =  = 2026-12-17 23:00
 1005 3860 V 29998 = C2 A5 C1 28 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4.2.0 =  =  =  = 2026-12-17 23:57
 100 10718 V 7200 = 2A F5 9D BC B3 C9 E6 62 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4.2.0 = SINTRA 2 MN =  =  = 2026-12-17 00:25
 130 12553 H 7199 = 17 12 20 49 26 FA CA EA = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  =  = 2026-12-17 21:38
@@ -10,8 +12,6 @@
 130 11693 H 7199 = 1E 6B 12 9B 6D D1 6A A8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = M 21-A =  =  = 2026-12-17 20:45
 70 11169 H 9700 = BA 11 21 EC DF AA 22 AB = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 7C ( 7E ) = HD =  =  =  = 2026-12-17 22:02
 130 11082 H 7199 = E0 2F FC 0B ED 12 17 16 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA832 =  =  = 2026-12-17 23:28
-130 3966 V 7120 = 21 34 DD 32 CC 32 45 43 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 | SD = BT_SES_20_SDI = Fleetwood Town vs Everton =  = 2026-12-17 22:53
-130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Crewe Alexandra vs Salford City =  = 2026-12-17 23:00
 130 11095 H 14398 = BA DA 25 B9 87 DA FA 5B = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:2 =  =  =  = 2026-12-17 21:28
 260 11084 V  = AB CD EF 67 32 89 89 44 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Jetour Unit 27 = Lebanon - Division 1: =  = 2026-12-17 16:52
 160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN =  =  = 2026-12-17 20:30
