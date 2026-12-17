@@ -1,6 +1,8 @@
+260 11084 V  = AB CD EF 67 32 89 89 44 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Jetour Unit 27 = Lebanon - Division 1: =  = 2026-12-17 16:52
+30 4010 V 7200 = FE 9B 11 AA 4D 37 4C D0 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGUE =  =  = 2026-12-17 16:45
 130 12551 H  = D4 BD D0 61 22 76 E0 78 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5K12 CLEAN = Alpine Skiing: =  = 2026-12-17 14:01
 130 12539 H  = 94 B6 85 CF D1 CB FA 96 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5G12 MAIN = Alpine Skiing: =  = 2026-12-17 14:02
-160 11189 H  = 86 7C BC BE FF DD 68 44 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = ita390 = Alpine Skiing: =  = 2026-12-17 15:54
+160 11189 H  = 86 7C BC BE FF DD 68 44 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = ita390 = FIS Snowboard Alpine World Cup,Men Parallel Giant Slalom from Carezza (Italy) =  = 2026-12-17 15:54
 1005 4146 H 7200 = A1 43 E4 C8 21 38 CA 23 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 09:52
 1005 4007 H 7200 = AB 21 E1 AD 49 C2 32 3D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Shopee Cup =  =  = 2026-12-17 11:50
 1005 4164 H 7200 = AB 36 34 15 E1 23 CC D0 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 12:08
@@ -8,5 +10,5 @@
 130 11067 H 7200 = 27 ED 53 67 44 E4 11 39 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-17 03:05
 100 10718 V 7200 = 2A F5 9D BC B3 C9 E6 62 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4.2.0 = SINTRA 2 MN =  =  = 2026-12-17 00:25
 -8 11475 V  = AB CD F3 6B 18 16 12 40 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = NL2Sat KNVB M = Netherlands - KNVB Beker: =  = 2026-12-17 00:16
-160 11601 H 3500 = A1 26 DF A6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 | hd = ISH-ENC1 =  =  = 2026-12-17 14:40
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-17 16:01
+160 11601 H 3500 = A1 26 DF A6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 | hd = ISH-ENC1 =  =  = 2026-12-17 14:40
