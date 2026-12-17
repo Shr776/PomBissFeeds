@@ -7,4 +7,5 @@
 130 11067 H 7200 = 27 ED 53 67 44 E4 11 39 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-17 03:05
 100 10718 V 7200 = 2A F5 9D BC B3 C9 E6 62 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4.2.0 = SINTRA 2 MN =  =  = 2026-12-17 00:25
 -8 11475 V  = AB CD F3 6B 18 16 12 40 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = NL2Sat KNVB M = Netherlands - KNVB Beker: =  = 2026-12-17 00:16
+160 11601 H 3500 = A1 26 DF A6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 | hd = ISH-ENC1 =  =  = 2026-12-17 14:40
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-17 02:00
