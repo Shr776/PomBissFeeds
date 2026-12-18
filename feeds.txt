@@ -1,38 +1,4 @@
-130 11058 H 7200 = 72 4C 9D 5B B4 35 62 4B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-17 03:04
-130 11067 H 7200 = 27 ED 53 67 44 E4 11 39 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-17 03:05
-390 12636 H 2500 = 11 33 44 88 AA CC DD 53 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Hellas Sat 3/4 ( 39E ) = 4:2:0 =  =  =  = 2026-12-17 19:12
-130 3966 V 7120 = 21 34 DD 32 CC 32 45 43 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 | SD = BT_SES_20_SDI = Fleetwood Town vs Everton =  = 2026-12-17 22:53
-130 12678 H 7120 = 64 CB 6B 9A C9 39 90 92 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Crewe Alexandra vs Salford City =  = 2026-12-17 23:00
-1005 3860 V 29998 = C2 A5 C1 28 34 58 A1 2D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4.2.0 =  =  =  = 2026-12-17 23:57
-100 10718 V 7200 = 2A F5 9D BC B3 C9 E6 62 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4.2.0 = SINTRA 2 MN =  =  = 2026-12-17 00:25
-130 12553 H 7199 = 17 12 20 49 26 FA CA EA = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  =  = 2026-12-17 21:38
-100 10727 V 7200 = C1 F5 7A 30 E6 9D B3 36 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4.2.0 = SINTRA 1 MN =  =  = 2026-12-17 22:25
-100 10718 V 7200 = 4D E1 B5 E3 3C F2 A9 D7 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4.2.0 = SINTRA 2 MN =  =  = 2026-12-17 23:46
-130 11675 H  = AF 8C 8C C7 B9 D1 C8 52 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT = World - Club World Championship: =  = 2026-12-17 17:42
-130 11676 H 8460 = AF 8C 8C C7 B9 D1 C8 52 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-940-POLSAT = World - Club World Championship: =  = 2026-12-17 18:04
-130 11668 H 8460 = 38 31 3C A5 0E 1E 9E CA = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-058_ch1 = Al Ahli SC vs. Sada Cruzeiro =  = 2026-12-17 18:18
-130 12679 H 7200 = 1E 6B 12 9B 6D D1 6A A8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR 143 A = Vakifbank SK vs. Uni Opole =  = 2026-12-17 19:15
-130 11693 H 7199 = 1E 6B 12 9B 6D D1 6A A8 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = M 21-A =  =  = 2026-12-17 20:45
-70 11169 H 9700 = BA 11 21 EC DF AA 22 AB = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 7C ( 7E ) = HD =  =  =  = 2026-12-17 22:02
-130 11082 H 7199 = E0 2F FC 0B ED 12 17 16 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA832 =  =  = 2026-12-17 23:28
-130 11095 H 14398 = BA DA 25 B9 87 DA FA 5B = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:2 =  =  =  = 2026-12-17 21:28
-260 11084 V  = AB CD EF 67 32 89 89 44 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Jetour Unit 27 = Lebanon - Division 1: =  = 2026-12-17 16:52
-160 11125 H 7199 = C6 24 CC B6 F5 83 4C C4 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:2 = F419_MAIN =  =  = 2026-12-17 20:30
--8 11475 V  = AB CD F3 6B 18 16 12 40 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = NL2Sat KNVB M = Netherlands - KNVB Beker: =  = 2026-12-17 00:16
-31 11462 V 11243 = AB CD F3 6B 11 17 12 3A = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Eutelsat 3C ( 3.1E ) = HD =  =  =  = 2026-12-17 19:18
-130 12551 H  = D4 BD D0 61 22 76 E0 78 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5K12 CLEAN = Alpine Skiing: =  = 2026-12-17 14:01
-130 12539 H  = 94 B6 85 CF D1 CB FA 96 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 B5G12 MAIN = Alpine Skiing: =  = 2026-12-17 14:02
-160 11189 H  = 86 7C BC BE FF DD 68 44 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = ita390 = FIS Snowboard Alpine World Cup,Men Parallel Giant Slalom from Carezza (Italy) =  = 2026-12-17 15:54
-130 11086 V  = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 bkp = FIS SKI From Engelberg ,Switzerland =  = 2026-12-17 17:51
-420 10958 V  = 16 2D E5 28 6E B3 BD DE = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Turkey - 1. Lig: =  = 2026-12-17 17:03
-30 4010 V 7200 = FE 9B 11 AA 4D 37 4C D0 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGUE =  =  = 2026-12-17 16:45
-1005 4146 H 7200 = A1 43 E4 C8 21 38 CA 23 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 09:52
-1005 4007 H 7200 = AB 21 E1 AD 49 C2 32 3D = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 = Shopee Cup =  =  = 2026-12-17 11:50
-1005 4164 H 7200 = AB 36 34 15 E1 23 CC D0 = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-17 12:08
-420 11120 V 5001 = AB 97 5D 9F 07 C7 2C FA = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Türksat 3A/4A/5B/6A ( 42E ) = HD = ITA 889 A =  =  = 2026-12-17 22:13
-160 11601 H 3500 = A1 26 DF A6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 | hd = ISH-ENC1 =  =  = 2026-12-17 14:40
-390 11461 H 5000 = 20 77 20 B7 77 20 77 0E = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Hellas Sat 3/4 ( 39E ) = 4.2.0 = KUW-003 MAIN =  =  = 2026-12-17 18:53
-400 11133 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  =  = 2026-12-17 19:18
-216 11689 H 7200 = A1 B2 20 73 26 C3 D4 BD = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 21C ( 21.6E ) = 4.2.0 = QAT_039 M_ =  =  = 2026-12-17 19:23
-30 11596 H 3500 = A2 26 DF A7 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC3 =  =  = 2026-12-17 20:31
-160 12526 H 4936 = DB 2A F1 F6 48 05 C9 16 = MTVA Hungary Feeds = Eutelsat 16D ( 16E ) = 4:2:0 = MTVA SNG HUNGARY =  =  = 2026-12-17 19:38
+130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-18 02:23
+20 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  =  = 2026-12-18 00:24
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-18 00:55
+70 11667 V 3670 = FA ED BC A3 FA AD EF 99 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 7C ( 7E ) = 4.2.0 | HD = Egy OB HD4 =  =  = 2026-12-18 00:30
