@@ -1,7 +1,13 @@
-160 12593 H  = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 = #CW: =  = 2026-12-18 19:01
+130 12535 H 7500 = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 PRIV MAIN =  =  = 2026-12-18 18:42
+130 11654 H  = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = DEFAULT = France - Coupe de France: =  = 2026-12-18 19:35
+130 11185 V  = E3 43 EE 14 D8 7F AF 06 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_04 = #CW: =  = 2026-12-18 19:36
+130 11087 V  = AD BA 11 78 12 EF BB BC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F560 SPARE = #CW: =  = 2026-12-18 19:37
+130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-18 16:36
+160 12656 V  = 7F 1D 9E 3A 4A 5D 28 CF = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = SLQ-008 PGM_1 = Europe - EHF Euro Women - 5th-6th places: =  = 2026-12-18 17:36
+130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-18 19:27
+160 12593 H  = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 = CAF Confederation Cup: =  = 2026-12-18 19:01
 420 10969 V 7500 = BD 2B A1 89 70 BC DE 0A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-18 18:46
 420 10978 V 7500 = F1 6E FD 5C F1 BE 9E 4D = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 143 A =  =  = 2026-12-18 18:45
-130 12535 H 7500 = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 PRIV MAIN =  =  = 2026-12-18 18:42
 160 11128 H 9875 = 9D D3 D0 40 44 5D 9B 3C = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4.2.0 = Service-1 CLEAN FEED =  =  = 2026-12-18 13:15
 130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  =  = 2026-12-18 13:15
 160 11140 H 9874 = 2B FE C8 F1 BC B6 22 94 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  =  = 2026-12-18 13:17
@@ -10,8 +16,6 @@
 130 11654 H 9874 = F7 53 61 AB 52 34 77 FD = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157E12 CLEAN =  =  = 2026-12-18 13:42
 160 11151 H 7199 = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 | HD = TVS UE1 HD Sendeweg1 =  =  = 2026-12-18 15:32
 130 11628 H 7199 = 28 5C 4C D0 DC 26 C9 CB = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  =  = 2026-12-18 18:33
-130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-18 16:36
-160 12656 V  = 7F 1D 9E 3A 4A 5D 28 CF = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = SLQ-008 PGM_1 = Europe - EHF Euro Women - 5th-6th places: =  = 2026-12-18 17:36
 160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 4.5MH =  =  = 2026-12-18 16:59
 30 4010 V 7200 = E5 B4 EB 84 FB CD C4 8C = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-18 16:55
 130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-18 02:23
@@ -26,6 +30,8 @@
 130 11211 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE =  =  = 2026-12-18 14:46
 1005 3966 V 7499 = 2D 2D C8 22 10 AB 12 CD = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 15 = San Francisco 49er s vs Los Angeles Chargers (@ SoFi Stadium) = 2026-12-18 04:49
 20 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  =  = 2026-12-18 00:24
+160 10980 H 3600 = 20 25 AE F3 EA 52 02 3E = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 = F7-2 4.5MH =  =  = 2026-12-18 19:04
+160 12629 V 7200 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 = Line Broadcasting Line 1 = #CW: 13 57 AB 15 CD 24 68 59 =  = 2026-12-18 19:06
 750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = ABS 2/2A ( 75E ) = hd | 4.2.0 = SNG MK2 =  =  = 2026-12-18 16:25
 390 11467 H 5000 = 20 00 20 40 00 20 00 20 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Hellas Sat 3/4 ( 39E ) = 4.2.0 = KUW-004m =  =  = 2026-12-18 17:26
 400 11133 V 4400 = 95 41 68 3E 79 82 33 2E = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  =  = 2026-12-18 18:00
