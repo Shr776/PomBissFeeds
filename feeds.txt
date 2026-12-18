@@ -1,3 +1,6 @@
+130 12679 H 7200 = BB CD 54 DC 51 CA AD C8 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-18 14:04
+130 11211 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE =  =  = 2026-12-18 14:46
+1005 4007 H 7119 = 4C BE 69 73 05 CF 88 5C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-18 14:39
 130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-18 02:23
 130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  =  = 2026-12-18 13:12
 1005 4189 V 9875 = AE EE 74 10 1F 55 97 0B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNSSTC-01 main =  =  = 2026-12-18 13:43
@@ -9,6 +12,9 @@
 130 11654 H 9874 = F7 53 61 AB 52 34 77 FD = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157E12 CLEAN =  =  = 2026-12-18 13:42
 1005 3966 V 7499 = 2D 2D C8 22 10 AB 12 CD = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 15 = San Francisco 49er s vs Los Angeles Chargers (@ SoFi Stadium) = 2026-12-18 04:49
 20 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  =  = 2026-12-18 00:24
+420 12578 H 2480 = NO KEY = Turkish Feeds: SNG MEDYA except sports feeds (Türksat 2A3A4A @ 42°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-18 12:45
+420 12578 H 2480 = NO KEY = Turkish Feeds: SNG MEDYA except sports feeds (Türksat 2A3A4A @ 42°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-18 14:36
 30 11128 V 4399 = 95 41 68 3E 79 82 33 2E = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Eutelsat 3B ( 3E ) = 4.2.0 = JMP-02 Bckp =  =  = 2026-12-18 13:43
+260 11137 V 4400 = 33 41 61 D5 19 99 33 E5 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Main =  =  = 2026-12-18 14:02
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-18 00:55
 70 11667 V 3670 = FA ED BC A3 FA AD EF 99 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 7C ( 7E ) = 4.2.0 | HD = Egy OB HD4 =  =  = 2026-12-18 00:30
