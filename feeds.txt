@@ -1,3 +1,11 @@
+420 11048 V 7200 = F5 10 47 4C 40 93 F1 C4 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-18 21:12
+420 11153 V 7200 = F5 09 47 45 36 93 F1 BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-18 21:14
+160 12528 H 7199 = F5 12 47 4E 37 93 F1 BB = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 = F512 OYONNAX main =  =  = 2026-12-18 21:15
+420 11061 V 14400 = F5 76 47 B2 42 23 F1 56 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-18 21:47
+130 11599 H 7119 = 12 34 AA F0 FF 67 89 EF = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch PREM RUGBY - Newcastle =  =  = 2026-12-18 22:42
+420 11039 V 7200 = F6 42 47 7F 41 93 F1 C5 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-18 23:31
+420 11120 V 5001 = 3D 92 0E DD 07 CB FB CD = BOXING all satellites feeds (10E .....) = Türksat 3A/4A/5B/6A ( 42E ) = HD = RAI ITA99 A =  =  = 2026-12-18 23:28
+130 12611 V 7199 = AB BA 18 7D 12 20 26 58 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-285 MAIN =  =  = 2026-12-18 23:05
 20 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  =  = 2026-12-18 00:24
 130 11590 H 7119 = 32 98 A9 73 92 24 80 36 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch WBA v Sheff United =  =  = 2026-12-18 23:01
 130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-18 16:36
@@ -6,11 +14,6 @@
 160 12647 V  = 7F 1D 9E 3A 4A 5D 28 CF = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = SLQ-008 PGM_2 = Europe - EHF Euro Women - Play Offs: =  = 2026-12-18 21:54
 160 12656 V  = 7F 1D 9E 3A 4A 5D 28 CF = Handbal Biss Feed 10°E 16°E 3E  100.5°E = Eutelsat 16D ( 16E ) = 4:2:0 = SLQ-008 PGM_1 = Europe - EHF Euro Women - 5th-6th places: =  = 2026-12-18 22:15
 130 10822 V 9700 = B8 88 B2 F2 73 9B 35 43 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-18 23:00
-420 11048 V 7200 = F5 10 47 4C 40 93 F1 C4 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-18 21:12
-420 11153 V 7200 = F5 09 47 45 36 93 F1 BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-18 21:14
-160 12528 H 7199 = F5 12 47 4E 37 93 F1 BB = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 = F512 OYONNAX main =  =  = 2026-12-18 21:15
-420 11061 V 14400 = F5 76 47 B2 42 23 F1 56 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-18 21:47
-130 11599 H 7119 = 12 34 AA F0 FF 67 89 EF = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch PREM RUGBY - Newcastle =  =  = 2026-12-18 22:42
 130 12535 H 7500 = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 PRIV MAIN =  =  = 2026-12-18 18:42
 130 11654 H  = BD FE 43 FE 2A CC D6 CC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = DEFAULT = France - Coupe de France: =  = 2026-12-18 19:35
 130 11185 V  = E3 43 EE 14 D8 7F AF 06 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = FRBEIN_ENC_04 = nice V toulouse =  = 2026-12-18 19:36
@@ -26,7 +29,7 @@
 160 12593 H  = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 = CAF Confederation Cup: =  = 2026-12-18 19:01
 130 11637 H 7200 = 48 CF 46 5D 30 67 4F E6 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi11_GNVE =  =  = 2026-12-18 20:35
 130 11646 H 7200 = 48 CF 46 5D 30 67 4F E6 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = LK ENC 11 =  =  = 2026-12-18 20:38
-31 10960 H  = 51 3B 68 F4 8C 30 5E 1A = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3C ( 3.1E ) = 4:2:0 = beIN SPORTS = Africa - CAF Champions League: =  = 2026-12-18 21:35
+30 10960 H  = 51 3B 68 F4 8C 30 5E 1A = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORTS = Africa - CAF Champions League: =  = 2026-12-18 21:35
 160 11135 H 7199 = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = hd | 4:2:0 = MRC006A Main =  =  = 2026-12-18 21:59
 160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 4.5MH =  =  = 2026-12-18 16:59
 130 11634 V  = 19 59 3F B1 99 F4 2A B7 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = HotBird 13F/13G ( 13E ) = 4:2:2 = Muenchen - Bremen BU = Germany - Bundesliga: =  = 2026-12-18 20:13
