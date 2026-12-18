@@ -1,3 +1,9 @@
+160 10976 H 3600 = 20 25 AE F3 EA 52 02 3E = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = F6-2 4.5MH =  =  = 2026-12-18 16:59
+30 4010 V 7200 = E5 B4 EB 84 FB CD C4 8C = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-18 16:55
+130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-18 02:23
+1005 4189 V 9875 = AE EE 74 10 1F 55 97 0B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNSSTC-01 main =  =  = 2026-12-18 13:43
+30 11666 H 7200 = FF 35 44 78 B6 06 7C 38 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 3B ( 3E ) = 4:2:0 =  =  =  = 2026-12-18 16:50
+130 10822 V 9700 = D1 21 8E 80 79 FF 45 BD = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-18 16:36
 1005 4007 H 7119 = 4C BE 69 73 05 CF 88 5C = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-18 14:39
 130 11590 H 7119 = B4 6B B2 D1 29 AD 10 E6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = One Fight X Feed =  =  = 2026-12-18 15:49
 130 11599 H 7119 = A3 6B A2 B0 29 BD 10 F6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = 4.2.0 | 4:2:0 = One Friday Fight 183 =  =  = 2026-12-18 15:52
@@ -14,11 +20,11 @@
 130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  =  = 2026-12-18 13:12
 130 12679 H 7200 = BB CD 54 DC 51 CA AD C8 = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-18 14:04
 130 11211 V 9874 = A3 B4 77 CE A9 F0 01 9A = UEFA CHAMPIONS LEAGUE EUROPA LEAGUE SUPER CUP U16 U17 U19 U21 etc 3.1°E 7°E 10°E 16°E 8°W 0.8°W... = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi12_GNVE =  =  = 2026-12-18 14:46
-130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-18 02:23
-1005 4189 V 9875 = AE EE 74 10 1F 55 97 0B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNSSTC-01 main =  =  = 2026-12-18 13:43
 1005 3966 V 7499 = 2D 2D C8 22 10 AB 12 CD = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 15 = San Francisco 49er s vs Los Angeles Chargers (@ SoFi Stadium) = 2026-12-18 04:49
 20 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  =  = 2026-12-18 00:24
+750 11125 H 3750 = 01 23 45 69 67 89 01 F1 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = ABS 2/2A ( 75E ) = hd | 4.2.0 = SNG MK2 =  =  = 2026-12-18 16:25
 1005 4115 H 7200 = 18 12 F1 1B 1A B2 2B F7 = JUDO  KARATE FEEDS = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-18 15:29
+1005 4115 H 7200 = 18 12 F1 1B 1A B2 2B F7 = JUDO  KARATE FEEDS = AsiaSat 5 ( 100.5E ) = 4:2:0 | 4.2.0 = RUS 046 =  =  = 2026-12-18 16:20
 420 12578 H 2480 = NO KEY = Turkish Feeds: SNG MEDYA except sports feeds (Türksat 2A3A4A @ 42°E) = Türksat 3A/4A/5B/6A ( 42E ) =  =  =  =  = 2026-12-18 14:36
 30 11128 V 4399 = 95 41 68 3E 79 82 33 2E = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Eutelsat 3B ( 3E ) = 4.2.0 = JMP-02 Bckp =  =  = 2026-12-18 13:43
 260 11137 V 4400 = 33 41 61 D5 19 99 33 E5 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Main =  =  = 2026-12-18 14:02
