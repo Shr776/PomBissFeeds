@@ -1,5 +1,14 @@
-1005 3966 V 7499 = 2D 2D C8 22 10 AB 12 CD = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 15 = San Francisco 49er s vs Los Angeles Chargers (@ SoFi Stadium) = 2026-12-18 04:49
 130 11058 H 7199 = B7 E0 9A 31 7D 7D 24 1E = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-18 02:23
+130 11200 V 9874 = A3 B4 77 CE A9 F0 01 9A = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE =  =  = 2026-12-18 13:12
+1005 4189 V 9875 = AE EE 74 10 1F 55 97 0B = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = CNSSTC-01 main =  =  = 2026-12-18 13:43
+160 11128 H 9875 = 9D D3 D0 40 44 5D 9B 3C = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4.2.0 = Service-1 CLEAN FEED =  =  = 2026-12-18 13:15
+130 11637 V 7199 = AA D3 BE 3B 90 B0 DF 1F = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A =  =  = 2026-12-18 13:15
+160 11140 H 9874 = 2B FE C8 F1 BC B6 22 94 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  =  = 2026-12-18 13:17
+160 11128 H 9875 = 9D D3 D0 40 44 5D 9B 3C = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4.2.2 | 4:2:0 = Service-1 CLEAN FEED =  =  = 2026-12-18 13:19
+130 11642 H 9874 = E5 5F 45 89 AF 32 AB 8C = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157C12 BACK UP =  =  = 2026-12-18 13:40
+130 11654 H 9874 = F7 53 61 AB 52 34 77 FD = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 157E12 CLEAN =  =  = 2026-12-18 13:42
+1005 3966 V 7499 = 2D 2D C8 22 10 AB 12 CD = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 15 = San Francisco 49er s vs Los Angeles Chargers (@ SoFi Stadium) = 2026-12-18 04:49
 20 12511 H 15000 = 54 A1 CA BF 16 C6 BC 98 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Astra 2E/2F/2G ( 28.2E ) = 4:2:2 = Fleetwood v Everton Main =  =  = 2026-12-18 00:24
+30 11128 V 4399 = 95 41 68 3E 79 82 33 2E = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Eutelsat 3B ( 3E ) = 4.2.0 = JMP-02 Bckp =  =  = 2026-12-18 13:43
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-18 00:55
 70 11667 V 3670 = FA ED BC A3 FA AD EF 99 = Egypt Feeds: ERTU HD2HD4_AAAz_A etc except sports feeds..7E10E30.5E etc = Eutelsat 7C ( 7E ) = 4.2.0 | HD = Egy OB HD4 =  =  = 2026-12-18 00:30
