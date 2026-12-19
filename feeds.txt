@@ -1,3 +1,6 @@
+160 10974 V 9600 = AB BA 26 8B DC AE 12 9C = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 = TVP POL-32  ENC 1 =  =  = 2026-12-19 21:25
+20 12629 H 15000 = BA 53 D1 DE 4C D5 E1 02 = BOXING all satellites feeds (10E .....) = Astra 2E/2F/2G ( 28.2E ) = 4:2:0 =  =  =  = 2026-12-19 21:43
+160 12511 V 7199 = C8 F1 E6 9F B4 D2 93 19 = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 = ENFUSION =  =  = 2026-12-19 22:52
 420 10965 H 7200 = F5 76 47 B2 59 A3 F2 EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-19 14:00
 100 11256 H 7199 = 1E 83 F2 93 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  =  = 2026-12-19 16:24
 130 12689 H 7119 = C3 42 56 5B C2 36 C6 BE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Leicester v Sale =  =  = 2026-12-19 18:36
@@ -13,9 +16,6 @@
 160 11187 H 7199 = AD BA 11 78 12 EF BB BC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 16D ( 16E ) = 4:2:0 = F-510 PL OL main =  =  = 2026-12-19 21:57
 216 11651 H 6666 = DE CF 45 F2 32 BA 98 84 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 21C ( 21.6E ) = 4.2.0 = FRBEIN_ENC_01 =  =  = 2026-12-19 22:24
 130 11079 H 7200 = 7A 51 6E 39 CC 3A 44 4A = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi14_GNVE = Saint-Pierre Milizac vs Paris Saint-Germain =  = 2026-12-19 23:17
-160 10974 V 9600 = AB BA 26 8B DC AE 12 9C = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 = TVP POL-32  ENC 1 =  =  = 2026-12-19 21:25
-20 12629 H 15000 = BA 53 D1 DE 4C D5 E1 02 = BOXING all satellites feeds (10E .....) = Astra 2E/2F/2G ( 28.2E ) = 4:2:0 =  =  =  = 2026-12-19 21:43
-160 12511 V 7199 = C8 F1 E6 9F B4 D2 93 19 = BOXING all satellites feeds (10E .....) = Eutelsat 16D ( 16E ) = 4:2:0 = ENFUSION =  =  = 2026-12-19 22:52
 1005 3840 H 29998 = 38 8D F2 B7 9C 67 E7 EA = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4.2.2 = OVERON 1 =  =  = 2026-12-19 07:10
 1005 3840 H 30001 = 0F EF 02 00 6A A7 F8 09 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 2 = Spain - LALIGA EA SPORTS Matchday 17 = CA Osasuna vs Villarreal CF = 2026-12-19 20:15
 1005 3840 H 30000 = 6D 4C AA 63 EA 84 37 A5 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Barcelona vs Real Sociedad =  = 2026-12-19 22:52
