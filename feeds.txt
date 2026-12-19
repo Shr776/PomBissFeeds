@@ -1,20 +1,28 @@
 160 12656 H  = 19 12 BB E6 ED 20 12 1F = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 =  = Germany - Bundesliga Women: =  = 2026-12-19 13:57
 20 12642 H 7200 = 19 12 FA 25 BE 11 05 D4 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-19 14:58
+19 11560 V  = D4 61 20 55 26 19 12 51 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = BulgariaSat 1 ( 1.9E ) = 4:2:2 = D461 Rostock = Germany - 3. Liga: =  = 2026-12-19 15:29
+160 12643 H  = 19 12 BB E6 ED 20 12 1F = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 =  = Germany - Bundesliga Women: =  = 2026-12-19 15:55
 130 11590 H  = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 = Africa - CAF Confederation Cup: =  = 2026-12-19 14:34
 160 12509 H 7200 = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = TUN 009 BACKUP =  =  = 2026-12-19 14:53
-100 11082 V 10000 = 04 34 F1 29 6F B7 BA E0 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 10B ( 10E ) = HD =  =  =  = 2026-12-19 14:36
-420 10965 H 7200 = F5 76 47 B2 59 A3 F2 EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-19 14:00
+160 12611 H 7200 = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main =  =  = 2026-12-19 15:41
+420 11686 V  = 87 2E 56 0B E3 4C 57 86 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-125-A = Turkey - 1. Lig: =  = 2026-12-19 12:56
+420 11659 V  = 22 92 77 2B 98 13 6E 19 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Turkey - 1. Lig: =  = 2026-12-19 13:07
+420 11677 V  = 2F DC 34 3F 83 94 6A 81 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 143 A = Turkey - 1. Lig: =  = 2026-12-19 15:43
+160 11124 H 7199 = 2D 7A 33 DA 93 7A 30 3D = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Eutelsat 16D ( 16E ) = 4:2:0 = NLEMG HOL310-1 =  =  = 2026-12-19 15:27
+160 11138 H 9874 = C7 4A BD CE D0 23 3B 2E = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Eutelsat 16D ( 16E ) = 4:2:0 = NLEMG HOL310-2 =  =  = 2026-12-19 15:30
+100 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = ITV Birmingham v West Ham =  =  = 2026-12-19 12:58
+30 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORT =  =  = 2026-12-19 13:53
+130 12678 H  = 7E E7 C4 29 62 92 97 8B = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Birmingham v West Ham = England - Championship: =  = 2026-12-19 15:23
 130 11636 V 7200 = 36 62 88 20 3F 76 8F 44 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA315 A = FIS Ski Cross World Cup - 3 Zinnen Dolomites (ITA) =  = 2026-12-19 12:21
 160 12518 H 7199 = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 | HD = TVS UE1 HD Sendeweg1 =  =  = 2026-12-19 13:22
 160 11162 H 9874 = 44 D7 82 9D A8 10 C8 80 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = DIRTY FEED =  =  = 2026-12-19 13:24
 160 11150 H 9874 = C0 FD A8 65 54 FF DA 2D = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = Service-1 CLEAN FEED =  =  = 2026-12-19 13:29
 130 11086 V 9874 = 94 B6 85 CF D1 CB FA 96 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 128E12 DIRTY BACK UP =  =  = 2026-12-19 13:51
 130 11075 V 9874 = D4 BD D0 61 22 76 E0 78 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 128C12 CLEAN =  =  = 2026-12-19 13:57
-100 12691 V 10000 = B4 A1 CA 1F 1D 26 BC FF = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 10B ( 10E ) = 4.2.0 = ITV Birmingham v West Ham =  =  = 2026-12-19 12:58
-30 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORT =  =  = 2026-12-19 13:53
+130 11622 V 9874 = DC 04 42 22 DD 74 C9 1A = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  =  = 2026-12-19 15:19
+100 11082 V 10000 = 04 34 F1 29 6F B7 BA E0 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = HD =  =  =  = 2026-12-19 14:36
+420 10965 H 7200 = F5 76 47 B2 59 A3 F2 EE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-19 14:00
 130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT =  =  = 2026-12-19 13:43
-420 11686 V  = 87 2E 56 0B E3 4C 57 86 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-125-A = Turkey - 1. Lig: =  = 2026-12-19 12:56
-420 11659 V  = 22 92 77 2B 98 13 6E 19 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M14 A = Turkey - 1. Lig: =  = 2026-12-19 13:07
 420 10978 V  = C9 DD 2D D3 C3 7B 18 56 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Turkey - Super Lig: =  = 2026-12-19 12:22
 420 10968 V  = A3 55 ED E5 6D 8F 42 3E = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E333 M = Turkey - Super Lig: =  = 2026-12-19 12:36
 130 12610 V 7200 = 19 12 20 4B 26 AD 26 F9 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 = E-73 =  =  = 2026-12-19 12:31
@@ -23,6 +31,8 @@
 1005 3966 V 7119 = B2 C5 D3 4A E6 F4 A7 81 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = AsiaSat 5 ( 100.5E ) = HD | 1920x1080i | 4:2:0 =  = ONE Fight Night 50 =  = 2026-12-19 05:46
 130 12679 H 7120 = B2 C5 D3 4A E6 F4 A7 81 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = HotBird 13F/13G ( 13E ) = HD | 4.2.0 = One Fight Night 50 = Fight Night 50 =  = 2026-12-19 06:14
 130 11058 H 7199 = 12 3C AA F8 14 22 A3 D9 = Wrestling: WWETNAAEWImpactWoSW... All Brands All Events (KEYS ONLY PLZ NO CHAT Use ENCRYPTION CHAT for CHAT) = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-19 01:19
+260 11154 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 03- Chain A =  =  = 2026-12-19 15:50
+260 11114 H 6199 = 21 1A 1B 56 29 22 C9 13 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = SNG 07 - CHAIN A =  =  = 2026-12-19 15:52
 130 10840 H  = E0 95 26 9B 12 20 19 4B = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = HotBird 13F/13G ( 13E ) = 4:2:0 = Main = Abu Dhabi 2026 World Endurance Championship =  = 2026-12-19 04:16
 420 11498 V 7200 = 93 0B D7 75 98 AB C3 A6 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  =  = 2026-12-19 14:45
 260 11137 V 3500 = 95 41 68 3E 79 82 33 2E = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 | 4:2:2 = JMP-UAE-01 =  =  = 2026-12-19 14:46
