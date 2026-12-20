@@ -72,7 +72,6 @@
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 — San Francisco =  = 2026-12-20 05:18
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-20 02:48
 160 12656 H 7200 = F6 D4 B1 7B A8 E9 23 B4 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 16D ( 16E ) = 4.2.0 | HD = SUI25 HD 1 =  =  = 2026-12-20 00:04
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-20 23:22
 400 11133 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  =  = 2026-12-20 17:07
 1130 11139 V 4400 = 33 93 72 38 24 73 69 00 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Palapa D ( 113E ) = 4.2.0 | 4.2.2 = JMP-BACK UP =  =  = 2026-12-20 18:09
 30 11596 H 3500 = D1 26 DF D6 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC1 =  =  = 2026-12-20 18:20
