@@ -1,3 +1,5 @@
+130 11058 H 7199 = 72 4C 9D 5B B4 35 56 3F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:31
+130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-20 01:41
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 — San Francisco =  = 2026-12-20 05:18
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-20 02:48
