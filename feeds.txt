@@ -1,3 +1,12 @@
+30 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORT =  =  = 2026-12-20 17:26
+130 11212 V 7200 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = LK ENC11 =  =  = 2026-12-20 17:31
+160 12529 H 7199 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = CC01 =  =  = 2026-12-20 17:33
+130 11645 H  = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi20_GNVE = #CW: =  = 2026-12-20 17:37
+160 11163 H  = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = EGY023_Main = Africa - CAF Confederation Cup: =  = 2026-12-20 17:43
+130 11637 H 7199 = FF 35 44 78 B6 06 7C 38 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 =  =  = 2026-12-20 17:59
+130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = hd | 4:2:0 =  =  =  = 2026-12-20 17:58
+130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
+160 12511 V 7198 = 13 57 AB 15 CD 24 68 59 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD = CHL-CZE-PAR-BER =  =  = 2026-12-20 17:54
 130 11675 H 7199 = AB CD 20 98 12 FE DC EC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_INTER =  =  = 2026-12-20 13:05
 100 11259 V 7199 = AB CD 20 98 12 DC BA A8 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-20 13:45
 100 11257 H 7199 = DC BA 20 B6 12 AB CD 8A = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-20 14:10
@@ -30,7 +39,6 @@
 30 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-20 13:52
 130 11591 H 9874 = 4A 3E 12 9A A8 8E 67 9D = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:2 = GVA_Fi01_UCl_Koksijde =  =  = 2026-12-20 13:28
 1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo - Atlético Madrid =  = 2026-12-20 10:27
-130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-20 01:41
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 — San Francisco =  = 2026-12-20 05:18
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-20 02:48
