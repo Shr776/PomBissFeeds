@@ -1,21 +1,22 @@
--8 11498 V  = 15 D2 12 F9 19 CC 19 FE = BELGIAN FOOTBALL @ 7°E 10°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = HOL324 MAIN = Belgium - Jupiler Pro League: =  = 2026-12-20 00:11
-30 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-20 13:52
+260 10969 H  = 91 E8 62 DB 1F 72 4C DD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:2 = TUR-119 Main = Turkey - Super Lig: =  = 2026-12-20 13:25
+130 11185 V  = A8 99 AB EC EE D4 DA 9C = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi16_GNVE_basket = Spain - ACB: =  = 2026-12-20 14:26
 130 11675 H 7199 = AB CD 20 98 12 FE DC EC = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F419_INTER =  =  = 2026-12-20 13:05
 100 11259 V 7199 = AB CD 20 98 12 DC BA A8 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-20 13:45
+100 11257 H 7199 = DC BA 20 B6 12 AB CD 8A = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-20 14:10
+-8 11498 V  = 20 12 F3 25 11 20 26 57 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = NL2Sat HOL311-1 = Netherlands - Eredivisie Women: =  = 2026-12-20 14:08
+-8 11498 V  = 15 D2 12 F9 19 CC 19 FE = BELGIAN FOOTBALL @ 7°E 10°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = HOL324 MAIN = Belgium - Jupiler Pro League: =  = 2026-12-20 00:11
+30 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-20 13:52
 130 12610 V  = AA BB 20 85 26 12 20 58 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-228 Main = Portugal - Liga Portugal 2: =  = 2026-12-20 13:45
 130 11591 H 9874 = 4A 3E 12 9A A8 8E 67 9D = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:2 = GVA_Fi01_UCl_Koksijde =  =  = 2026-12-20 13:28
-260 10969 H  = 91 E8 62 DB 1F 72 4C DD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:2 = TUR-119 Main = Turkey - Super Lig: =  = 2026-12-20 13:25
 420 11460 V  = 42 97 00 D9 00 42 97 D9 = VOLLYBALL FEEDS All Satellites KU Band C band = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Turkey - Sultanlar Ligi Women: =  = 2026-12-20 13:12
-130 11058 H 7199 = 72 4C 9D 5B B4 35 56 3F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Dutch Eredivisie - Teams ?? =  = 2026-12-20 07:31
-130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
-130 11078 V  = DB AC 02 89 21 CD EF DD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE = #CW: =  = 2026-12-20 12:01
-130 11068 V  = AB CD 20 98 12 DC BA A8 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi11_GNVE = #CW: =  = 2026-12-20 12:46
 0 11462 V 6974 = EF 44 AA DD BF 11 1B EB = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) =  = HD = Flavia-9A =  =  = 2026-12-20 11:35
 160 11152 V  = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 | HD = TVS UE1 HD Sendeweg1 = Alpine Skiing: =  = 2026-12-20 12:04
 160 11175 H  = EE 4D B7 F2 BA 58 5B 6D = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 128E12 DIRTY BACK UP = Audi FIS Ski World Cup =  = 2026-12-20 12:07
 160 11187 H  = EB F0 11 EC 5B E5 A6 E6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 = ITA 491 128C12 CLEAN = Audi FIS Ski World Cup =  = 2026-12-20 12:33
 420 10969 V  = B3 AF 1C 7E 13 3E AE FF = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = Turkey - 1. Lig: =  = 2026-12-20 10:39
 1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo - Atlético Madrid =  = 2026-12-20 10:27
+130 11058 H 7199 = 72 4C 9D 5B B4 35 56 3F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Dutch Eredivisie - Teams ?? =  = 2026-12-20 07:31
+130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-20 01:41
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 — San Francisco =  = 2026-12-20 05:18
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-20 02:48
