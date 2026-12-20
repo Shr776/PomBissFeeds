@@ -1,3 +1,5 @@
+420 10969 V  = B3 AF 1C 7E 13 3E AE FF = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = Turkey - 1. Lig: =  = 2026-12-20 10:39
+1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo - Atlético Madrid =  = 2026-12-20 10:27
 130 11058 H 7199 = 72 4C 9D 5B B4 35 56 3F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:31
 130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-20 01:41
@@ -8,4 +10,5 @@
 1005 3975 V 7499 = 1F 6E F6 83 3C 09 46 8B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 = American Football — NFL 2026/27 Matchweek 15 = Chicago Bears vs Buffalo Bills (@ Highmark Stadium) = 2026-12-20 02:06
 -8 11498 V  = 15 D2 12 F9 19 CC 19 FE = BELGIAN FOOTBALL @ 7°E 10°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = HOL324 MAIN = Belgium - Jupiler Pro League: =  = 2026-12-20 00:11
 160 12656 H 7200 = F6 D4 B1 7B A8 E9 23 B4 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 16D ( 16E ) = 4.2.0 | HD = SUI25 HD 1 =  =  = 2026-12-20 00:04
+160 10984 V 9600 = AB BA 26 8B DC AE 12 9C = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Eutelsat 16D ( 16E ) = 4.2.2 = POL-111 =  =  = 2026-12-20 10:34
 420 12661 V 4800 = 92 10 FE A0 ED 40 36 63 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC MAIN =  =  = 2026-12-20 03:11
