@@ -1,20 +1,25 @@
-130 11087 V 7199 = DC 2C E9 F1 24 EE 29 3B = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi15_GNVE =  =  = 2026-12-20 19:03
-130 11195 V 7500 = DE F3 25 F6 AD 67 BC D0 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F512 FLEURY main =  =  = 2026-12-20 19:05
-216 11659 H 6666 = CC DE 23 CD 18 99 EF A0 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 21C ( 21.6E ) = 4.2.0 = FRBEIN_ENC_01 =  =  = 2026-12-20 20:00
 260 10969 H  = 91 E8 62 DB 1F 72 4C DD = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Badr 4/5/6/7 ( 26E ) = 4:2:2 = TUR-119 Main = Turkey - Super Lig: =  = 2026-12-20 13:25
 130 11185 V  = A8 99 AB EC EE D4 DA 9C = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi16_GNVE_basket = Spain - ACB: =  = 2026-12-20 14:26
 420 10978 V 7500 = 97 70 8B 92 CE 5F AE DB = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = E333 M =  =  = 2026-12-20 15:08
 420 11677 V  = 23 33 F0 46 C0 8E EE 3C = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 112 A = Turkey - Super Lig: =  = 2026-12-20 18:45
 130 12544 H 7199 = 20 26 AB F1 CD 20 27 14 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-20 19:57
-130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-20 16:45
-130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-20 19:57
-1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo - Atlético Madrid =  = 2026-12-20 10:27
-1005 3840 H 30001 = EE 69 E9 40 0D 06 97 AA = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 4 = Spain - LALIGA EA SPORTS Matchday 17 = Celta vs Atlético de Madrid = 2026-12-20 18:11
-1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = Deportivo Alavés vs Elche =  = 2026-12-20 19:47
-130 11058 H 7199 = 72 4C 9D 5B B4 35 58 41 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Dutch Eredivisie - PSV VS PEC Zwolle [ 19:00pm UK Time ] =  = 2026-12-20 07:31
-130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
--8 11498 V  = 20 12 F3 25 11 20 26 57 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = NL2Sat HOL311-1 = Netherlands - Eredivisie Women: =  = 2026-12-20 16:05
-130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-12-20 19:23
+420 11659 V 7500 = 39 64 17 B4 55 4E 29 CC = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR1156 Main =  =  = 2026-12-20 20:21
+130 11185 V  = A8 99 AB EC EE D4 DA 9C = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi01_ACB = Spain - ACB: =  = 2026-12-20 21:01
+1005 3966 V 7499 = E3 C0 58 FB 05 62 67 CE = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 15 = Seattle Seahawks vs Philadelphia Eagles (@ Lincoln Financial Field) = 2026-12-20 01:23
+1005 3983 V 7500 = 1F 6E F6 83 3C 09 46 8B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-20 01:38
+1005 3993 V 7500 = A7 D6 8A 07 BA BC 25 9B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-12-20 20:47
+1005 3984 V 7500 = F7 C9 85 45 3B B4 29 18 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-12-20 20:48
+1005 3974 V 7500 = 27 4B 2D 9F 59 57 8F 3F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-20 20:49
+1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-20 20:50
+130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = hd | 4:2:0 =  =  =  = 2026-12-20 17:58
+130 10810 H  = AD 90 CA 07 8A 5F EA D3 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Greece - Super League: =  = 2026-12-20 20:39
+130 12610 V  = CA CA 20 B4 20 CA CA B4 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E 096 MAIN = Portugal - Liga Portugal 2: =  = 2026-12-20 17:19
+130 12525 H 7200 = 20 12 AA DC BB 20 26 01 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4.2.0 = E-73 =  =  = 2026-12-20 20:39
+420 11460 V  = 42 97 00 D9 00 42 97 D9 = VOLLYBALL FEEDS All Satellites KU Band C band = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Turkey - Sultanlar Ligi Women: =  = 2026-12-20 13:12
+130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT =  =  = 2026-12-20 16:06
+420 11459 V  = 42 97 00 D9 00 42 97 D9 = VOLLYBALL FEEDS All Satellites KU Band C band = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Turkey - Sultanlar Ligi Women: =  = 2026-12-20 18:48
+160 12537 H 7200 = B2 60 7E 90 F3 33 A8 CE = VOLLYBALL FEEDS All Satellites KU Band C band = Eutelsat 16D ( 16E ) = 4.2.0 = ITA 452 MAIN F1E9 =  =  = 2026-12-20 20:37
+160 12654 H 9875 = 20 12 CC FE DB 14 93 82 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4.2.0 = FFBL Mainz =  =  = 2026-12-20 20:33
 30 10959 H 7500 = 51 3B 68 F4 8C 30 5E 1A = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 3B ( 3E ) = 4:2:0 = beIN SPORT =  =  = 2026-12-20 17:26
 130 11212 V 7200 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = LK ENC11 =  =  = 2026-12-20 17:31
 160 12529 H 7199 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 16D ( 16E ) = 4:2:0 = CC01 =  =  = 2026-12-20 17:33
@@ -23,17 +28,32 @@
 130 11636 H 7200 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = 4:2:0 = Service1 =  =  = 2026-12-20 18:18
 215 11192 H 7199 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 21B ( 21.5E ) = 4:2:0 =  =  =  = 2026-12-20 18:25
 70 12706 H 6666 = AB CD 20 98 12 20 26 58 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-20 18:49
-420 11460 V  = 42 97 00 D9 00 42 97 D9 = VOLLYBALL FEEDS All Satellites KU Band C band = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Turkey - Sultanlar Ligi Women: =  = 2026-12-20 13:12
-130 11628 H 8459 = 64 27 0D 98 72 8D 9A 99 = VOLLYBALL FEEDS All Satellites KU Band C band = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-040-POLSAT =  =  = 2026-12-20 16:06
-420 11459 V  = 42 97 00 D9 00 42 97 D9 = VOLLYBALL FEEDS All Satellites KU Band C band = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-145-B = Turkey - Sultanlar Ligi Women: =  = 2026-12-20 18:48
+130 11070 V 7200 = E2 2C 15 23 C5 77 66 A2 = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Fi14_GNVE =  =  = 2026-12-20 20:28
+130 11087 V 7199 = DC 2C E9 F1 24 EE 29 3B = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi15_GNVE =  =  = 2026-12-20 19:03
+130 11195 V 7500 = DE F3 25 F6 AD 67 BC D0 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = F512 FLEURY main =  =  = 2026-12-20 19:05
+216 11659 H 6666 = CC DE 23 CD 18 99 EF A0 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 21C ( 21.6E ) = 4.2.0 = FRBEIN_ENC_01 =  =  = 2026-12-20 20:00
+30 10978 H  = DE F3 25 F6 AD 67 BC D0 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 3B ( 3E ) = 4:2:0 =  = France - Coupe de France: =  = 2026-12-20 20:18
+30 10988 H  = DE F3 25 F6 AD 67 BC D0 = FRENCH FOOTBALL @ 3.1°E 7°E 10°E = Eutelsat 3B ( 3E ) = 4:2:0 =  = France - Coupe de France: =  = 2026-12-20 20:19
+-8 11498 V  = 15 D2 12 F9 19 CC 19 FE = BELGIAN FOOTBALL @ 7°E 10°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = HOL324 MAIN = Belgium - Jupiler Pro League: =  = 2026-12-20 00:11
+30 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-20 13:52
+-8 10989 V  = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = DAZN UNI = Belgium - Jupiler Pro League: =  = 2026-12-20 20:08
+-8 10982 V  = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = DAZN MULTI = Belgium - Jupiler Pro League: =  = 2026-12-20 20:10
+130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-20 16:45
+130 10822 V 9700 = E7 9F F4 7A 5D 12 20 8F = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-20 19:57
+130 10822 V 9700 = A8 A1 52 9B 95 6B B3 B3 = Handbal Biss Feed 10°E 16°E 3E  100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 = POL-142 Main =  =  = 2026-12-20 20:02
+1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo - Atlético Madrid =  = 2026-12-20 10:27
+1005 3840 H 30001 = EE 69 E9 40 0D 06 97 AA = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:2 | FHD = OVERON 4 = Spain - LALIGA EA SPORTS Matchday 17 = Celta vs Atlético de Madrid = 2026-12-20 18:11
+1005 3840 H 30000 = DD 85 4F B1 BD A5 34 96 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 2 = Deportivo Alavés vs Elche =  = 2026-12-20 19:47
+130 11058 H 7199 = 72 4C 9D 5B B4 35 58 41 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Dutch Eredivisie - PSV VS PEC Zwolle [ 19:00pm UK Time ] =  = 2026-12-20 07:31
+130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
+-8 11498 V  = 20 12 F3 25 11 20 26 57 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = NL2Sat HOL311-1 = Netherlands - Eredivisie Women: =  = 2026-12-20 16:05
+130 11058 H 7200 = 72 4C 9D 5B B4 35 58 41 = HOLLANDNEDERLANDS FOOTBALL Eredivisie at 7°E 10°E-100.5°E = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = IMG 1 EU =  =  = 2026-12-20 19:23
 390 11460 H 10000 = 20 88 20 C8 88 20 88 30 = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Hellas Sat 3/4 ( 39E ) = 4:2:0 = KUW-001 B =  =  = 2026-12-20 18:12
 20 12702 V 7200 = 20 12 EA 1C FA 24 08 26 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-20 15:55
 160 12655 H  = 20 12 CC FE DB 14 93 82 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL = Germany - Bundesliga Women: =  = 2026-12-20 15:59
 160 12643 H 9875 = 20 12 CC FE DB 14 93 82 = GERMAN FOOTBALL (Bundesliga etc)  (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 16D ( 16E ) = 4:2:0 = FFBL Hamburg SV =  =  = 2026-12-20 18:12
 420 11163 V 7200 = 3E 83 F2 B3 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Türksat 3A/4A/5B/6A ( 42E ) = HD = Top10 =  =  = 2026-12-20 16:55
 130 11654 H  = 7A 03 F1 6E 01 1E E7 06 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = Pitch Prem Rugby Bristol v = England - Premiership Women: =  = 2026-12-20 18:05
-130 10801 H 7200 = 91 7C C1 CE DD 14 63 54 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = hd | 4:2:0 =  =  =  = 2026-12-20 17:58
-130 12610 V  = CA CA 20 B4 20 CA CA B4 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E 096 MAIN = Portugal - Liga Portugal 2: =  = 2026-12-20 17:19
 30 4010 V 7200 = 9A 5D BB B2 7F 5C CA A5 = Cricket Feeds @ 100.5°E 10°E 68°E.... = Eutelsat 3B ( 3E ) = 4:2:0 = ILT20 M LEAGE =  =  = 2026-12-20 16:53
 0 11462 V 6974 = EF 44 AA DD BF 11 1B EB = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) =  = HD = Flavia-9A =  =  = 2026-12-20 11:35
 160 11152 V  = 6A 66 4A 1A 7A 4A 84 48 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Eutelsat 16D ( 16E ) = 4:2:0 | HD = TVS UE1 HD Sendeweg1 = Alpine Skiing: =  = 2026-12-20 12:04
@@ -44,14 +64,10 @@
 420 10969 V  = B3 AF 1C 7E 13 3E AE FF = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = Turkey - 1. Lig: =  = 2026-12-20 10:39
 420 11667 V  = A3 B7 A9 03 B6 33 B0 99 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR122B = Turkey - 1. Lig: =  = 2026-12-20 16:05
 420 11686 V  = 30 3B 54 BF F3 49 2C 68 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TKS.TRT.M17 - A = Turkey - 1. Lig: =  = 2026-12-20 16:08
--8 11498 V  = 15 D2 12 F9 19 CC 19 FE = BELGIAN FOOTBALL @ 7°E 10°E = Thor 5/6/7 ( 0.8W ) = 4:2:2 = HOL324 MAIN = Belgium - Jupiler Pro League: =  = 2026-12-20 00:11
-30 10969 V 16960 = 15 D3 12 FA 20 CC 41 2D = BELGIAN FOOTBALL @ 7°E 10°E = Eutelsat 3B ( 3E ) = HD =  =  =  = 2026-12-20 13:52
 130 11591 H 9874 = 4A 3E 12 9A A8 8E 67 9D = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:2 = GVA_Fi01_UCl_Koksijde =  =  = 2026-12-20 13:28
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-20 01:41
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 — San Francisco =  = 2026-12-20 05:18
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-20 02:48
-1005 3966 V 7499 = E3 C0 58 FB 05 62 67 CE = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 15 = Seattle Seahawks vs Philadelphia Eagles (@ Lincoln Financial Field) = 2026-12-20 01:23
-1005 3983 V 7500 = 1F 6E F6 83 3C 09 46 8B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-20 01:38
 160 12656 H 7200 = F6 D4 B1 7B A8 E9 23 B4 = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 16D ( 16E ) = 4.2.0 | HD = SUI25 HD 1 =  =  = 2026-12-20 00:04
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-20 19:34
 400 11133 V 4400 = 14 63 78 EF 74 73 69 50 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  =  = 2026-12-20 17:07
