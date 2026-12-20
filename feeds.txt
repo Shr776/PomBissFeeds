@@ -1,7 +1,9 @@
-420 10969 V  = B3 AF 1C 7E 13 3E AE FF = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = Turkey - 1. Lig: =  = 2026-12-20 10:39
-1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo - Atlético Madrid =  = 2026-12-20 10:27
 130 11058 H 7199 = 72 4C 9D 5B B4 35 56 3F = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Dutch Eredivisie - Teams ?? =  = 2026-12-20 07:31
 130 11067 H 7199 = 72 4C 9D 5B B4 35 57 40 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-20 07:38
+130 11078 V  = DB AC 02 89 21 CD EF DD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = Fi13_GNVE = #CW: =  = 2026-12-20 12:01
+0 11462 V 6974 = EF 44 AA DD BF 11 1B EB = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) =  = HD = Flavia-9A =  =  = 2026-12-20 11:35
+420 10969 V  = B3 AF 1C 7E 13 3E AE FF = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR 144 B = Turkey - 1. Lig: =  = 2026-12-20 10:39
+1005 3840 H 30000 = 97 43 96 70 6C 68 89 5D = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Celta de Vigo - Atlético Madrid =  = 2026-12-20 10:27
 1005 3933 H 7200 = 19 12 BE E9 DE 20 26 24 = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 4:2:0 =  =  =  = 2026-12-20 01:41
 1005 4147 H 7199 = 20 12 20 52 26 AB CD 9E = BOXING all satellites feeds (10E .....) = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = ENC-2 = Top Rank Boxing / DAZN Boxing Saturday Fight Night Championship 2026 — San Francisco =  = 2026-12-20 05:18
 100 11255 H 7500 = AA 19 12 D5 20 26 AA F0 = SOUTH AMERICAN FOOTBALL: ARGENTINA BRAZIL PARAGUAY CHILE (inc CONMEBOL Copa América) = Eutelsat 10B ( 10E ) = 4.2.0 = AFD =  =  = 2026-12-20 02:48
