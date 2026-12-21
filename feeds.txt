@@ -15,4 +15,5 @@
 1005 3963 H 7500 = 36 6F FD D2 7E 95 D1 E4 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-12-21 01:02
 1005 3944 H 7499 = A5 9C EC 2D 7C C8 D7 1B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 3 = American Football — NFL 2026/27 Matchweek 15 = Denver Broncos vs Las Vegas Raiders (@ Allegiant Stadium ) = 2026-12-21 01:02
 1005 3975 V 7499 = 6C CD CA 03 73 07 A1 1B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 = American Football — NFL 2026/27 Matchweek 15 = Detroit Lions vs Minnesota Vikings (@ U.S. Bank Stadium) = 2026-12-21 05:04
+60 11595 H 5000 = FE ED 21 0C 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = 21,6E =  =  =  =  = 2026-12-21 23:21
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-21 01:01
