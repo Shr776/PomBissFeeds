@@ -1,13 +1,19 @@
+130 11109 H 7200 = 22 22 F4 38 F5 20 26 3B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = BCL NANTERRE = Baskeball Champions League - Nanterre vs Trabzonspor =  = 2026-12-22 19:02
+130 12679 H 7200 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = LAT-002m = BKT EuroCup - =  = 2026-12-22 19:59
+420 11642 V  = 67 15 AC 28 E9 37 96 B6 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 1 MAIN = Turkey - Turkish Cup - Qualification: =  = 2026-12-22 13:56
+420 11625 V 7500 = 45 96 EF CA 41 CC 63 70 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E 363 M =  =  = 2026-12-22 14:39
+420 11654 V  = 13 45 95 ED 22 AC EE BC = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR-119 Main = Turkey - Turkish Cup - Qualification: =  = 2026-12-22 19:52
+130 11061 V  = 74 89 FB F8 41 E1 5B 7D = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 COURCHEVEL DIRTY FE = Alpine Skiing: =  = 2026-12-22 19:44
+130 11073 V  = 74 CA 52 90 1C A7 92 55 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 CLEAN FEED COURCHEV = Alpine Skiing: =  = 2026-12-22 19:46
 260 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Badr 4/5/6/7 ( 26E ) = 4.2.0 = SNG 02 - Chain A =  =  = 2026-12-22 18:55
-130 12687 H 7200 = BA 23 DE BB 81 CD 72 C0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 =  =  =  = 2026-12-22 18:32
 130 11058 H 7200 = F4 4F 8D D0 DF BB 9A 34 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 1 EU =  =  = 2026-12-22 12:01
 130 11067 H 7200 = CE F5 FA BD F2 99 4B D6 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = IMG 2 EU =  =  = 2026-12-22 12:03
 130 12706 H 7198 = 4E 5B 29 D2 6D D1 9A D8 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = EuroCup Basketball =  = 2026-12-22 18:26
 19 11578 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = BulgariaSat 1 ( 1.9E ) = hd | 4.2.0 = SAU-012A =  =  = 2026-12-22 15:10
 215 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4.2.0 = SAU045A =  =  = 2026-12-22 15:10
-420 11642 V  = 67 15 AC 28 E9 37 96 B6 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 1 MAIN = Turkey - Turkish Cup - Qualification: =  = 2026-12-22 13:56
-420 11625 V 7500 = 45 96 EF CA 41 CC 63 70 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = E 363 M =  =  = 2026-12-22 14:39
 1005 3983 V 7500 = F4 AC 1E BE 92 C0 32 84 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-22 00:57
+260 11144 V 4400 = 94 17 33 DE 48 55 79 16 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Badr 4/5/6/7 ( 26E ) =  = JMP-BACK UP =  =  = 2026-12-22 19:15
+260 11155 V 4400 = 95 67 1A 16 49 87 79 49 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Badr 4/5/6/7 ( 26E ) =  = sng 06 A =  =  = 2026-12-22 19:21
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-22 17:59
 360 11671 V 7200 = 33 3A AC 19 D4 43 33 4A = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 36D ( 36E ) = 4.2.0 = Ghos =  =  = 2026-12-22 14:23
 260 11485 V 5000 = 22 2A AC F8 D4 42 22 38 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Badr 4/5/6/7 ( 26E ) =  = SNG2 =  =  = 2026-12-22 17:59
