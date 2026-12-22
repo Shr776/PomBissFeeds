@@ -27,7 +27,6 @@
 130 11073 V  = 74 CA 52 90 1C A7 92 55 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 560 CLEAN FEED COURCHEV = Alpine Skiing: =  = 2026-12-22 19:46
 260 11139 V 4400 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = Badr 4/5/6/7 ( 26E ) = 4.2.0 = SNG 02 - Chain A =  =  = 2026-12-22 18:55
 1005 3983 V 7500 = F4 AC 1E BE 92 C0 32 84 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-22 00:57
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-22 22:32
 160 12627 V 7200 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) =  = Live Broadcasting Line 1 =  =  = 2026-12-22 21:44
 260 11144 V 4400 = 94 17 33 DE 48 55 79 16 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Badr 4/5/6/7 ( 26E ) =  = JMP-BACK UP =  =  = 2026-12-22 19:15
 260 11155 V 4400 = 95 67 1A 16 49 87 79 49 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Badr 4/5/6/7 ( 26E ) =  = sng 06 A =  =  = 2026-12-22 19:21
