@@ -1,4 +1,8 @@
+215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-045A =  =  = 2026-12-23 15:00
+160 12549 V 4799 = 15 58 35 A2 71 42 63 16 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-12-23 14:25
+160 12555 V 4798 = 15 58 35 A2 71 42 63 16 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:2 | HD =  =  =  = 2026-12-23 14:41
 420 11645 V  = 49 26 AA 19 EC 54 65 A5 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = ATV SNG 1 MAIN = Turkey - Turkish Cup - Qualification: =  = 2026-12-23 13:54
 30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Tennis (ATPWTAFrance:Roland GarrosItaly:MastersEngland:WimbledonAustralian  US Open......) @ 3°E7°E10°E100.5°E = Eutelsat 3B ( 3E ) = 4.2.0 = BHR-015 Backup =  =  = 2026-12-23 13:38
+400 11144 V 4400 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = JMP-BACK UP =  =  = 2026-12-23 14:54
 160 10971 V 4799 = AB BA 26 8B DC AE 12 9C = Miltary events Parade Games Veterans Day.... (BISS ENC.) = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = Military Feed =  = 2026-12-23 11:14
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-23 00:56
