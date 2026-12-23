@@ -1,3 +1,5 @@
+130 12582 V  = AB 23 12 E0 20 26 BA 00 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-95 Main = Portugal - Liga Portugal 2: =  = 2026-12-23 20:38
+160 12554 H 7199 = BC 20 26 02 12 23 CB 00 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-23 23:16
 130 10818 H  = 56 12 EE 56 AA 20 26 F0 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = E-225 Main = Europe - Champions League: =  = 2026-12-23 19:45
 160 11190 H 7199 = 0B 64 EE 5D 54 D7 C1 EC = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = Cubic073-A =  =  = 2026-12-23 19:54
 130 12706 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = TUR122A =  =  = 2026-12-23 19:58
@@ -10,7 +12,6 @@
 130 10819 V  = 51 DA 20 4B 26 13 12 4B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = CZE-012-BCL_Pardubice-Reggi = Europe - Champions League: =  = 2026-12-23 21:33
 160 12547 H 7200 = AB 11 DC 98 57 EF 19 5F = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = E-229 Main =  =  = 2026-12-23 21:43
 130 10830 V 7200 = B6 7C 31 63 9C FE A8 42 = GreeceCyprusNorth Macedonia: Football Feeds 10°E 7°E 15°W 0.8°W... etc = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Olympiakos Piraeus vs AEK Athens =  = 2026-12-23 21:09
-130 12582 V  = AB 23 12 E0 20 26 BA 00 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-95 Main = Portugal - Liga Portugal 2: =  = 2026-12-23 20:38
 130 11187 V 9874 = 81 13 86 1A 12 04 7D 93 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134a12 DIRTY MAIN =  =  = 2026-12-23 20:06
 130 11199 V 9874 = BD DA C0 57 A4 3B 59 38 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ITA 491 134c12 CLEAN =  =  = 2026-12-23 20:08
 420 11542 V 7500 = 60 32 EB 7D AE 41 68 57 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 =  =  =  = 2026-12-23 20:00
