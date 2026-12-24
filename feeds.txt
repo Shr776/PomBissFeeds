@@ -1,5 +1,9 @@
 420 11654 V  = 61 23 78 FC 95 AC EE 2F = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 = TUR156 Main = Turkey - Turkish Cup - Qualification: =  = 2026-12-24 17:17
+420 11665 V  = AE C5 AE 21 B2 DD 56 E5 = Turkish Football Feeds (46E 42E 7E 4.8E 39E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:2 =  = Turkey - Turkish Cup - Qualification: =  = 2026-12-24 18:11
 400 11144 V 4400 = 94 17 33 DE 48 55 79 16 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Express AM7 ( 40E ) = 4.2.0 = Main =  =  = 2026-12-24 14:57
 0 11139 V 4399 = 87 46 33 00 55 87 79 55 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) =  = 4.2.0 = JMP-BACK UP =  =  = 2026-12-24 17:59
+30 11595 H 3500 = A1 18 DF 98 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = ISH-ENC3 =  =  = 2026-12-24 18:03
+160 11601 H 3500 = A2 18 DF 99 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 16D ( 16E ) = 4.2.0 = sng-1 =  =  = 2026-12-24 18:52
+216 11588 H 5000 = FE ED 24 FC 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) =  =  =  =  = 2026-12-24 18:13
 260 12630 V 3600 = FE ED AD 98 DC 0A 03 E9 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = HD = OB-HD3 =  =  = 2026-12-24 16:42
 260 11131 V 8800 = 95 67 1A 16 49 87 79 49 = Camel Race Feeds = Badr 4/5/6/7 ( 26E ) =  =  =  =  = 2026-12-24 13:31
