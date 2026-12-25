@@ -1,2 +1,3 @@
+1005 3966 V 7499 = D1 E3 CC 80 15 8F AC 50 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 16 = Houston Texans vs Philadelphia Eagles (@ Lincoln Financial Field) = 2026-12-25 04:46
 360 11684 V 14400 = DD 33 3D 4D 3D 3D 3D B7 = BOXING all satellites feeds (10E .....) = Eutelsat 36D ( 36E ) = sd | 4:2:0 = F1 Betting Feed BU =  =  = 2026-12-25 01:42
 160 11125 H 4936 = 65 B5 6C 86 66 C7 40 6D = MTVA Hungary Feeds = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-25 01:11
