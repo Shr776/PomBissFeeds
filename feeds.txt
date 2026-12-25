@@ -1,3 +1,4 @@
+130 10810 H 7199 = EF 56 F3 38 2F 20 27 76 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Adhoc Enc 2.1 =  =  = 2026-12-25 21:28
 390 12633 V 7198 = 12 34 AB F1 CD 56 78 9B = VOLLYBALL FEEDS All Satellites KU Band C band = Hellas Sat 3/4 ( 39E ) = 4:2:0 =  =  =  = 2026-12-25 20:25
 420 11687 V 7500 = 8E 57 97 7C CF B8 6C F3 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-25 15:44
 420 12577 H 2500 = 00 53 55 A8 61 61 61 23 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.0 = TUR154A =  =  = 2026-12-25 19:13
