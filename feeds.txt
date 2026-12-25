@@ -1,3 +1,4 @@
+420 11687 V 7500 = 8E 57 97 7C CF B8 6C F3 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-25 15:44
 1005 3966 V 7499 = D1 E3 CC 80 15 8F AC 50 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 16 = Houston Texans vs Philadelphia Eagles (@ Lincoln Financial Field) = 2026-12-25 04:46
 360 11684 V 14400 = DD 33 3D 4D 3D 3D 3D B7 = BOXING all satellites feeds (10E .....) = Eutelsat 36D ( 36E ) = sd | 4:2:0 = F1 Betting Feed BU =  =  = 2026-12-25 01:42
 30 11596 H 3500 = B1 18 DF A8 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = sng_1 =  =  = 2026-12-25 14:14
