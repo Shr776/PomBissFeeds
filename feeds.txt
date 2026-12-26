@@ -17,6 +17,7 @@
 130 11062 H 9875 = 4E 6B 12 CB 78 22 2D C7 = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Cycling =  = 2026-12-26 14:23
 130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = Spengler Cup Davos =  = 2026-12-26 13:39
 160 12638 V 7198 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-26 20:52
+130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = Spengler Cup Davos =  = 2026-12-26 22:24
 420 12661 V 4800 = 92 10 FE A0 ED 40 36 63 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = Türksat 3A/4A/5B/6A ( 42E ) = HD = STAR AC BACKUP =  =  = 2026-12-26 20:13
 70 12708 H 4166 = AD 20 26 F3 BC 26 12 F4 = Football Algeria  Ligue1  Ligue2 Mobilis  @Alcomsat 24.8W ( No Chat Only Key) = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-26 19:43
 30 11595 H 3500 = C1 18 DF B8 BC CD FA 83 = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = SNG1_IQB =  =  = 2026-12-26 17:39
