@@ -1,7 +1,11 @@
+1005 3966 V 7119 = A3 99 00 3C DE 21 A2 A1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4.2.0 | SD =  =  =  = 2026-12-26 15:31
+130 11590 H 7119 = A3 99 00 3C DE 21 A2 A1 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = hd | 4:2:0 = Pitch EFL Sheff v Middles =  =  = 2026-12-26 15:32
+130 11062 H 9875 = 4E 6B 12 CB 78 22 2D C7 = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Cycling =  = 2026-12-26 14:23
 420 11687 V 7500 = 41 31 A6 18 97 EE 65 EA = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = E333 M =  =  = 2026-12-26 14:21
 420 11669 V 7500 = 2B 77 51 F3 5E AE ED F9 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR-119 Main =  =  = 2026-12-26 14:24
-130 11062 H 9875 = 4E 6B 12 CB 78 22 2D C7 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  =  =  = 2026-12-26 14:23
+420 11678 V 7500 = 26 CD D5 C8 B4 46 C4 BE = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-26 15:12
 1005 3975 V 7499 = 52 14 AA 10 CE 32 DD DD = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 2 = American Football — NFL 2026/27 Matchweek 16 = Los Angeles Rams vs Seattle Seahawks (@ Lumen Field) = 2026-12-26 04:37
+260 11145 V 8800 = 79 14 22 AF 27 18 79 B8 = Camel Race Feeds = Badr 4/5/6/7 ( 26E ) =  =  =  =  = 2026-12-26 15:09
 130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = Spengler Cup Davos =  = 2026-12-26 13:39
 50 11463 V 7200 = B8 00 45 FD 5E 1B D1 4A = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = 5E = 4:2:0 = unnamed =  =  = 2026-12-26 11:15
 260 11156 V 4400 = 87 46 33 00 55 87 79 55 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) =  =  =  =  = 2026-12-26 13:33
