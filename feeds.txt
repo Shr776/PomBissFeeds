@@ -1,7 +1,11 @@
 0 11041 V 9600 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:2 = AREZZO_VICENZA_CAM1 =  =  = 2026-12-27 15:51
+100 11083 V 10000 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = AREZZO_VICENZA_MAIN =  =  = 2026-12-27 16:31
+0 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:0 = ITA 560 Arezzo bkp =  =  = 2026-12-27 16:40
+160 12630 V 7199 = F5 76 48 B3 39 93 F2 BE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = France Top 14 - Round 13 Rugby Union = Section Paloise Clermont Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 15:38
+100 11246 H 7199 = 1E 83 F2 93 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  =  = 2026-12-27 16:37
+100 3885 V  = EB 54 4F 8E D0 B1 DA 5B = AFRICAN FOOTBALL (inc. CAF Africa Cup of Nations  Other CAF) 10°E 7°E etc..etc.. = Eutelsat 10B ( 10E ) = 4:2:0 =  =  =  = 2026-12-27 16:28
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN =  =  = 2026-12-27 15:39
 160 11190 H 7199 = 6B 74 D2 B1 F5 10 6A 6F = ASIA FOOTBALL (eg AFC Qualifiers and Competitions) = Eutelsat 16D ( 16E ) = 4:2:0 = TUR-041 MAIN = Al Nassr vs Al Wasl =  = 2026-12-27 15:43
-160 12630 V 7199 = F5 76 48 B3 39 93 F2 BE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = France Top 14 - Round 13 Rugby Union = Section Paloise Clermont Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 15:38
 130 11063 V 9874 = AA F5 8D 2C 28 A9 36 07 = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = HotBird 13F/13G ( 13E ) = 4:2:0 = 2Sat HOL89 Bu =  =  = 2026-12-27 13:53
 20 12510 H 4285 = 65 63 BF 87 25 7C 89 2A = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Astra 2E/2F/2G ( 28.2E ) = HD | 4:2:0 =  =  =  = 2026-12-27 14:36
 160 12555 H 7199 = AA BB 20 85 26 12 27 5F = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = Portugal Liga Portugal 2 - Round 16 = Chaves Torreense Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 14:18
@@ -9,7 +13,8 @@
 130 11609 V 7198 = C5 95 7E D8 62 67 E6 AF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 | HD =  = Spain ACB - Round 14 = Baskonia Breogan = 2026-12-27 14:09
 130 11609 V 7200 = C5 95 7E D8 62 67 E6 AF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4.2.0 = Fi01_ACB =  =  = 2026-12-27 14:09
 160 12546 H 7200 = 20 26 FC 42 30 12 27 69 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4.2.0 = LIGA FUTURES MAIN =  =  = 2026-12-27 14:00
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-27 15:43
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-27 16:37
+215 11580 H 5000 = FE ED 27 12 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21B ( 21.5E ) = 4.2.0 = MRC-002-BU =  =  = 2026-12-27 16:13
 420 11120 V 5001 = 89 2B 89 3D 07 CD 51 25 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-27 11:46
 19 11209 H 9876 = 26 BA 27 07 12 DE 20 10 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = BulgariaSat 1 ( 1.9E ) = 4:2:0 = D415 =  =  = 2026-12-27 11:50
 160 10985 V 9601 = AB BA 26 8B DC AE 12 9C = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Eutelsat 16D ( 16E ) = 4.2.0 = POL-056 ENC 2 = Broadcast of Holy Mass from the Church of St. Stanislaus, Bishop and Martyr, in Mława Poland =  = 2026-12-27 15:02
