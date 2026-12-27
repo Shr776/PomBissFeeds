@@ -1,4 +1,6 @@
 420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-27 18:30
+20 12520 H 9599 = A9 3C AC 91 9A AA BB FF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-27 19:53
+255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = 25.5E = 4.2.0 = SNG 01 - Chain B =  =  = 2026-12-27 19:20
 160 12630 V 7199 = F5 76 48 B3 39 93 F2 BE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = France Top 14 - Round 13 Rugby Union = Section Paloise Clermont Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 15:38
 100 11246 H 7199 = 1E 83 F2 93 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  =  = 2026-12-27 16:37
 130 11590 H 7119 = 11 33 CC 10 22 00 11 33 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Exeter v Saracens =  =  = 2026-12-27 18:11
@@ -15,12 +17,13 @@
 20 12510 H 4285 = 65 63 BF 87 25 7C 89 2A = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Astra 2E/2F/2G ( 28.2E ) = HD | 4:2:0 =  =  =  = 2026-12-27 14:36
 750 11498 V 7500 = 16 D2 12 FA 27 CC 21 14 = BELGIAN FOOTBALL @ 7°E 10°E = ABS 2/2A ( 75E ) = HD =  =  =  = 2026-12-27 14:17
 160 12546 H 7200 = 20 26 FC 42 30 12 27 69 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4.2.0 = LIGA FUTURES MAIN =  =  = 2026-12-27 14:00
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-27 19:58
+260 11091 V 7501 = FE ED AD 98 DC 0A 01 E7 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  =  = 2026-12-27 19:18
 30 11184 H 4999 = BB B4 44 B3 EE E0 00 CE = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Eutelsat 3B ( 3E ) = 4.2.0 = Main =  =  = 2026-12-27 18:36
 160 10964 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 1 = Commemorations of the 108th anniversary of the outbreak of the Greater Poland Uprising =  = 2026-12-27 18:24
 160 10976 V 4800 = AB BA 26 8B DC AE 12 9C = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = Eutelsat 16D ( 16E ) = 4.2.0 = POL-78 ENC 2 = Commemorations of the 108th anniversary of the outbreak of the Greater Poland Uprising =  = 2026-12-27 18:26
 130 11083 H 9700 = E0 5F F4 33 6D 12 26 A5 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 = unknow = Spengler Cup Davos =  = 2026-12-27 17:12
 130 11082 H 9700 = D1 22 7E 71 05 FF 46 4A = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-27 18:18
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-27 18:10
 215 11580 H 5000 = FE ED 27 12 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21B ( 21.5E ) = 4.2.0 = MRC-002-BU =  =  = 2026-12-27 16:13
 420 11120 V 5001 = 89 2B 89 3D 07 CD 51 25 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Türksat 3A/4A/5B/6A ( 42E ) = HD =  =  =  = 2026-12-27 11:46
 19 11209 H 9876 = 26 BA 27 07 12 DE 20 10 = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = BulgariaSat 1 ( 1.9E ) = 4:2:0 = D415 =  =  = 2026-12-27 11:50
