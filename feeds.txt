@@ -1,13 +1,19 @@
-420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-27 18:30
-20 12520 H 9599 = A9 3C AC 91 9A AA BB FF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-27 19:53
-255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = 25.5E = 4.2.0 = SNG 01 - Chain B =  =  = 2026-12-27 19:20
+1005 3993 V 7500 = 3D 9F 27 03 F5 0B 4C 4C = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-12-27 20:54
+1005 3984 V 7500 = B4 E7 B9 54 32 B2 7B 5F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-12-27 20:55
+1005 3975 V 7500 = BD D8 61 F6 F2 11 88 8B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-27 20:56
+1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-27 20:59
 160 12630 V 7199 = F5 76 48 B3 39 93 F2 BE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = France Top 14 - Round 13 Rugby Union = Section Paloise Clermont Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 15:38
 100 11246 H 7199 = 1E 83 F2 93 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  =  = 2026-12-27 16:37
 130 11590 H 7119 = 11 33 CC 10 22 00 11 33 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Exeter v Saracens =  =  = 2026-12-27 18:11
-130 11190 V 9875 = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = Sui-067 Oberstdorf Bkp = Ski Jumping: Four Hills Tournament in Oberstdorf =  = 2026-12-27 18:09
+130 11607 H 7119 = 4D E3 90 C0 FF 7A 7A F3 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Bath v Leicester =  =  = 2026-12-27 20:55
 160 12555 H 7199 = AA BB 20 85 26 12 27 5F = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = Portugal Liga Portugal 2 - Round 16 = Chaves Torreense Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 14:18
 130 12611 V 7199 = 20 12 AA DC BB 20 26 01 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  =  = 2026-12-27 17:09
 130 12611 V 7199 = CA CA 20 B4 20 CA CA B4 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  =  = 2026-12-27 17:38
+160 12557 H 7199 = AA AA 27 7B 12 BB BB 88 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-27 20:50
+420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-27 18:30
+20 12520 H 9599 = A9 3C AC 91 9A AA BB FF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-27 19:53
+255 11115 H 4399 = 61 11 88 FA 79 82 29 24 = Motorsport (All CarMotorbike Racing inc Formula E F1 NASCAR RALLY Motorcross Speedway etc) @ All Satellites = 25.5E = 4.2.0 = SNG 01 - Chain B =  =  = 2026-12-27 19:20
+130 11190 V 9875 = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = Sui-067 Oberstdorf Bkp = Ski Jumping: Four Hills Tournament in Oberstdorf =  = 2026-12-27 18:09
 0 11041 V 9600 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:2 = AREZZO_VICENZA_CAM1 =  =  = 2026-12-27 15:51
 100 11083 V 10000 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) = Eutelsat 10B ( 10E ) = 4:2:2 = AREZZO_VICENZA_MAIN =  =  = 2026-12-27 16:31
 0 12692 V 7200 = 4A 7F 34 FD 08 B1 1B D4 = ITALY FOOTBALL (If 4:2:2 or 4:2:0 please include this info in your post) =  = 4:2:0 = ITA 560 Arezzo bkp =  =  = 2026-12-27 16:40
@@ -17,8 +23,8 @@
 20 12510 H 4285 = 65 63 BF 87 25 7C 89 2A = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Astra 2E/2F/2G ( 28.2E ) = HD | 4:2:0 =  =  =  = 2026-12-27 14:36
 750 11498 V 7500 = 16 D2 12 FA 27 CC 21 14 = BELGIAN FOOTBALL @ 7°E 10°E = ABS 2/2A ( 75E ) = HD =  =  =  = 2026-12-27 14:17
 160 12546 H 7200 = 20 26 FC 42 30 12 27 69 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4.2.0 = LIGA FUTURES MAIN =  =  = 2026-12-27 14:00
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-27 20:51
 19 11496 V 6000 = 34 43 00 77 00 34 43 77 = Concert feed = BulgariaSat 1 ( 1.9E ) = 4:2:0 = TR34-197 =  =  = 2026-12-27 20:33
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-27 20:08
 215 11580 H 5000 = FE ED 27 12 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21B ( 21.5E ) = 4.2.0 = MRC-002-BU =  =  = 2026-12-27 16:13
 216 11588 H 5000 = FE ED 27 12 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 = MRC0003 Bu =  =  = 2026-12-27 20:06
 260 11091 V 7501 = FE ED AD 98 DC 0A 01 E7 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  =  = 2026-12-27 19:18
