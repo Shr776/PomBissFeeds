@@ -1,18 +1,17 @@
+160 12647 V 7200 = F4 94 48 D0 46 93 F1 CA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-27 22:52
+1005 3993 V 7500 = 3D 9F 27 03 F5 0B 4C 4C = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-12-27 20:54
+1005 3984 V 7500 = B4 E7 B9 54 32 B2 7B 5F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-12-27 20:55
+1005 3975 V 7500 = BD D8 61 F6 F2 11 88 8B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-27 20:56
+1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-27 20:59
+750 11574 V 7500 = CE BD 4F DA 23 A8 36 01 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = ABS 2/2A ( 75E ) = 4:2:0 =  =  =  = 2026-12-27 21:48
+192 11817 V 31428 = 27 37 B5 13 FA 78 29 9B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) =  = Astra 1 Service 5 =  =  = 2026-12-27 22:07
+192 11817 V 31428 = 7B AB 9D C3 3F 9E 28 05 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Astra 1N/1P ( 19.2E ) =  = Astra 1 Service 3 =  =  = 2026-12-27 22:08
 420 11678 V 7500 = 94 9F ED 20 9F ED 19 A5 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4.2.2 = TUR 112 A =  =  = 2026-12-27 18:30
 20 12520 H 9599 = A9 3C AC 91 9A AA BB FF = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Astra 2E/2F/2G ( 28.2E ) = HD =  =  =  = 2026-12-27 19:53
 70 11168 H 4937 = 20 10 20 50 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 7C ( 7E ) = 4.2.0 = YSM-016 MAIN =  =  = 2026-12-27 21:27
 70 11168 H 4937 = 20 10 20 50 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 7C ( 7E ) = 4.2.0 = YSM-016 MAIN =  =  = 2026-12-27 21:34
 70 11163 H 4937 = 20 10 20 50 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 7C ( 7E ) = 4.2.0 = YSM-016 MAIN =  =  = 2026-12-27 21:47
 70 11168 H 4937 = 20 10 20 50 25 20 26 6B = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 7C ( 7E ) = 4.2.0 = YSM-021 =  =  = 2026-12-27 21:49
-1005 3993 V 7500 = 3D 9F 27 03 F5 0B 4C 4C = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = NFL INT PAL SVC 6 =  =  = 2026-12-27 20:54
-1005 3984 V 7500 = B4 E7 B9 54 32 B2 7B 5F = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 4 =  =  = 2026-12-27 20:55
-1005 3975 V 7500 = BD D8 61 F6 F2 11 88 8B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-27 20:56
-1005 3966 V 7500 = 5D 56 BB 6E F7 59 FB 4B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 1 =  =  = 2026-12-27 20:59
-750 11574 V 7500 = CE BD 4F DA 23 A8 36 01 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = ABS 2/2A ( 75E ) = 4:2:0 =  =  =  = 2026-12-27 21:48
-160 12630 V 7199 = F5 76 48 B3 39 93 F2 BE = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = France Top 14 - Round 13 Rugby Union = Section Paloise Clermont Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 15:38
-100 11246 H 7199 = 1E 83 F2 93 CA 53 9D BA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = Eutelsat 10B ( 10E ) = 4:2:0 = URC =  =  = 2026-12-27 16:37
-130 11590 H 7119 = 11 33 CC 10 22 00 11 33 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Exeter v Saracens =  =  = 2026-12-27 18:11
-130 11607 H 7119 = 4D E3 90 C0 FF 7A 7A F3 = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 = PREM RUGBY - Bath v Leicester =  =  = 2026-12-27 20:55
 160 12555 H 7199 = AA BB 20 85 26 12 27 5F = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  = Portugal Liga Portugal 2 - Round 16 = Chaves Torreense Eutelsat 16A @ 16.0E ( KU-BAND ) = 2026-12-27 14:18
 130 12611 V 7199 = 20 12 AA DC BB 20 26 01 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  =  = 2026-12-27 17:09
 130 12611 V 7199 = CA CA 20 B4 20 CA CA B4 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = HotBird 13F/13G ( 13E ) = 4:2:0 = E-73 =  =  = 2026-12-27 17:38
