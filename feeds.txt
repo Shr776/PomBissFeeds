@@ -1,3 +1,4 @@
-70 10762 H 30000 = 77 32 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 7C ( 7E ) = HD | 4.2.0 = UFC Clean = OLD CW: 77 32 25 CF 23 CA C2 AF =  = 2026-12-28 02:12
 1005 3964 H 7500 = 27 37 B5 13 FA 78 29 9B = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 5 =  =  = 2026-12-28 00:14
 1005 3946 H 7500 = 7B AB 9D C3 3F 9E 28 05 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 3 =  =  = 2026-12-28 00:15
+1005 3974 V 7500 = 46 E5 80 AB 0E 73 A7 28 = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 4:2:0 = Astra 1 Service 2 =  =  = 2026-12-28 07:01
+70 10762 H 30000 = 77 32 25 CF 23 CA C2 AF = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 7C ( 7E ) = HD | 4.2.0 = UFC Clean = OLD CW: 77 32 25 CF 23 CA C2 AF =  = 2026-12-28 02:12
