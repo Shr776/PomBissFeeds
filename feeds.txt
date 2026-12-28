@@ -13,6 +13,10 @@
 80 10988 H 7200 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = 8E =  = SAU-45A =  =  = 2026-12-28 18:17
 160 12546 H 7200 = 20 26 FC 42 30 12
 28 6A = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = Eutelsat 16D ( 16E ) = 4.2.0 = OVERON 60 =  =  = 2026-12-28 12:33
+260 12626 V 3600 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 | HD = Egy OB HD4 =  =  = 2026-12-28 17:43
+260 12630 V 3600 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = unnamed =  =  = 2026-12-28 17:43
+260 11091 V 3600 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Unnamed =  =  = 2026-12-28 19:38
+260 12629 V 7500 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4.2.0 =  =  =  = 2026-12-28 22:53
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-28 21:41
 0 11469 V 6800 = 44 53 00 97 00 44 53 97 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All =  = 4:2:2 = M 21-A =  =  = 2026-12-28 21:15
 160 11166 H 4938 = 65 B5 6C 86 66 C7 40 6D = FUTSAL Mini-football FEEDS (all competions FIFA UEFA National...) = Eutelsat 16D ( 16E ) = HD =  =  =  = 2026-12-28 20:41
@@ -21,8 +25,5 @@
 160 12629 V 7198 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-28 19:22
 160 11161 H 4937 = 65 B5 6C 86 66 C7 40 6D = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4.2.0 = HUN-013 Line 1 =  =  = 2026-12-28 19:23
 160 12638 V 7200 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = HD = CHL-CZE-PAR-BER =  =  = 2026-12-28 20:27
-260 12626 V 3600 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 | HD = Egy OB HD4 =  =  = 2026-12-28 17:43
-260 12630 V 3600 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = unnamed =  =  = 2026-12-28 17:43
-260 11091 V 3600 = FE ED AD 98 DC 0A 02 E8 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Unnamed =  =  = 2026-12-28 19:38
 216 11578 H 4999 = FE ED 28 13 12 20 26 58 = Moroccan Football (Botola Pro) 21.5E16E10E 7E  3.1E... = Eutelsat 21C ( 21.6E ) = 4:2:0 =  =  =  = 2026-12-28 18:52
 420 11498 V 7200 = 93 0B D7 75 98 AB C3 A6 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Türksat 3A/4A/5B/6A ( 42E ) = HD = Unnamed =  =  = 2026-12-28 16:51
