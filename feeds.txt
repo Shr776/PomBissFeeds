@@ -1,10 +1,14 @@
-100 11306 V 7199 = BC 20 26 02 12 29 CB 06 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-29 20:59
-130 11590 H 7120 = 88 22 CE 78 33 42 19 8E = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = hd | 4:2:0 =  =  =  = 2026-12-29 20:55
 130 12707 H 7199 = 4E 5B 29 D2 6D D1 9A D8 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = TKS.TRT.M17 - A =  =  = 2026-12-29 19:31
 130 12583 V 7199 = 29 12 AC E7 CB 20 26 11 = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = F489 MAIN =  =  = 2026-12-29 20:07
 130 11058 H 7199 = 84 42 D5 9B 18 54 AE 1A = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = Hapoel-MaccabiBUL006 Back =  =  = 2026-12-29 20:17
 130 11061 V 7199 = 13 11 AA CE CC 20 23 0F = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = HotBird 13F/13G ( 13E ) = 4:2:0 = E115 G65 Via 1 =  =  = 2026-12-29 20:46
 160 12508 H 4936 = 6D 60 0B D8 40 02 78 BA = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) = 4:2:0 = MNE-001 main =  =  = 2026-12-29 20:53
+160 12656 V 7200 = E1 2A BB C6 64 78 C1 9D = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-29 21:33
+160 12656 V 7200 = E1 2A BB C6 64 78 C1 9D = Basketball (CBAWCBALNBTBLEuroleagueNBA...) Feeds (7°E10°E16°E62°E100.5°E  110.5°E) = Eutelsat 16D ( 16E ) =  =  =  =  = 2026-12-29 21:38
+130 11590 H 7120 = 88 22 CE 78 33 42 19 8E = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = hd | 4:2:0 =  =  =  = 2026-12-29 20:55
+1005 3966 V 7119 = F2 45 BC F3 23 74 AA 41 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2026-12-29 21:38
+160 11100 H 7199 = 20 26 AB F1 AB 29 12 E6 = UFC  FFC  MMA Feeds 10°E 7°E  100.5°E = Eutelsat 16D ( 16E ) = sd | 4:2:0 = D366_RTL_DIGI_Path1 =  =  = 2026-12-29 21:28
+100 11306 V 7199 = BC 20 26 02 12 29 CB 06 = PORTUGESE FOOTBALL @ 10°E 16°E Please state if 420 or 422 = Eutelsat 10B ( 10E ) = 4:2:0 = E 095 MAIN =  =  = 2026-12-29 20:59
 160 12563 H 4798 = CD BA 43 CA 21 AB DC A8 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:2 | 4:2:0 | HD =  =  =  = 2026-12-29 17:29
 160 10985 V 9598 = AB BA 26 8B DC AE 12 9C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-12-29 18:47
 160 10985 V 9598 = AB BA 26 8B DC AE 12 9C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-12-29 20:04
