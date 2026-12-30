@@ -1,4 +1,6 @@
-400 11128 V 4400 = 51 27 88 00 97 34 76 41 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Express AM7 ( 40E ) =  = Cubic073-A =  =  = 2026-12-30 14:42
+400 11128 V 4400 = 51 27 88 00 97 34 76 41 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Express AM7 ( 40E ) =  = Cubic073-A =  =  = 2026-12-30 15:17
+215 11005 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-0165 =  =  = 2026-12-30 15:16
+260 11091 V 7000 = 74 10 AE 32 DF BC FA 95 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  =  = 2026-12-30 15:46
 260 11145 V 8800 = 79 14 22 AF 27 18 79 B8 = Camel Race Feeds = Badr 4/5/6/7 ( 26E ) =  =  =  =  = 2026-12-30 14:38
 260 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M =  =  = 2026-12-30 13:44
 130 11685 H 7199 = A5 25 A2 6C 45 20 26 8B = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = HotBird 13F/13G ( 13E ) = 4:2:0 = VRT - Jumping Mechelen MAIN =  =  = 2026-12-30 14:36
