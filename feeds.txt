@@ -1,3 +1,7 @@
+400 11128 V 4400 = 51 27 88 00 97 34 76 41 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Express AM7 ( 40E ) =  = Cubic073-A =  =  = 2026-12-30 14:42
+260 11145 V 8800 = 79 14 22 AF 27 18 79 B8 = Camel Race Feeds = Badr 4/5/6/7 ( 26E ) =  =  =  =  = 2026-12-30 14:38
 260 11154 V 4400 = 87 51 C2 9A 34 22 44 9A = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = Badr 4/5/6/7 ( 26E ) = 4:2:0 = UAE-072-M =  =  = 2026-12-30 13:44
+130 11685 H 7199 = A5 25 A2 6C 45 20 26 8B = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W = HotBird 13F/13G ( 13E ) = 4:2:0 = VRT - Jumping Mechelen MAIN =  =  = 2026-12-30 14:36
+260 11132 V 4400 = 87 51 C2 9A 34 22 44 9A = Middle East WANA West Asia North Africa inc UAE Football (excluding Saudi ArabiaMoroccoAlgeriaEgypt Leagues  Cups) = Badr 4/5/6/7 ( 26E ) = 4:2:0 = JMP-BACK UP =  =  = 2026-12-30 14:04
 1005 3965 H 22500 = 20 27 12 59 31 AB CD A9 = TV Shows-TeleshopInfomercialsGamingX-FactorBig BrotherDr WhoLove IslandEurovisionCelebThe VoiceTalent.. @ All = AsiaSat 5 ( 100.5E ) = 4:2:0 = Service-1 =  =  = 2026-12-30 10:32
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-30 02:19
