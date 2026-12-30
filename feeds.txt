@@ -15,7 +15,6 @@ A2
 130 11591 H 7199 = D1 23 0E 02 99 FF EB 83 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = ita390 =  =  = 2026-12-30 20:21
 215 11005 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-0165 =  =  = 2026-12-30 15:16
 215 10996 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = UAE065B =  =  = 2026-12-30 17:20
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-30 22:53
 160 10985 V 9601 = 20 26 AA F0 12 DA 30 1C = Religious Events pilgrimage Holy Mass email protected 10.0E30.5E feeds = Eutelsat 16D ( 16E ) = 4.2.2 = pol-053_enc2 = Taizé prayer vigil from Łódź - religious program =  = 2026-12-30 22:02
 160 12638 V 7198 = 13 57 AB 15 CD 24 68 59 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = Eutelsat 16D ( 16E ) = 4:2:0 =  =  =  = 2026-12-30 21:42
 160 12538 H 4936 = 65 B5 6C 86 66 C7 40 6D = MTVA Hungary Feeds = Eutelsat 16D ( 16E ) = 4:2:0 = MTVA SNG HUNGARY =  =  = 2026-12-30 21:13
