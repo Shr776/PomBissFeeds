@@ -1,5 +1,7 @@
+160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD =  =  =  = 2026-12-31 17:59
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A =  =  = 2026-12-31 15:26
 130 11063 V 9875 = 43 B7 F1 EB 25 50 E2 57 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN = Kaufland FIS Ski Jumping World Cup - Garmisch-Partenkirchen (GER) =  = 2026-12-31 11:43
+70 11124 V 9600 = 33 9B A9 77 07 CD C1 95 = Concert feed = Eutelsat 7C ( 7E ) =  =  =  =  = 2026-12-31 17:26
 260 12626 V 3600 = AE DD CB 56 DB 16 01 F2 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  =  = 2026-12-31 15:55
 260 11091 V 7501 = AE DD CB 56 DB 16 01 F2 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 = EGY023_Main =  =  = 2026-12-31 15:56
 70 11141 V 7198 = 3D 8F D0 9C 07 CD E1 B5 = Athletics Marathons etc (10°E 7°E 100.5°E.... etc) = Eutelsat 7C ( 7E ) = 4:2:0 =  =  =  = 2026-12-31 15:33
