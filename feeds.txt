@@ -1,17 +1,18 @@
-160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD | 4:2:2 =  =  =  = 2026-12-31 17:59
 130 10839 V 7199 = 12 34 56 9C 78 91 23 2C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C2 =  =  = 2026-12-31 19:19
-160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 | HD | 4:2:2 =  =  =  = 2026-12-31 20:58
 1005 4190 V 9875 = 98 B7 AB FA AF BA 54 BD = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 = Fi11_GNVE =  =  = 2026-12-31 21:29
-390 12642 H 2499 = 11 33 44 88 AA CC DD 53 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Hellas Sat 3/4 ( 39E ) = 4:2:0 =  =  =  = 2026-12-31 21:46
+160 11169 H 7199 = 5E 78 B9 8F 8E BD 51 9C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = Eutelsat 16D ( 16E ) = 4:2:0 = UAE074 - 1 =  =  = 2026-12-31 22:52
 160 11162 H 7199 = C2 A5 C1 28 34 58 A1 2D = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Eutelsat 16D ( 16E ) = 4:2:0 = E-447 MAIN =  =  = 2026-12-31 19:41
 130 11063 V 9875 = 43 B7 F1 EB 25 50 E2 57 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN = Kaufland FIS Ski Jumping World Cup - Garmisch-Partenkirchen (GER) =  = 2026-12-31 11:43
 130 11089 V 7199 = FF AD D1 7D 00 6E 83 F1 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = SUI 066 MAIN 1 =  =  = 2026-12-31 18:09
 215 10988 H 7199 = DD 34 7D 8E 20 FD C2 DF = Saudi Arabia Football: Roshn Saudi LeagueYelo League Kings Cup...etc@ 7° E10° E 21.6° E36° E100.5°E = Eutelsat 21B ( 21.5E ) = 4:2:0 = SAU-45A =  =  = 2026-12-31 15:26
+420 10991 H 2499 = 61 DA 83 BE E3 56 2C 65 = Turkish Feeds: SNG MEDYA except sports feeds (Türksat 2A3A4A @ 42°E) = Türksat 3A/4A/5B/6A ( 42E ) = 4:2:0 =  =  =  = 2026-12-31 22:21
+390 12642 H 2499 = 11 33 44 88 AA CC DD 53 = DSNG Romania 16E 33E = Hellas Sat 3/4 ( 39E ) = 4:2:0 =  =  =  = 2026-12-31 22:13
 70 11124 V 9600 = 33 9B A9 77 07 CD C1 95 = Concert feed = Eutelsat 7C ( 7E ) =  =  =  =  = 2026-12-31 17:26
 90 11148 V 9600 = 9E F5 14 A7 07 CD 8F 63 = Concert feed = Eutelsat 9B ( 9E ) = 4:2:0 = ITA 654 B =  =  = 2026-12-31 20:35
 400 11127 V 14400 = B6 FE 12 C6 07 CD 8E 62 = Concert feed = Express AM7 ( 40E ) = 4:2:0 = ITA 497 B =  =  = 2026-12-31 20:38
 260 11154 V 7540 = 87 51 C2 9A 34 22 44 9A = Concert feed = Badr 4/5/6/7 ( 26E ) = 4:2:0 = Service-1 =  =  = 2026-12-31 20:39
 400 11593 V 14400 = D2 80 31 83 12 20 26 58 = Concert feed = Express AM7 ( 40E ) = 4:2:2 = D280 Service A =  =  = 2026-12-31 21:12
+160 11185 H 14399 = 98 B7 AB FA AF BA 54 BD = New Years BISS Encrypt Feeds CKU Band Thread = Eutelsat 16D ( 16E ) = 4:2:0 | HD | 4:2:2 =  =  =  = 2026-12-31 17:59
 130 11651 H 14400 = 98 B7 AB FA AF BA 54 BD = New Years BISS Encrypt Feeds CKU Band Thread = HotBird 13F/13G ( 13E ) = 4:2:2 = NYC AUT34 BU =  =  = 2026-12-31 19:25
 160 12546 H 7199 = ED DA 23 EA 24 BA CA A8 = New Years BISS Encrypt Feeds CKU Band Thread = Eutelsat 16D ( 16E ) = 4:2:2 = E397 EUT MAIN =  =  = 2026-12-31 20:09
 130 11617 H 7199 = E4 9F 6C EF 2C 16 3C 7E = New Years BISS Encrypt Feeds CKU Band Thread = HotBird 13F/13G ( 13E ) = 4:2:0 = D171-1 =  =  = 2026-12-31 20:20
