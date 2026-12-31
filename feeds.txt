@@ -1,2 +1,4 @@
 130 11063 V 9875 = 43 B7 F1 EB 25 50 E2 57 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN = Kaufland FIS Ski Jumping World Cup - Garmisch-Partenkirchen (GER) =  = 2026-12-31 11:43
+130 11083 H 9700 = FF 46 D1 16 23 1E 05 46 = Ice Hockey IIHF (Leagues-USCanada:NHL UK:Elite  Premier....etc): Excluding Regular 22°W USCanada SportsNet feeds = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2026-12-31 14:20
+1005 3866 H 7200 = 20 26 AB F1 CD 12 13 F2 = Eurovision NOS  Other NEWS Feeds (inc CHEVC POL but not Live Sports Events) = AsiaSat 5 ( 100.5E ) = 4:2:0 = ENC1 =  =  = 2026-12-31 14:16
 192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2026-12-31 00:11
