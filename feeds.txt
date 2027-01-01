@@ -1,3 +1,4 @@
+130 11599 H 7119 = 01 CC 76 43 6E D1 BB FA = Rugby feeds 30°W 10°E (4:2:2 4:2:0 as stated) Aussie Rules Football - Rugby  goes here = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2027-01-01 22:52
 1005 3965 V 7119 = 64 F6 09 63 DE 32 74 84 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2027-01-01 17:32
 1005 3975 V 7119 = BA C3 99 16 90 DE 22 90 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD = Pitch - EFL - WREXHAM =  =  = 2027-01-01 18:17
 130 11628 H 7119 = 64 F6 09 63 DE 32 74 84 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2027-01-01 18:39
