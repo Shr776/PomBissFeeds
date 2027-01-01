@@ -1,12 +1,13 @@
+1005 3965 V 7119 = 64 F6 09 63 DE 32 74 84 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2027-01-01 17:32
+1005 3975 V 7119 = BA C3 99 16 90 DE 22 90 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD = Pitch - EFL - WREXHAM =  =  = 2027-01-01 18:17
+130 11628 H 7119 = 64 F6 09 63 DE 32 74 84 = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  =  =  = 2027-01-01 18:39
 130 11089 V 7200 = 13 01 17 2B 26 22 5E A6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SUI 066 MAIN 1 =  =  = 2027-01-01 11:23
 130 11089 V 7200 = 13 01 17 2B 26 22 5E A6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SUI 066 MAIN 1 =  =  = 2027-01-01 13:19
 130 11063 V 9875 = EC 97 6A ED 3D 97 1A EE = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4:2:0 = Sui-067 Garmish_MAIN = Kaufland FIS Ski Jumping World Cup - Garmisch-Partenkirchen (GER) =  = 2027-01-01 17:32
-1005 3975 V 7119 = BA C3 99 16 90 DE 22 90 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2027-01-01 17:30
-1005 3965 V 7119 = 64 F6 09 63 DE 32 74 84 = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = AsiaSat 5 ( 100.5E ) = 4:2:0 | SD =  =  =  = 2027-01-01 17:32
-130 11591 H 7120 = 4F 32 AD 2E D2 45 26 3D = ENGLISH-SCOTISH-WELSH-IRISH FOOTBALL (Please state if 420 or 422) 28.2°E 23.5°E  10°E  7°E  100.5°E  0.8°WEST = HotBird 13F/13G ( 13E ) = 4:2:0 =  = Millwall vs Wolverhampton Wanderers =  = 2027-01-01 15:34
 20 12646 V 5000 = B6 23 80 59 3B E3 CE EC = Cycling  Mountain Bike inc BMX Sporting Events 7ºE  10°E = Astra 2E/2F/2G ( 28.2E ) = HD | 4:2:2 = BEL119 =  =  = 2027-01-01 15:08
 1005 3966 V 7499 = 44 30 CC 40 DA 67 BE FF = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 17 = Baltimore Ravens vs Cincinnati Bengals (@ Paycor Stadium) = 2027-01-01 05:02
-192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2027-01-01 18:00
+192 11427 H 7200 = D9 A1 A1 1B CA 33 C8 C5 = Darts Tournaments 10°E7°E1°W = Astra 1N/1P ( 19.2E ) = 4:2:0 = Matchroom World darts =  =  = 2027-01-01 18:39
+130 10828 V 7199 = 12 34 56 9C 78 91 23 2C = New Years BISS Encrypt Feeds CKU Band Thread = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 =  =  = 2027-01-01 14:33
+130 10828 V 7199 = 12 34 56 9C 78 91 23 2C = New Years BISS Encrypt Feeds CKU Band Thread = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 =  =  = 2027-01-01 18:14
 260 12629 V 3600 = AE DD CB 56 DB 16 02 F3 = Egyptian Football @10°E30.5°E Etc.. = Badr 4/5/6/7 ( 26E ) = 4:2:0 =  =  =  = 2027-01-01 17:43
 0 11464 V 7200 = D0 A4 76 EA 95 C1 DD 33 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W =  = 4:2:0 | HD = unnamed = ITV UK HD - Horse Racing 2027 =  = 2027-01-01 15:49
-130 10828 V 7199 = 12 34 56 9C 78 91 23 2C = New Years BISS Encrypt Feeds CKU Band Thread = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C1 =  =  = 2027-01-01 14:33
