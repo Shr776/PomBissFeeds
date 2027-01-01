@@ -1,4 +1,4 @@
+130 10839 V 7199 = 12 34 56 9C 78 91 23 2C = Biss Feeds With Incomplete Information. Please Request A Mod To Move If Completed. = HotBird 13F/13G ( 13E ) = 4:2:0 = UKI-1852 C2 =  =  = 2027-01-01 14:01
 130 11089 V 7200 = 13 01 17 2B 26 22 5E A6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SUI 066 MAIN 1 =  =  = 2027-01-01 11:23
 130 11089 V 7200 = 13 01 17 2B 26 22 5E A6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SUI 066 MAIN 1 =  =  = 2027-01-01 13:19
 1005 3966 V 7499 = 44 30 CC 40 DA 67 BE FF = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = AsiaSat 5 ( 100.5E ) = 1920x1080i | 4:2:0 | FHD = Astra 1 Service 1 = American Football — NFL 2026/27 Matchweek 17 = Baltimore Ravens vs Cincinnati Bengals (@ Paycor Stadium) = 2027-01-01 05:02
-160 11185 H 14400 = 98 B7 AB FA AF BA 54 BD = Concert feed = Eutelsat 16D ( 16E ) = 4.2.2 | 4:2:0 = Fi11_GNVE =  =  = 2027-01-01 13:29
