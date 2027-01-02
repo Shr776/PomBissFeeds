@@ -1,4 +1,7 @@
+160 12631 V 7200 = NO KEY = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Eutelsat 16D ( 16E ) = 4.2.0 =  =  =  = 2027-01-02 16:41
+160 12631 V 7200 = NO KEY = NFL (American football) Some NFL feeds also show other events beforeafter NFL Event = Eutelsat 16D ( 16E ) = 4.2.0 =  =  =  = 2027-01-02 17:00
 130 11089 V 7200 = 13 01 17 2B 26 22 5E A6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SUI 066 MAIN 1 =  =  = 2027-01-02 13:05
+400 11212 H 14400 = 01 01 27 29 CA D5 56 F5 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = Express AM7 ( 40E ) = 4:2:2 = SLQ-008 Main =  =  = 2027-01-02 16:47
 1005 3840 H 30000 = CD 6D 2B 65 2C E4 21 31 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Levante vs Valencia =  = 2027-01-02 03:12
 1005 3840 H 30000 = BF 2D E5 D1 B9 4A C5 C8 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) =  =  =  =  = 2027-01-02 10:30
 1005 3840 H 30000 = 4A 33 2B A8 F2 08 47 41 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 3 =  =  = 2027-01-02 10:52
