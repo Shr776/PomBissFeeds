@@ -1,3 +1,5 @@
+130 11089 V 7200 = 13 01 17 2B 26 22 5E A6 = Winter sport (Alpine SkiingBobsleighSnowboardSnow Polo...) = HotBird 13F/13G ( 13E ) = 4.2.0 = SUI 066 MAIN 1 =  =  = 2027-01-02 13:05
 1005 3840 H 30000 = CD 6D 2B 65 2C E4 21 31 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 1 = Levante vs Valencia =  = 2027-01-02 03:12
 1005 3840 H 30000 = BF 2D E5 D1 B9 4A C5 C8 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) =  =  =  =  = 2027-01-02 10:30
 1005 3840 H 30000 = 4A 33 2B A8 F2 08 47 41 = SPAIN FOOTBALL (Please include 4:2:0 or 4:2:2 info in your post) = AsiaSat 5 ( 100.5E ) = 4:2:2 = OVERON 3 =  =  = 2027-01-02 10:52
+0 11464 V 7200 = 91 88 B9 D2 0B 5B DD 43 = Equestrian ( Horse Racing Jumping Horsemanship) 23.5E  10°E  7°E 100.5°E (C BAND )  0.8°W  30°W =  = 4:2:0 | HD = unnamed = ITV UK HD - Horse Racing 2027 =  = 2027-01-02 13:29
